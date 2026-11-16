@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local data and generated files
+data/fda/raw/*
+!data/fda/raw/.gitkeep*
+!data/fda/raw/*
+!data/fda/raw/.gitkeep.gitkeep
+data/fda/xml/*
+!data/fda/xml/.gitkeep*
+!data/fda/xml/*
+!data/fda/xml/.gitkeep.gitkeep
+data/fda/pdf/*
+!data/fda/pdf/.gitkeep*
+!data/fda/pdf/*
+!data/fda/pdf/.gitkeep.gitkeep
+data/fda/logs/*
+!data/fda/logs/.gitkeep*
+!data/fda/logs/*
+!data/fda/logs/.gitkeep.gitkeep
+*.log
+
+# Editors and operating system
+.DS_Store
+.vscode/
