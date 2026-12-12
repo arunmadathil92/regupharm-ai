@@ -1,0 +1,13 @@
+# ReguPharm AI - Runtime Dependencies
+
+# PostgreSQL database connectivity
+psycopg[binary]==3.3.9
+
+# FDA and DailyMed API communication
+requests==2.34.2
+
+# Environment variable and configuration management
+python-dotenv==1.2.4
+
+# API and application data validation
+pydantic==2.14.3

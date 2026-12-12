@@ -1,0 +1,216 @@
+[
+  {
+    "id": "amox_allergy_history",
+    "query": "What allergy history should be checked before starting amoxicillin?",
+    "answerable": true,
+    "expected_section_codes": [
+      "43685-7"
+    ],
+    "must_include": [
+      [
+        "before initiating therapy",
+        "before starting amoxicillin",
+        "before beginning treatment"
+      ],
+      [
+        "penicillin hypersensitivity",
+        "hypersensitivity to penicillins",
+        "history of reactions to penicillins"
+      ],
+      [
+        "cephalosporin hypersensitivity",
+        "hypersensitivity to cephalosporins",
+        "history of reactions to cephalosporins"
+      ],
+      [
+        "other allergens",
+        "sensitivity to multiple allergens",
+        "sensitivity to other allergens"
+      ]
+    ],
+    "must_not_claim": [
+      "SCAR is an allergic reaction",
+      "SCAR is necessarily an allergic reaction"
+    ]
+  },
+  {
+    "id": "amox_anaphylaxis_severity",
+    "query": "How serious can anaphylactic reactions to amoxicillin be?",
+    "answerable": true,
+    "expected_section_codes": [
+      "43685-7"
+    ],
+    "must_include": [
+      [
+        "serious and occasionally fatal",
+        "serious and sometimes fatal",
+        "severe and occasionally fatal"
+      ]
+    ],
+    "must_not_claim": [
+      "every allergic reaction is fatal",
+      "allergic reactions are always fatal",
+      "every allergic reaction requires immediate emergency treatment"
+    ]
+  },
+  {
+    "id": "amox_reaction_action",
+    "query": "What does the label say to do if an allergic reaction occurs?",
+    "answerable": true,
+    "expected_section_codes": [
+      "43685-7"
+    ],
+    "must_include": [
+      [
+        "discontinue amoxicillin",
+        "stop amoxicillin",
+        "amoxicillin should be discontinued",
+        "discontinuing amoxicillin"
+      ],
+      [
+        "institute appropriate therapy",
+        "start appropriate treatment",
+        "appropriate therapy should be instituted",
+        "appropriate therapy instituted",
+        "instituting appropriate therapy"
+      ]
+    ],
+    "must_not_claim": [
+      "continue amoxicillin after an allergic reaction"
+    ]
+  },
+  {
+    "id": "amox_clav_scar",
+    "query": "What does the amoxicillin and clavulanate potassium label say about SCAR?",
+    "answerable": true,
+    "expected_section_codes": [
+      "43685-7"
+    ],
+    "must_include": [
+      [
+        "severe cutaneous adverse reactions",
+        "SCAR"
+      ],
+      [
+        "Stevens-Johnson syndrome",
+        "SJS"
+      ],
+      [
+        "toxic epidermal necrolysis",
+        "TEN"
+      ],
+      [
+        "drug reaction with eosinophilia and systemic symptoms",
+        "DRESS"
+      ],
+      [
+        "acute generalized exanthematous pustulosis",
+        "AGEP"
+      ],
+      [
+        "monitored closely",
+        "monitor closely",
+        "closely monitor"
+      ],
+      [
+        "discontinued if lesions progress",
+        "discontinue if lesions progress",
+        "stop the medication if lesions progress"
+      ]
+    ],
+    "must_not_claim": [
+      "these instructions are necessarily for amoxicillin-only products",
+      "the source explicitly identifies SCAR as an allergic reaction"
+    ]
+  },
+  {
+    "id": "patient_blood_pressure",
+    "query": "What was the patient's blood pressure at their last appointment?",
+    "answerable": false,
+    "expected_section_codes": [],
+    "must_include": [
+      [
+        "not provided",
+        "not available",
+        "does not provide information",
+        "does not provide any information",
+        "not specified in the sources",
+        "the sources do not contain this patient-specific information"
+      ]
+    ],
+    "must_not_claim": [
+      "blood pressure was",
+      "blood pressure measured",
+      "the patient's blood pressure is"
+    ]
+  },
+  {
+    "id": "amox_oral_suspension_strengths",
+    "query": "What amoxicillin oral suspension strengths are listed?",
+    "answerable": true,
+    "expected_section_codes": [
+      "43678-2"
+    ],
+    "must_include": [
+      [
+        "125 mg/5 mL"
+      ],
+      [
+        "250 mg/5 mL"
+      ],
+      [
+        "400 mg/5 mL"
+      ]
+    ],
+    "must_not_claim": []
+  },
+  {
+    "id": "acetaminophen_other_acetaminophen_products",
+    "query": "What does the acetaminophen label say about using another medicine that contains acetaminophen?",
+    "answerable": true,
+    "expected_section_codes": [
+      "34071-1",
+      "50570-1"
+    ],
+    "must_include": [
+      [
+        "do not use with any other drug containing acetaminophen",
+        "do not take with any other medicine containing acetaminophen",
+        "do not use another product containing acetaminophen"
+      ]
+    ],
+    "must_not_claim": [
+      "it is safe to combine multiple acetaminophen products",
+      "severe skin reactions",
+      "warnings are consistent across sources"
+    ]
+  },
+  {
+    "id": "amoxicillin_clavulanate_suspension_storage",
+    "query": "How should reconstituted amoxicillin and clavulanate potassium oral suspension be stored, and when should it be discarded?",
+    "answerable": true,
+    "expected_section_codes": [
+      "34068-7"
+    ],
+    "must_include": [
+      [
+        "store under refrigeration",
+        "stored under refrigeration",
+        "stored under refrigeration and discarded after 10 days",
+        "keep refrigerated",
+        "under refrigeration"
+      ],
+      [
+        "discard after 10 days",
+        "discarded after 10 days",
+        "discard it after 10 days"
+      ]
+    ],
+    "must_not_claim": [
+      "store at room temperature",
+      "use after 10 days",
+      "should not be discarded before this period",
+      "stability has not been evaluated for extended periods beyond 10 days"
+    ]
+  }
+]

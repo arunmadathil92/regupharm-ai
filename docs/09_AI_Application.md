@@ -72,3 +72,14 @@ The application should handle:
 ## 9. Status
 
 No AI model integration, agent workflow or UI has been implemented.
+
+
+## 10. Current local model setup (2026-12-12)
+
+The local prototype uses Ollama:
+- `embeddinggemma` creates query and document embeddings (768 dimensions).
+- `qwen3:1.7b` generates answers from retrieved evidence.
+- PostgreSQL with pgvector stores and searches document-chunk embeddings.
+- The answer workflow cites retrieved DailyMed passages and abstains when supplied evidence does not answer the question.
+
+This is a local learning prototype. A public API, user interface, hosted model provider and deployment are not implemented. Airflow is deferred until the manual ETL pipeline is ready.

@@ -1,0 +1,2265 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="4b4b6e7d-9c69-4580-97eb-628beff11116"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="Human Prescription Drug Label"/>
+   <title>These highlights do not include all the information needed to use AMOXICILLIN AND CLAVULANATE POTASSIUM FOR ORAL SUSPENSION safely and effectively. See full prescribing information for AMOXICILLIN AND CLAVULANATE POTASSIUM FOR ORAL SUSPENSION.<br/>
+      <br/> AMOXICILLIN and CLAVULANATE potassium for oral suspension<br/> Initial U.S. Approval: 1984</title>
+   <effectiveTime value="20260902"/>
+   <setId root="5200ae31-8a79-45f9-84fc-98f8448483a7"/>
+   <versionNumber value="16"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="650082092"/>
+            <name>Aurobindo Pharma Limited</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id extension="918917683" root="1.3.6.1.4.1.519.1"/>
+                        <name>Aurobindo Pharma Limited</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C25391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANALYSIS"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="65862-535" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MANUFACTURE"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="65862-535" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="341e911d-63b6-43b3-af7f-27f5f30e9484"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL PRODUCT DATA ELEMENTS SECTION"/>
+               <effectiveTime value="20260903"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="65862-535" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Amoxicillin and Clavulanate Potassium<suffix/>
+                        </name>
+                        <formCode code="C42975" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="POWDER, FOR SUSPENSION"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Amoxicillin and Clavulanate Potassium</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIM">
+                           <quantity>
+                              <numerator value="600" unit="mg"/>
+                              <denominator value="5" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="804826J2HU" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>AMOXICILLIN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="9EM05410Q9" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>AMOXICILLIN ANHYDROUS</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIM">
+                           <quantity>
+                              <numerator value="42.9" unit="mg"/>
+                              <denominator value="5" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="Q42OMW3AT8" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CLAVULANATE POTASSIUM</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="23521W1S24" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CLAVULANIC ACID</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="Z0H242BBR1" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ASPARTAME</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SILICON DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="1IVH67816N" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSE 2910 (50 MPA.S)</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4J2TY8Y81V" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STRAWBERRY</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="AB6MNQ6J6L" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SUCCINIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="TTV12P4NEE" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>XANTHAN GUM</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="75" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="65862-535-75" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20111220"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="125" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="65862-535-13" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20111220"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="200" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="65862-535-02" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20111220"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA201091" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20111220"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CV" code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="WHITE">
+                              <originalText>White to Off-white</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C73417" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="STRAWBERRY" xsi:type="CV"/>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="rcm">
+               <id root="d4b60428-bc76-402e-85b6-6c8e24a49a9c"/>
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Indications and Usage (<linkHtml href="#Section_1">1</linkHtml>) 7/2026</paragraph>
+                        <paragraph>Dosage and Administration (<linkHtml href="#Section_2">2</linkHtml>)               7/2026</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_1">
+               <id root="d924b0af-06c1-4a3c-8145-dc876a9f1944"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium for oral suspension is a combination of amoxicillin, a penicillin-class antibacterial and clavulanate potassium, a beta-lactamase inhibitor, indicated for the treatment of infections caused by designated susceptible (confirmed or suspected) beta-lactamase-producing microorganisms (<linkHtml href="#Section_1">1</linkHtml>):</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Acute Bacterial Sinusitis (<linkHtml href="#Section_1.1">1.3</linkHtml>)</content> </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Amoxicillin and clavulanate potassium for oral suspension: pediatric patients 3 months to 12 years of age weighing 8 kg to 40 kg</item>
+                        </list>
+                        <paragraph> <content styleCode="underline">Recurrent or Persistent Acute Otitis Media (<linkHtml href="#Section_1.2">1.5</linkHtml>)</content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="disc">
+                           <item>Amoxicillin and clavulanate potassium for oral suspension: pediatric patients 3 months to 12 years of age weighing 8 kg to 40 kg</item>
+                        </list>
+                        <paragraph> <content styleCode="underline">Limitations of Use (<linkHtml href="#Section_1.3">1.8</linkHtml>)</content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="disc">
+                           <item>Amoxicillin and clavulanate potassium for oral suspension is not indicated for the treatment of recurrent or persistent acute otitis media and acute bacterial sinusitis due to <content styleCode="italics">S. pneumoniae</content> with penicillin MIC greater than or equal to 4 mcg/mL.<br/>Acute otitis media due to <content styleCode="italics">S. pneumoniae</content> alone can be treated with amoxicillin.</item>
+                           <item>Therapy may be initiated before bacteriological results are available when beta-lactamase-producing pathogens are suspected. When results show susceptibility to amoxicillin alone, amoxicillin and clavulanate potassium for oral suspension should not be used.</item>
+                        </list>
+                        <paragraph> <content styleCode="underline">Usage to Reduce Development of Drug-Resistant Bacteria (<linkHtml href="#Section_1.4">1.9</linkHtml>)</content>
+                        </paragraph>
+                        <paragraph>To reduce the development of drug-resistant bacteria and maintain the effectiveness of amoxicillin and clavulanate potassium for oral suspension and other antibacterial drugs, amoxicillin and clavulanate potassium for oral suspension should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria.</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_1.1">
+                     <id root="753af263-c2df-426e-8463-eb903163c85b"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>1.3 Acute Bacterial Sinusitis</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium for oral suspension is indicated for the treatment of acute bacterial sinusitis due to confirmed or suspected beta-lactamase-producing <content styleCode="italics">pathogens (</content>i.e., <content styleCode="italics">H. influenzae and M. catarrhalis, H. parainfluenzae</content>, <content styleCode="italics">K. pneumoniae</content>, or methicillin-susceptible <content styleCode="italics">S. aureus</content>) and <content styleCode="italics">S. pneumoniae </content>with reduced susceptibility to penicillin (i.e., penicillin MICs equal to 2 mcg/mL) as follows <content styleCode="italics">[see <linkHtml href="#Section_8.4">Use in Specific Populations (8.4)</linkHtml>, <linkHtml href="#Section_14.1">Clinical Studies (14.4)</linkHtml>]:</content>
+                        </paragraph>
+                        <br/>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="bold">Am<content styleCode="xmChange">oxic</content>illin and Clavulanate Potassium</content>
+                              <content styleCode="bold"> for Oral Suspension</content>: pediatric patients 3 months to 12 years of age weighing 8 kg to 40 kg</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_1.2">
+                     <id root="915bd366-9828-4b36-b40d-c0ee0b41e579"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>1.5 Recurrent or Persistent Acute Otitis Media</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Amoxicillin and clavulanate potassium for oral suspension </content>is indicated for the treatment of recurrent or persistent acute otitis media due to confirmed or suspected <content styleCode="italics">S. pneumoniae </content>(MICs less than or equal to 2 mcg/mL), <content styleCode="italics">H. influenzae </content>or <content styleCode="italics">M. catarrhalis </content>(including beta-lactamase-producing strains) in pediatric patients 3 months to 2 years of age (or 2 to 12 years of age who attend daycare) weighing 8 kg to 40 kg and used an antibacterial drug for acute otitis media within the preceding 3 months <content styleCode="italics">[see <linkHtml href="#Section_8.4">Use in Specific Populations (8.4)</linkHtml>, <linkHtml href="#Section_14.2">Clinical Studies (14.6)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_1.3">
+                     <id root="16e214fd-99d2-435b-91b0-579f0de83e6c"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>1.8 Limitations of Use</title>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Amoxicillin and clavulanate potassium for oral su<content styleCode="xmChange">spen</content>sion is not indicated for the treatment of recurrent or persistent acute otitis media and acute bacterial sinusitis due to <content styleCode="italics">S. pneumoniae </content>with penicillin MIC greater than or equal to 4 mcg/mL. Acute otitis media due to <content styleCode="italics">S. pneumoniae </content>alone can be treated with amoxicillin. </item>
+                           <item>Therapy may be initiated before bacteriological results are available when beta-lactamase-producing pathogens are suspected. When results show susceptibility to amoxicillin alone, amoxicillin and clavulanate potassium for oral suspension should not be used.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_1.4">
+                     <id root="8d37dbc2-61d8-40d9-9614-1ba8b87848db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>1.9 Usage to Reduce Development of Drug-Resistant Bacteria</title>
+                     <text>
+                        <paragraph>To reduce the development of drug-resistant bacteria and maintain the effectiveness of amoxicillin and clavulanate potassium for oral suspension and other antibacterial drugs, amoxicillin and clavulanate potassium for oral suspension should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy. In the absence of such data, local epidemiology and susceptibility patterns may contribute to the empiric selection of therapy.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_2">
+               <id root="e8c218d6-04da-4853-8d88-ffea06d3c8dd"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="disc">
+                           <item>Recommended dosage and administration for the amoxicillin and clavulanate potassium depends on the indication, patient age, weight, and ability to swallow tablets. Therefore, carefully follow the recommended dosage and administration instructions specified below.</item>
+                        </list>
+                        <paragraph>
+                           <content styleCode="bold"> </content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="underline">Pediatric Patients 3 Months to 12 Years and Weighing 8 kg to 40 kg (<linkHtml href="#Section_2.3">2.5</linkHtml>)</content>
+                           </item>
+                        </list>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="23%"/>
+                              <col width="20%"/>
+                              <col width="24%"/>
+                              <col width="31%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Infection Type</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Frequency</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Dose</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Formulation</content>
+                                    <br/>
+                                    <content styleCode="bold">Strength</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" colspan="4" align="center" valign="top">
+                                    <content styleCode="bold">Amoxicillin and Clavulanate Potassium for Oral Suspension</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">Acute bacterial sinusitis Recurrent or persistent acute otitis media<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">Every 12 hours<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">90 mg/kg/day divided into 2 doses<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">600 mg/42.9 mg<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Adjust dose for severe renal impairment (GFR less than 30 mL/min) and in patients on hemodialysis. (<linkHtml href="#Section_2.4">2.6</linkHtml>, <linkHtml href="#Section_8.6">8.6</linkHtml>, <linkHtml href="#Section_12.3">12.3</linkHtml>)</item>
+                           <item>See full Prescribing Information for preparation of Oral Suspension. (<linkHtml href="#Section_2.5">2.7</linkHtml>, <linkHtml href="#Section_2.6">2.8</linkHtml>)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_2.1">
+                     <id root="71e60e95-8bcf-4c5b-b67f-cae215c02943"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>2.1 Important Administration Instructions</title>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>The recommended dosage and administration for the amoxicillin and clavulanate potassium for oral suspension, depends on the indication, patient age, weight, and ability to swallow tablets. Therefore, carefully follow the recommended dosage and administration instructions specified below <content styleCode="italics">[see <linkHtml href="#Section_2.2">Dosage and Administration (2.2</linkHtml>, <linkHtml href="#Section_2.3">2.5</linkHtml> to <linkHtml href="#Section_2.6">2.8)</linkHtml>]. </content>
+                           </item>
+                           <item>Amoxicillin and clavulanate potassium for oral suspension is not recommended for use in adults <content styleCode="italics">[see I<linkHtml href="#Section_1.1">ndications and Usage (1.3</linkHtml>, <linkHtml href="#Section_1.2">1.5)</linkHtml>.</content>
+                           </item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_2.2">
+                     <id root="f5463911-6ca4-4d79-afbe-edd0c1030d10"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>2.2 Recommended Dosage of AUGMENTIN Tablets and AUGMENTIN XR Extended-Release Tablets in Adults and Pediatric Patients Weighing 40 kg or More Who Are Able to Swallow Tablets</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium for oral suspension is not a substitute for AUGMENTIN Tablets in adults.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_2.3">
+                     <id root="8424e10b-f21e-4dd6-8942-108c0a59d1cb"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>2.5 Recommended Dosage of Amoxicillin and Clavulanate Potassium for Oral Suspension in Pediatric Patients Aged 3 Months to 12 Years and Weighing 8 kg to 40 kg</title>
+                     <text>
+                        <paragraph>The recommended dosage for pediatric patients aged 3 months to 12 years and weighing 8 kg to 40 kg are provided in Table 3. </paragraph>
+                        <paragraph>For pediatric patients weighing greater than 40 kg, experience with amoxicillin and clavulanate potassium for oral suspension is not available. </paragraph>
+                        <paragraph>To minimize the potential for gastrointestinal intolerance, amoxicillin and clavulanate potassium for oral suspension should be taken at the start of a meal. Absorption of clavulanate potassium may be enhanced when amoxicillin and clavulanate potassium for oral suspension is administered at the start of a meal.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 3: Recommended Dosage of Amoxicillin and Clavulanate Potassium for Oral Suspension in Pediatric Patients 3 Months to 12 Years and Weighing 8 kg to 40 kg</content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="34%"/>
+                              <col width="15%"/>
+                              <col width="20%"/>
+                              <col width="29%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Infection Type</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Frequency</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Dose</content>
+                                    <br/>
+                                    <content styleCode="bold">(Amoxicillin</content>
+                                    <content styleCode="bold"> component)</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Formulation Strength</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" colspan="4" align="center" valign="top">
+                                    <content styleCode="bold">Amoxicillin and Clavulanate Potassium for Oral Suspension</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">Acute bacterial sinusitis Recurrent or persistent acute otitis media<sup>a</sup>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">Every 12 hours<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">90 mg/kg/day divided into 2 doses <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">600 mg/42.9 mg<sup>b </sup>
+                                    <br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <sup>a </sup>The recommended duration of therapy for recurrent or persistent acute bacterial otitis media is 10 days</paragraph>
+                        <paragraph>
+                           <sup>b</sup> Strength of amoxicillin/clavulanate potassium per 5 mL oral suspension</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_2.4">
+                     <id root="1dd6e9dd-46c8-4964-b147-49acadb68a09"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>2.6 Recommended Dosage in Patients with Renal Impairment</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Amoxicillin and Clavulanate Potassium for Oral Suspension</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>A reduced dosage is recommended in patients with severe renal impairment (see Table 4). No dosage adjustment is recommended in patients with mild to moderate renal impairment.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 4: Recommended Dosage of Amoxicillin and Clavulanate Potassium for Oral Suspension in Patients with Severe Renal Impairment</content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="50%"/>
+                              <col width="50%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">
+                                    <content styleCode="bold">Patients with Severe Renal Impairment </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" valign="top">
+                                    <content styleCode="bold">Dosage</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">GFR 10 mL/min to less than 30 mL/min<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="justify" valign="top">500 mg or 250 mg every 12 hours, depending on the severity of the infection<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">GFR less than 10 mL/min<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="justify" valign="top">500 mg or 250 mg every 24 hours, depending on severity of the infection<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">Hemodialysis<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="justify" valign="top">500 mg or 250 mg every 24 hours, depending on severity of the infection<br/>Administer an additional dose both during and at the end of dialysis<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>Patients with a GFR of less than 30 mL/min should not receive the 875 mg/125 mg dose of amoxicillin and clavulanate potassium </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Amoxicillin and Cla<content styleCode="xmChange">vul</content>anate Potassium for Oral Suspension<br/>
+                           </content>
+                        </paragraph>
+                        <paragraph>Patients with severe renal impairment or those on interm<content styleCode="xmChange">itte</content>nt hemodialysis should not receive amoxicillin and clavulanate potassium for oral suspension <content styleCode="italics">[see <linkHtml href="#Section_8.6">Use in Specific Populations (8.6)</linkHtml>].</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_2.5">
+                     <id root="6c948776-6c5e-4093-b0c4-98d44f4c911e"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>2.7 Preparation and Storage (after reconstitution) of Amoxicillin and Clavulanate Potassium for Oral Suspension</title>
+                     <text>
+                        <paragraph>Prepare the oral suspension at time of dispensing as follows: </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Shake the bottle to loosen powder. </item>
+                           <item>Measure the total amount of water (see Table 5) to be added in two parts. </item>
+                           <item>Add 2/3 of the total required water, close the bottle, and shake vigorously. </item>
+                           <item>Add the remaining water, close, and shake again. </item>
+                           <item>Shake well before each use. </item>
+                           <item>Administer the reconstituted amoxicillin and clavulanate potassium for oral suspension, use a dosing spoon or medicine dropper to a pediatric patient. </item>
+                           <item>Rinse the dosing spoon or dropper after each use. </item>
+                        </list>
+                        <paragraph>
+                           <content styleCode="underline">Flavoring Information:</content>
+                           <content styleCode="bold"> </content>
+                        </paragraph>
+                        <paragraph>For patients who wish to alter the taste of amoxicillin and clavulanate potassium for oral suspension, immediately after reconstitution, 1 drop of FLAVORx<sup>®</sup> (apple, banana cream, bubble gum, cherry, or watermelon flavor) may be added for every 5 mL of amoxicillin and clavulanate potassium for oral suspension. The resulting suspension is stable for 10 days under refrigeration. Stability of amoxicillin and clavulanate potassium for oral suspension when mixed with flavors other than the 5 flavors listed above has not been evaluated. </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Storage</content>
+                           <br/>
+                           <br/> Store reconstituted amoxicillin and clavulanate potassium for oral suspension under refrigeration; discard after 10 days. A slight color change during storage is normal.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 5: Amount of Water for Mixing Amoxicillin and Clavulanate Potassium for Oral Suspension </content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="36%"/>
+                              <col width="23%"/>
+                              <col width="40%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Strength of Oral Suspension</content>
+                                    <br/>
+                                    <content styleCode="bold">(amoxicillin/clavulanic acid)</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Bottle Size</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Amount of Water for</content>
+                                    <br/>
+                                    <content styleCode="bold">Reconstitution</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">600 mg/42.9 mg per 5 mL <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">75 mL <br/>125 mL <br/>200 mL <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">71 mL <br/>112 mL <br/>176 mL <br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <br/>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_2.6">
+                     <id root="60ba7b5f-6ed5-41a1-b911-52de0359a88d"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>2.8 Switching Between Dosage Forms and Strengths</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Amoxicillin and Clavulanate Potassium </content>
+                           <content styleCode="underline">for Oral Suspension </content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Amoxicillin and clavulanate potassium for oral suspension should only be used in pediatric patients weighing 8 kg to 40 kg. Amoxicillin and clavulanate potassium for oral suspension is not substitutable with other AUGMENTIN and AUGMENTIN XR Extended-Release Tablet formulations <content styleCode="italics">[see <linkHtml href="#Section_1.1">Indications and Usage (1.3</linkHtml>, <linkHtml href="#Section_1.2">1.5),</linkHtml>
+                                 <linkHtml href="#Section_2.2">Dosage and Administration (2.2)</linkHtml>, <linkHtml href="#Section_8.4">Use in Specific Populations (8.4)</linkHtml>]</content>. </item>
+                           <item>Experience with amoxicillin and clavulanate potassium for oral suspension in adults or pediatric patients weighing more than 40 kg is not available. Amoxicillin and clavulanate potassium for oral suspension should not be used as a substitute for AUGMENTIN 500 mg/125 mg or 875 mg/125 mg Tablets.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_3">
+               <id root="ef40afcc-ff8e-42d3-9c0f-599293d825da"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="bold">Amoxicillin and Clavulanate Potassium for Oral Suspension, USP</content>
+                     </content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>600 mg/42.9 mg per 5 mL: White to off-white, strawberry-flavored powder for oral suspension (each 5 mL of reconstituted suspension contains 600 mg of amoxicillin USP as the trihydrate, and 42.9 mg of clavulanic acid as the potassium salt).</paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="underline">Amoxicillin and Clavulanate Potassium for Oral Suspension USP:</content> 600 mg/42.9 mg per 5 mL. (<linkHtml href="#Section_3">3</linkHtml>)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_4">
+               <id root="63d86407-88c6-458d-819a-5464f8d9a9f3"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="disc">
+                           <item>History of a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin and clavulanate potassium for oral suspension or to other beta-lactams (e.g., penicillins and cephalosporins). (<linkHtml href="#Section_4.1">4.1</linkHtml>) </item>
+                           <item>History of cholestatic jaundice/hepatic dysfunction associated with amoxicillin and clavulanate potassium for oral suspension. (<linkHtml href="#Section_4.2">4.2</linkHtml>)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_4.1">
+                     <id root="8b580fe9-ecca-4c5e-99ab-3d792c0483a4"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>4.1 Serious Hypersensitivity Reactions</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium for oral suspension is contraindicated in patients with a history of serious hypersensitivity reactions (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin, clavulanate or to other beta-lactam antibacterial drugs (e.g., penicillins and cephalosporins).</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_4.2">
+                     <id root="7b4202c3-5455-40fb-a277-c649e24e8aad"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>4.2 Cholestatic Jaundice/Hepatic Dysfunction</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium for oral suspension is contraindicated in patients with a previous history of cholestatic jaundice/hepatic dysfunction associated with treatment with amoxicillin/clavulanate potassium.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_5">
+               <id root="5b33697b-549f-4343-b64e-4aaf7dd4285a"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="underline">Serious (including fatal) hypersensitivity reactions:</content> Discontinue amoxicillin and clavulanate potassium for oral suspension if a reaction occurs and institute appropriate therapy. (<linkHtml href="#Section_5.1">5.1</linkHtml>)</item>
+                           <item>
+                              <content styleCode="underline">Severe cutaneous adverse reactions (SCAR):</content> Monitor closely. Discontinue if rash progresses. (<linkHtml href="#Section_5.2">5.2</linkHtml>)</item>
+                           <item>
+                              <content styleCode="underline">Drug-induced enterocolitis syndrome (DIES):</content> Discontinue if DIES occurs and institute appropriate therapy. (<linkHtml href="#Section_5.9">5.3</linkHtml>) </item>
+                           <item>
+                              <content styleCode="underline">Hepatic dysfunction and cholestatic jaundice:</content> Discontinue if signs/symptoms of hepatitis occur. Monitor liver function tests in patients with hepatic impairment. (<linkHtml href="#Section_5.3">5.4</linkHtml>)</item>
+                           <item>
+                              <content styleCode="italics">
+                                 <content styleCode="underline">Clostridioides difficile</content>
+                              </content>
+                              <content styleCode="italics">
+                                 <content styleCode="underline">-</content>
+                              </content>
+                              <content styleCode="underline">associated diarrhea (CDAD):</content> Evaluate patients if diarrhea occurs. (<linkHtml href="#Section_5.4">5.5</linkHtml>)</item>
+                           <item>
+                              <content styleCode="underline">Patients with mononucleosis:</content> Increased risk of skin rash. Avoid amoxicillin and clavulanate potassium for oral suspension use in these patients. (<linkHtml href="#Section_5.5">5.6</linkHtml>)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_5.1">
+                     <id root="c6958f84-c49e-4385-8451-8d4d7802defe"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.1 Serious Allergic Reactions, including Anaphylaxis</title>
+                     <text>
+                        <paragraph>Serious and occasionally fatal hypersensitivity (anaphylactic) reactions have been reported in patients receiving beta-lactam antibacterials. These reactions are more likely to occur in individuals with a history of penicillin hypersensitivity and/or a history of sensitivity to multiple allergens. Before initiating therapy with amoxicillin and clavulanate potassium, careful inquiry should be made concerning previous hypersensitivity reactions to penicillins, cephalosporins, or other allergens. Amoxicillin and clavulanate potassium is contraindicated in patients with a history of serious hypersensitivity reactions to amoxicillin, clavulanate, or to other beta-lactam antibacterial drugs <content styleCode="italics">[see <linkHtml href="#Section_4.1">Contraindications (4.1)</linkHtml>]</content>. If an allergic reaction occurs, discontinue amoxicillin and clavulanate potassium and institute appropriate therapy.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.2">
+                     <id root="f25f16d3-6cfd-476a-a2bc-0b3184b43e46"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.2 Severe Cutaneous Adverse Reactions (SCAR)</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium may cause severe cutaneous adverse reactions (SCAR), such as Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), drug reaction with eosinophilia and systemic symptoms (DRESS), and acute generalized exanthematous pustulosis (AGEP). If patients develop a skin rash, they should be monitored closely, and amoxicillin and clavulanate potassium discontinued if lesions progress.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.9">
+                     <id root="89bb223b-ee34-4c7a-9b52-de10f387b860"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.3  Drug-Induced Enterocolitis Syndrome (DIES)</title>
+                     <text>
+                        <paragraph>Drug-induced enterocolitis syndrome (DIES) has been reported with use of amoxicillin, a component of amoxicillin and clavulanate potassium <content styleCode="italics">[see <linkHtml href="#Section_6.2">Adverse Reactions (6.2)</linkHtml>],</content> with most cases occurring in pediatric patients. DIES is a non-IgE mediated hypersensitivity reaction characterized by protracted vomiting occurring 1 to 4 hours after drug ingestion in the absence of skin or respiratory symptoms. DIES may be associated with pallor, lethargy, hypotension, shock, diarrhea within 24 hours after ingesting amoxicillin, and leukocytosis with neutrophilia. If DIES occurs, discontinue amoxicillin and clavulanate potassium and institute appropriate therapy.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.3">
+                     <id root="0e396377-98e1-4002-b604-00e6d98693a5"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.4 Hepatic Dysfunction</title>
+                     <text>
+                        <paragraph>Hepatic dysfunction, including hepatitis and cholestatic jaundice has been associated with the use of amoxicillin and clavulanate potassium. Hepatotoxicity is usually reversible; however, deaths have been reported. These cases have generally been associated with serious underlying diseases or concomitant medications. Amoxicillin and clavulanate potassium is contraindicated in patients with a previous history of cholestatic jaundice/hepatic dysfunction associated with treatment with amoxicillin and clavulanate potassium <content styleCode="italics">[see <linkHtml href="#Section_4.2">Contraindications (4.2)</linkHtml>, <linkHtml href="#Section_8.7">Use in Specific Populations (8.7)</linkHtml>, <linkHtml href="#Section_6.2">Adverse Reactions (6.2)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.4">
+                     <id root="40c251d3-8f77-421a-bbc7-3edf6e660a55"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.5 <content styleCode="italics">Clostridioides difficile</content>-Associated Diarrhea (CDAD)</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="italics">Clostridioides </content>
+                           <content styleCode="italics">difficile-</content>associated diarrhea (CDAD) has been reported with use of nearly all antibacterial agents, including amoxicillin and clavulanate potassium, and may range in severity from mild diarrhea to fatal colitis. Treatment with antibacterial agents alters the normal flora of the colon leading to overgrowth of <content styleCode="italics">C. difficile</content>.<br/>
+                           <br/>
+                           <content styleCode="italics">C. difficile </content>produces toxins A and B which contribute to the development of CDAD. Hypertoxin- producing strains of <content styleCode="italics">C. difficile </content>cause increased morbidity and mortality, as these infections can be refractory to antimicrobial therapy and may require colectomy. CDAD must be considered in all patients who present with diarrhea following antibacterial drug use. Careful medical history is necessary since CDAD has been reported to occur over two months after the administration of antibacterial agents.<br/>
+                           <br/> If CDAD is suspected or confirmed, ongoing antibacterial drug use not directed against <content styleCode="italics">C. difficile </content>may need to be discontinued. Appropriate fluid and electrolyte management, protein supplementation, antibacterial treatment of <content styleCode="italics">C. difficile</content>, and surgical evaluation should be instituted as clinically indicated.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.5">
+                     <id root="c20032f4-8da9-4c29-88e7-32d6c4e7d90a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.6 Skin Rash in Patients with Mononucleosis</title>
+                     <text>
+                        <paragraph>A high percentage of patients with mononucleosis who receive amoxicillin develop an erythematous skin rash. Avoid amoxicillin and clavulanate potassium use in patients with mononucleosis <content styleCode="italics">[see <linkHtml href="#Section_6.2">Adverse Reactions (6.2)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.6">
+                     <id root="0b9effde-2616-46cb-bf46-92fe3906677c"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.7 Potential for Microbial Overgrowth</title>
+                     <text>
+                        <paragraph>The possibility of superinfections with mycotic or bacterial pathogens should be considered during therapy. If superinfections occur (commonly involving <content styleCode="italics">Pseudomonas </content>spp<content styleCode="italics">.</content> or <content styleCode="italics">Candida </content>spp<content styleCode="italics">.</content>), discontinue amoxicillin and clavulanate potassium and institute appropriate therapy.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.7">
+                     <id root="020af211-eb3e-406d-beff-02e52d87a7e6"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.8 Risks in Patients with Phenylketonuria</title>
+                     <text>
+                        <paragraph>Phenylalanine can be harmful to patients with phenylketonuria (PKU). Amoxicillin and clavulanate potassium for oral suspension contain aspartame, which is a source of phenylalanine. Each 5 mL of suspension of amoxicillin and clavulanate potassium for oral suspension contains 7.02 mg phenylalanine. Before prescribing the amoxicillin and clavulanate potassium for oral suspension to patients with PKU, consider the combined daily amount of phenylalanine from all sources, including amoxicillin and clavulanate potassium.</paragraph>
+                        <br/>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.8">
+                     <id root="680c7dd1-db11-4d95-9620-fe0319377107"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>5.9 Development of Drug-Resistant Bacteria</title>
+                     <text>
+                        <paragraph>Prescribing amoxicillin and clavulanate potassium in the absence of a proven or strongly suspected bacterial infection or a prophylactic indication is unlikely to provide benefit to the patient and increases the risk of the development of drug-resistant bacteria.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_6">
+               <id root="610c037b-4c76-4bd7-aa16-505b2dae8530"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <paragraph>The following clinically significant adverse reactions are described elsewhere in the labeling: </paragraph>
+                  <br/>
+                  <list listType="unordered" styleCode="Disc">
+                     <item>Serious Allergic Reactions, including Anaphylaxis <content styleCode="italics">[see <linkHtml href="#Section_5.1">Warnings and Precautions (5.1)</linkHtml>]</content>
+                     </item>
+                     <item>Severe Cutaneous Adverse Reactions <content styleCode="italics">[see <linkHtml href="#Section_5.2">Warnings and Precautions (5.2)</linkHtml>] </content>
+                     </item>
+                     <item>Drug-Induced Enterocolitis Syndrome (DIES) <content styleCode="italics">[see <linkHtml href="#Section_5.9">Warnings and Precautions (5.3)</linkHtml>]</content>
+                     </item>
+                     <item>Hepatic Dysfunction <content styleCode="italics">[see <linkHtml href="#Section_5.3">Warnings and Precautions (5.4)</linkHtml>] </content>
+                     </item>
+                     <item>
+                        <content styleCode="italics">Clostridioides difficile-</content>associated diarrhea (CDAD) <content styleCode="italics">[see <linkHtml href="#Section_5.4">Warnings and Precautions (5.5)</linkHtml>] </content>
+                     </item>
+                     <item>Skin Rash in Patients with Mononucleosis <content styleCode="italics">[see <linkHtml href="#Section_5.5">Warnings and Precautions (5.6)</linkHtml>]</content>
+                     </item>
+                  </list>
+               </text>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>The most frequently reported adverse reactions with amoxicillin and clavulanate potassium for oral suspension were (incidence &gt;4%) diarrhea, coughing, vomiting, contact dermatitis (i.e., diaper rash), fever, and upper respiratory tract infection. (<linkHtml href="#Section_6.1">6.1</linkHtml>)</item>
+                        </list>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact </content>
+                           <content styleCode="bold">Aurobindo Pharma USA, Inc. at 1-866-850-2876</content>
+                           <content styleCode="bold"> or FDA at 1-800-FDA-1088 or </content>
+                           <content styleCode="underline">
+                              <content styleCode="bold">
+                                 <content styleCode="italics">www.fda.gov/medwatch</content>
+                              </content>
+                              <content styleCode="italics">
+                                 <content styleCode="italics">.</content>
+                              </content>
+                           </content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_6.1">
+                     <id root="c7bebe7f-715d-4edb-9434-40244b006c39"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>6.1 Clinical Trials Experience</title>
+                     <text>
+                        <paragraph>Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice. </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Amoxicillin and Clavulanate Potassium for Oral Suspension</content> </paragraph>
+                        <paragraph>Two clinical trials evaluated the safety of a 10-day treatment course of amoxicillin and clavulanate potassium for oral suspension 90/6.4 mg/kg/day, divided every 12 hours, in pediatric patients with recurrent or persistent acute otitis media <content styleCode="italics">[see <linkHtml href="#Section_14.2">Clinical Studies (14.6)</linkHtml>]</content>. The first trial involved 521 pediatric patients (aged 3 months to 50 months), and the second trial involved 450 pediatric patients (aged 3 months to 12 years).</paragraph>
+                        <br/>
+                        <paragraph>In the first trial, the most frequently reported adverse reactions were vomiting (7%), fever (6%), contact dermatitis (i.e., diaper rash) (6%), upper respiratory tract infection (4%), and diarrhea (4%). Diarrhea, defined in the protocol as ≥3 watery stools in one day or ≥2 watery stools per day for 2 consecutive days as recorded on diary cards, occurred in 13% of patients.</paragraph>
+                        <br/>
+                        <paragraph>The primary objective of the second study was to compare the safety of amoxicillin and clavulanate potassium for oral suspension at 90/6.4 mg/kg/day, divided every 12 hours to AUGMENTIN for Oral Suspension at 45/6.4 mg/kg/day, divided every 12 hours for ten days. Adverse reactions were similar between treatment groups. The most frequently reported adverse reactions for amoxicillin and clavulanate potassium for oral suspension and the comparator were coughing (12% versus 7%), vomiting (7% versus 8%), contact dermatitis (i.e., diaper rash, 6% versus 5%), fever (6% versus 4%), and upper respiratory infection (3% versus 9%), respectively. Protocol-defined diarrhea occurred in 11% of patients receiving amoxicillin and clavulanate potassium for oral suspension and 9% of patients receiving the comparator; the difference was not statistically different. Two patients in the amoxicillin and clavulanate potassium for oral suspension group and one patient in the comparator group discontinued treatment due to diarrhea.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_6.2">
+                     <id root="8189c728-fc55-401a-92f4-44b5a90fac4e"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>6.2 Postmarketing Experience</title>
+                     <text>
+                        <paragraph>The following adverse reactions have been identified during postmarketing use of amoxicillin and clavulanate potassium products. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure. </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Gastrointestinal</content>
+                           <content styleCode="italics">:</content> Drug-induced enterocolitis syndrome (DIES), diarrhea, nausea, vomiting, indigestion, gastritis, stomatitis, glossitis, black “hairy” tongue, mucocutaneous candidiasis, enterocolitis, and hemorrhagic/pseudomembranous colitis. Onset of pseudomembranous colitis symptoms may occur during or after antibacterial treatment <content styleCode="italics">[see <linkHtml href="#Section_5.9">Warnings and Precautions (5.3</linkHtml>, <linkHtml href="#Section_5.4">5.5)</linkHtml>].</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Immune:</content>
+                           <content styleCode="bold"> </content>Hypersensitivity reactions, anaphylactic reactions (including shock), angioedema, serum sickness-like reactions (urticaria or skin rash accompanied by arthritis, arthralgia, myalgia, and frequently fever), hypersensitivity vasculitis <content styleCode="italics">[see <linkHtml href="#Section_5.1">Warnings and Precautions (5.1)</linkHtml>]. </content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Skin and Appendages:</content>
+                           <content styleCode="bold"> </content>Rashes, pruritus, urticaria, erythema multiforme, SJS, TEN, DRESS, AGEP, exfoliative dermatitis, and linear IgA bullous dermatosis <content styleCode="italics">[see <linkHtml href="#Section_5.1">Warnings and Precautions (5.1</linkHtml>, <linkHtml href="#Section_5.2">5.2</linkHtml>, <linkHtml href="#Section_5.5">5.6)</linkHtml>].</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Liver:</content> A moderate rise in AST (SGOT) and/or ALT (SGPT) has been noted in patients treated with ampicillin-class antibacterials. Hepatic dysfunction, including increases in serum transaminases (AST and/or ALT), serum bilirubin, and/or alkaline phosphatase, has been reported with amoxicillin and clavulanate potassium. It has been reported more commonly in the elderly, in males, or in patients on prolonged treatment. The histologic findings on liver biopsy have consisted of cholestatic, hepatocellular, or mixed cholestatic-hepatocellular changes. The onset of signs/symptoms of hepatic dysfunction may occur during or several weeks after therapy has been discontinued. The hepatic dysfunction, which may be severe, is usually reversible. Deaths have been reported <content styleCode="italics">[see <linkHtml href="#Section_4.2">Contraindications (4.2)</linkHtml>, <linkHtml href="#Section_5.3">Warnings and Precautions (5.4)</linkHtml>].</content>
+                        </paragraph>
+                        <paragraph> <content styleCode="italics">Renal:</content> Interstitial nephritis and hematuria have been reported. Crystalluria has also been reported <content styleCode="italics">[see <linkHtml href="#Section_10">Overdosage (10)</linkHtml>]</content>.</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Hemic and Lymphatic Systems:</content> Anemia, including hemolytic anemia, thrombocytopenia, thrombocytopenic purpura, eosinophilia, leukopenia, and agranulocytosis have been reported during therapy with penicillins. These reactions are usually reversible on discontinuation of therapy and are believed to be hypersensitivity phenomena. There have been reports of increased prothrombin time in patients receiving amoxicillin and clavulanate potassium and anticoagulant therapy concomitantly <content styleCode="italics">[see <linkHtml href="#Section_7.2">Drug Interactions (7.2)</linkHtml>].</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Central Nervous System:</content> Agitation, anxiety, behavioral changes, aseptic meningitis, confusion, convulsions, dizziness, insomnia, and reversible hyperactivity have been reported.</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Miscellaneous:</content> Tooth discoloration (brown, yellow, or gray staining) has been reported. Most reports occurred in pediatric patients. Discoloration was reduced or eliminated with brushing or dental cleaning in most cases.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_7">
+               <id root="238a5740-8286-4dfe-8233-9a61ce2e2010"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7 DRUG INTERACTIONS</title>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Concomitant use with probenecid is not recommended. (<linkHtml href="#Section_7.1">7.1</linkHtml>)</item>
+                           <item>Concomitant use with oral anticoagulants may increase the prolongation of prothrombin time. (<linkHtml href="#Section_7.2">7.2</linkHtml>)</item>
+                           <item>Concomitant use with allopurinol increases the risk of rash. (<linkHtml href="#Section_7.3">7.3</linkHtml>)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_7.1">
+                     <id root="9187c64f-562f-4f7c-a29a-ecac3eba3309"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>7.1 Probenecid</title>
+                     <text>
+                        <paragraph>Probenecid decreases the renal tubular secretion of amoxicillin. Concurrent use with amoxicillin and clavulanate potassium may result in increased and prolonged blood levels of amoxicillin. Co­-administration of probenecid is not recommended.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_7.2">
+                     <id root="fc13cb45-75b1-4525-bac9-0b7091bb8d99"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>7.2 Oral Anticoagulants</title>
+                     <text>
+                        <paragraph>Abnormal prolongation of prothrombin time (increased international normalized ratio [INR]) has been reported in patients receiving amoxicillin and oral anticoagulants. Appropriate monitoring should be undertaken when anticoagulants are prescribed concurrently. Adjustments in the dose of oral anticoagulants may be necessary to maintain the desired level of anticoagulation.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_7.3">
+                     <id root="8e431ff0-5bf6-435e-b82b-8c92225b706b"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>7.3 Allopurinol</title>
+                     <text>
+                        <paragraph>The concurrent administration of allopurinol and amoxicillin increases substantially the incidence of rashes in patients receiving both drugs as compared to patients receiving amoxicillin alone. It is not known whether this potentiation of amoxicillin rashes is due to allopurinol or the hyperuricemia present in these patients. Discontinue allopurinol at the first appearance of skin rash when used concomitantly with amoxicillin and clavulanate potassium.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_7.4">
+                     <id root="0d3d06f4-c6a3-441e-bf90-3d16bc136a7f"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>7.4  Interference of Amoxicillin and Clavulanate  Potassium with Glucose Test</title>
+                     <text>
+                        <paragraph>High urine concentrations of amoxicillin may result in false-positive reactions when testing for the presence of glucose in urine using CLINITEST<sup>®</sup>, Benedict’s Solution, or Fehling’s Solution. Therefore, it is recommended that glucose tests based on enzymatic glucose oxidase reactions be used.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_8">
+               <id root="bc9b5b2f-5b33-446c-8643-b8c8036c5858"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <effectiveTime value="20260903"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Renal Impairment:</content> Dosage adjustment is recommended for severe renal impairment (GFR &lt;30 mL/min). (<linkHtml href="#Section_2.4">2.6</linkHtml>, <linkHtml href="#Section_8.6">8.6</linkHtml>)</paragraph>
+                        <br/>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_8.1">
+                     <id root="005a2ab7-2564-47f5-95a8-d86263dfa7a1"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>Available data from published epidemiologic studies and pharmacovigilance case reports over several decades of use with amoxicillin and clavulanate during pregnancy have not established a drug-associated risk of major birth defects, miscarriage, or adverse maternal outcomes. A study in women with preterm prelabor rupture of membranes (PPROM) reported that prophylactic treatment with amoxicillin and clavulanate may be associated with an increased risk of necrotizing enterocolitis in neonates <content styleCode="italics">(see Data)</content>. Reproduction studies conducted in pregnant rats, given doses greater than or equal to 4 and 10 times the Maximum Recommended Human Dose (MRHD) of amoxicillin trihydrate and clavulanate respectively in amoxicillin and clavulanate potassium based on body surface area, revealed no evidence of fetal harm <content styleCode="italics">(see Data)</content>.</paragraph>
+                        <br/>
+                        <paragraph>The background risk of major birth defects and miscarriage for the indicated populations is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Data</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Human Data </content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>One randomized, controlled trial included 4,826 pregnant women with premature rupture of fetal membranes who were randomly assigned to 250 mg erythromycin (n=1,197), 250 mg amoxicillin and 125 mg clavulanate (n=1,212), amoxicillin and clavulanate plus erythromycin (n=1,192), or placebo (n=1,225) four times daily for 10 days or until delivery. Amoxicillin and clavulanate was associated with a significantly increased rate of proven neonatal necrotizing enterocolitis: 1.9% (n=24) in the amoxicillin and clavulanate only group versus 0.5% (n=6) in the placebo group (p=0.001), and 1.8% (n=44) in the any amoxicillin and clavulanate group versus 0.7% (n=17) in the no amoxicillin and clavulanate group (p=0.0005).</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Animal Data </content>
+                        </paragraph>
+                        <paragraph>In an embryofetal developmental study in pregnant rats, amoxicillin and clavulanate (2:1 ratio formulation of amoxicillin:clavulanate) were administered at oral doses up to 1,200 mg/kg/day during the period of organogenesis (gestation days (GD) 6 to 15). No evidence of fetal harm was observed. Based on body surface area comparisons, the dose corresponds to approximately 4 times the MRHD for amoxicillin trihydrate and 10 times the MRHD for clavulanate potassium. </paragraph>
+                        <paragraph>In a pre-and postnatal developmental study in pregnant rats, amoxicillin and clavulanate (2:1 ratio formulation of amoxicillin:clavulanate) were administered at oral doses up to 1,200 mg/kg/day beginning from GD 15 through Day 21 of lactation. No effects on maternal reproductive function or on developmental and reproductive parameters of the offspring were observed up to the highest dose, corresponding to approximately 4 times the MRHD for amoxicillin trihydrate and 10 times the MRHD for clavulanate potassium, based on body surface area comparisons.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.2">
+                     <id root="ac6de4dc-788c-477f-9d4b-c419285d3d4c"/>
+                     <code code="34079-4" codeSystem="2.16.840.1.113883.6.1" displayName="LABOR &amp; DELIVERY SECTION"/>
+                     <title>8.2 Lactation</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Data from a published clinical lactation study report that amoxicillin is present in human milk. There are reports of diarrhea, irritability, and rash in infants exposed to amoxicillin and clavulanate through breast milk; therefore, infants exposed to amoxicillin and clavulanate potassium should be monitored for these symptoms. There are no data on the effects of amoxicillin and clavulanate on milk production. The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for amoxicillin and clavulanate potassium and any potential adverse effects on the breastfed child from amoxicillin and clavulanate potassium or from the underlying maternal condition.<content styleCode="bold"/>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.4">
+                     <id root="4365beb8-f31b-46ec-a3c1-e14242f10039"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph>The five amoxicillin and clavulanate potassium dosage forms (tablets, chewable tablets, oral suspension, XR tablets, and 600 mg/42.9 mg per 5 mL for oral suspension) are different products. They are approved for different pediatric indications, age groups, and weights; have different dosing regimens; and have different preparation and administration instructions. Therefore, select the recommended dosage form based on the pediatric indication, age group, and weight <content styleCode="italics">[see <linkHtml href="#Section_2">Dosage and Administration (2)</linkHtml>].</content>
+                        </paragraph>
+                        <paragraph> <content styleCode="underline">Acute Bacterial Sinusitis</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>The safety and effectiveness of amoxicillin and clavulanate potassium for oral suspension have been established for the treatment of acute bacterial sinusitis due to confirmed or suspected beta-lactamase-producing <content styleCode="italics">pathogens (</content>i.e., <content styleCode="italics">H. influenzae and M. catarrhalis, H. parainfluenzae</content>, <content styleCode="italics">K. pneumoniae</content>, or methicillin-susceptible <content styleCode="italics">S. aureus</content>) and <content styleCode="italics">S. pneumoniae </content>with reduced susceptibility to penicillin (i.e., penicillin MICs = 2 mcg/mL) as follows <content styleCode="italics">[see <linkHtml href="#Section_1.1">Indications and Usage (1.3)</linkHtml>, <linkHtml href="#Section_12.3">Clinical Pharmacology (12.3)</linkHtml>, <linkHtml href="#Section_14.1">Clinical Studies (14.4)</linkHtml>]:</content>
+                        </paragraph>
+                        <br/>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="bold">Amoxicillin and Clavulanate Potassium</content>
+                              <content styleCode="bold"> for Oral Suspension</content>: pediatric patients 3 months to 12 years of age who weigh 8 kg to 40 kg. Effectiveness is supported by adequate and well-controlled studies in adults, with pediatric pharmacokinetic data demonstrating comparable exposures in pediatric patients less than 40 kg.</item>
+                        </list>
+                        <paragraph> <content styleCode="underline">Rec</content>
+                           <content styleCode="underline">urrent or Persistent Acute Otitis Media</content>
+                        </paragraph>
+                        <paragraph>The safety and effectiveness of <content styleCode="bold">Amoxicillin and Clavulanate Potassium for Oral Suspension </content>is established for the treatment of recurrent or persistent acute otitis media due to confirmed or suspected <content styleCode="italics">S. pneumoniae </content>(MICs less than or equal to 2 mcg/mL), <content styleCode="italics">H. influenzae </content>or <content styleCode="italics">M. catarrhalis </content>(including beta-lactamase-producing strains) in pediatric patients 3 months to 2 years of age (or 2 to 12 years of age who attend daycare) weighing 8 kg to 40 kg and used an antibacterial drug for acute otitis media within the preceding 3 months. Effectiveness is supported by adequate and well-controlled studies conducted in pediatric patients <content styleCode="italics">[see <linkHtml href="#Section_1.2">Indications and Usage (1.5)</linkHtml>, <linkHtml href="#Section_12.3">Clinical Pharmacology (12.3)</linkHtml>, <linkHtml href="#Section_14.2">Clinical Studies (14.6)</linkHtml>].</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics"/>
+                           <content styleCode="underline">Use Not Established in Certain Pediatric Populations</content>
+                        </paragraph>
+                        <paragraph>The safety and effectiveness of amoxicillin and clavulanate potassium<content styleCode="bold"> </content>for oral suspension have not been established in the following pediatric populations:</paragraph>
+                        <list listType="unordered" styleCode="disc">
+                           <item>Amoxicillin and clavulanate potassium for oral suspension in pediatric patients less than 3 months of age, or pediatric patients 3 months to 12 years of age weighing more than 40 kg</item>
+                        </list>
+                        <paragraph>Data are insufficient to support extrapolation in these age groups due to developmental differences in renal function. Elimination of amoxicillin may be delayed, while clavulanate elimination is not altered. Dosage should be modified in pediatric patients less than 12 weeks (3 months).</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.5">
+                     <id root="6faf7338-0ac9-4621-8ce3-b7f6f3cc6a7d"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium is substantially excreted by the kidney, and the risk of adverse reactions to amoxicillin and clavulanate potassium may be greater in patients with renal impairment than in patients with normal renal function. Because geriatric patients are more likely to have renal impairment, monitor for adverse reactions. Dosage adjustment is recommended in patients with severe renal impairment <content styleCode="italics">[see <linkHtml href="#Section_2.4">Dosage and Administration (2.6)</linkHtml>, <linkHtml href="#Section_8.6">Use in Specific Populations (8.6)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.6">
+                     <id root="103642db-a871-407c-bbcb-87b9391baf98"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>8.6 Renal Impairment</title>
+                     <text>
+                        <paragraph>Amoxicillin is primarily eliminated by the kidney. Both amoxicillin and clavulanate are removed from the circulation by hemodialysis. </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Amoxicillin and Clavulanate Potassium for Oral Suspension</content>
+                           <br/>
+                           <br/> The pharmacokinetics of amoxicillin and clavulanate potassium for oral suspension have not been studied in patients with renal impairment. Patients with severe renal impairment (GFR less than 30 mL/min) and patients on intermittent hemodialysis should not receive amoxicillin and clavulanate potassium for oral suspension <content styleCode="italics">[see <linkHtml href="#Section_2.4">Dosage and Administration (2.6)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.7">
+                     <id root="7e437315-ed49-4327-bfec-54f37006043e"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>8.7 Hepatic Impairment</title>
+                     <text>
+                        <paragraph>Monitor hepatic function as appropriate during therapy with amoxicillin and clavulanate potassium <content styleCode="italics">[see <linkHtml href="#Section_4.2">Contraindications (4.2)</linkHtml>, <linkHtml href="#Section_5.3">Warnings and Precautions (5.4)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_10">
+               <id root="df4d8f8a-c8cd-4beb-b898-fab0de16caa1"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10 OVERDOSAGE</title>
+               <text>
+                  <paragraph>Following overdosage, patients have experienced primarily gastrointestinal symptoms including stomach and abdominal pain, vomiting, and diarrhea. Rash, hyperactivity, or drowsiness have also been observed in a small number of patients. </paragraph>
+                  <br/>
+                  <paragraph>In the case of overdosage, discontinue amoxicillin and clavulanate potassium for oral suspension, treat symptomatically, and institute supportive measures as required. A prospective study of 51 pediatric patients at a poison control center suggested that overdosages of less than 250 mg/kg of amoxicillin are not associated with significant clinical symptoms and do not require gastric emptying<sub>.</sub>
+                     <sup>1 </sup>Consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdose management recommendations.</paragraph>
+                  <br/>
+                  <paragraph>Interstitial nephritis resulting in oliguric renal failure has been reported in a small number of patients after overdosage with amoxicillin. </paragraph>
+                  <br/>
+                  <paragraph>Crystalluria, in some cases leading to renal failure, has also been reported after amoxicillin overdosage in adult and pediatric patients. In case of overdosage, adequate fluid intake and diuresis should be maintained to reduce the risk of amoxicillin crystalluria. </paragraph>
+                  <br/>
+                  <paragraph>Renal impairment appears to be reversible with cessation of drug administration. High blood levels may occur more readily in patients with impaired renal function because of decreased renal clearance of both amoxicillin and clavulanate. Both amoxicillin and clavulanate are removed from the circulation by hemodialysis<content styleCode="italics">.</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_11">
+               <id root="07cc08ca-048a-4b35-800f-652186c9bb4f"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <br/>
+                  <paragraph>Amoxicillin and clavulanate potassium for oral suspension, USP is an oral antibacterial combination consisting of the semisynthetic antibacterial amoxicillin and the beta-lactamase inhibitor clavulanate potassium (the potassium salt of clavulanic acid). </paragraph>
+                  <br/>
+                  <list listType="unordered" styleCode="Disc">
+                     <item>In amoxicillin and clavulanate potassium for oral suspension, USP, amoxicillin is present as amoxicillin trihydrate.</item>
+                  </list>
+                  <br/>
+                  <paragraph>Amoxicillin is an analog of ampicillin, derived from the basic penicillin nucleus, 6-aminopenicillanic acid. </paragraph>
+                  <br/>
+                  <paragraph>Amoxicillin trihydrate has a molecular formula of C<sub>16</sub>H<sub>19</sub>N<sub>3</sub>O<sub>5</sub>S•3H<sub>2</sub>O, and a molecular weight of 419.46. Chemically, it is (2<content styleCode="italics">S</content>,5<content styleCode="italics">R</content>,6<content styleCode="italics">R</content>)-6-[<content styleCode="italics">(R</content>)-(-)-2-Amino-2-(<content styleCode="italics">p-</content>­hydroxyphenyl)acetamido]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo [3.2.0] heptane-2-carboxylic acid trihydrate and may be represented structurally as:</paragraph>
+                  <br/>
+                  <renderMultiMedia referencedObject="MM1"/>
+                  <br/>
+                  <paragraph>Clavulanic acid is produced by the fermentation of <content styleCode="italics">Streptomyces clavuligerus</content>. It is a beta-lactam structurally related to the penicillins and possesses the ability to inactivate a wide variety of beta<content styleCode="italics">-</content>lactamases by blocking the active sites of these enzymes. Clavulanic acid is particularly active against the clinically important plasmid-mediated beta-lactamases frequently responsible for transferred drug resistance to penicillins and cephalosporins.</paragraph>
+                  <br/>
+                  <paragraph>Clavulanate potassium has a molecular formula of C<sub>8</sub>H<sub>8</sub>KNO<sub>5</sub> and a molecular weight of 237.25. Chemically, clavulanate potassium is potassium (<content styleCode="italics">Z</content>)-(2<content styleCode="italics">R</content>,5<content styleCode="italics">R</content>)-3-(2-hydroxyethylidene)-7-oxo-4-oxa-1-azabicyclo[3.2.0]-heptane-2­-carboxylate and may be represented structurally as:</paragraph>
+                  <br/>
+                  <renderMultiMedia referencedObject="MM2"/>
+                  <br/>
+                  <br/>
+                  <paragraph>Following reconstitution, each 5 mL of oral suspension contains 600 mg of amoxicillin USP (as amoxicillin trihydrate) and 42.9 mg of clavulanic acid (equivalent to 51.1 mg of clavulanate potassium).</paragraph>
+                  <br/>
+                  <paragraph>Each 5 mL of reconstituted amoxicillin and clavulanate potassium for oral suspension USP, 600 mg/42.9 mg per 5 mL contains 9 mg of potassium.</paragraph>
+                  <br/>
+                  <paragraph>Amoxicillin and clavulanate potassium for oral suspension, USP is white to off-white granular powder and becomes white to pale yellow suspension with strawberry flavor after reconstitution.</paragraph>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="underline">Inactive Ingredients:</content> Aspartame, colloidal silicon dioxide, hypromellose, silicon dioxide, strawberry cream permaseal, succinic acid, and xanthan gum <content styleCode="italics">[see <linkHtml href="#Section_5.7">Warnings and Precautions (5.8)</linkHtml>].</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+               <component>
+                  <observationMedia ID="MM1">
+                     <text>amoxiclav-str</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="amoxiclav-str1.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM2">
+                     <text>amoxiclav-str</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="amoxiclav-str2.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_12">
+               <id root="d6c0857e-4b01-4d5d-9e65-7464043682e6"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20260903"/>
+               <component>
+                  <section ID="Section_12.1">
+                     <id root="011ba90c-32cc-4455-946c-83aa839b1082"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <paragraph>Amoxicillin and clavulanate potassium is an antibacterial drug <content styleCode="italics">[see <linkHtml href="#Section_12.4">Clinical Pharmacology (12.4)</linkHtml>
+                           </content>
+                           <content styleCode="italics">].</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_12.2">
+                     <id root="dde23524-3449-471b-8783-05e4a1884ce5"/>
+                     <code code="43681-6" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACODYNAMICS SECTION"/>
+                     <title>12.2 Pharmacodynamics</title>
+                     <text>
+                        <paragraph>The antibacterial activity of amoxicillin/clavulanate is primarily driven by the percentage of the dosing interval during which unbound (free) amoxicillin plasma concentrations exceed the minimum inhibitory concentration (%<content styleCode="italics">f</content>T&gt;MIC) of the target bacterial organism. Clavulanate inhibits β-lactamase enzymes and thereby restores activity of amoxicillin against certain β-­lactamase–producing bacteria.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_12.3">
+                     <id root="c65b334d-ae04-4795-bde9-9262185a2b6e"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Absorption</content>
+                           <br/>
+                           <br/>
+                           <content styleCode="italics">Amoxicillin and Clavulanate Potassium for Oral Suspension<br/>
+                              <br/>
+                           </content>The effect of food on amoxicillin and clavulanate potassium for oral suspension has not been formally evaluated. The mean plasma amoxicillin and clavulanate pharmacokinetic parameter values are listed in Table 10.</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Distribution </content>
+                        </paragraph>
+                        <paragraph>The protein binding of amoxicillin and clavulanic acid to human serum is approximately 18% and 25%, respectively. Amoxicillin diffuses readily into most body tissues and fluids, with the exception of the brain and spinal fluid. </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Metabolism and Excretion</content>
+                           <br/>
+                           <br/> The half‑life of amoxicillin after the oral administration of amoxicillin and clavulanate potassium is approximately 1.3 hours and that of clavulanic acid is approximately 1 hour.</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Amoxicillin and Clavulanate Potassium for Oral Suspension<br/>
+                              <br/>
+                           </content>Following administration of a single 250 mg/125 mg or 500 mg/125 mg tablet, approximately 50 to 70% of amoxicillin and approximately 25 to 40% of clavulanic acid are excreted unchanged in urine during the first 6 hours.<br/>
+                           <br/>
+                           <content styleCode="underline">Specific Populations:</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Pediatric Patients:<br/>
+                              <br/>
+                           </content>
+                           <content styleCode="italics">
+                              <content styleCode="underline">Amoxicillin and Clavulanate Potassium for Oral Suspension</content>
+                           </content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>The pharmacokinetics of amoxicillin and clavulanate potassium for oral suspension were evaluated in 19 pediatric patients (8 months to 11 years) receiving amoxicillin and clavulanate potassium for oral suspension at 45 mg/kg every 12 hours with a snack or meal. Mean pharmacokinetic parameters are listed in Table 10.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 10: Mean (±SD) Pharmacokinetic Parameters Following Administration of </content>
+                           <content styleCode="bold">Amoxicillin and Clavulanate Potassium for Oral Suspension (45 mg/kg) Every 12 Hours in Pediatric Patients*</content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="38%"/>
+                              <col width="30%"/>
+                              <col width="31%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">Parameter</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Amoxicillin</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">Clavulanate</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">C<sub>max</sub> (mcg/mL) <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">15.7 ± 7.7 <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">1.7 ± 0.9 <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">T<sub>max</sub> (hr) <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">2 (1 to 4) <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">1.1 (1 to 4) <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">AUC<sub>0-T</sub> (mcg*hr/mL) <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">59.8 ± 20<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">4 ± 1.9 <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">T<sub>½</sub> (hr) <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">1.4 ± 0.3 <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">1.1 ± 0.3 <br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" valign="top">CL/F (L/hr/kg) <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">0.9 ± 0.4 <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">1.1 ± 1.1 <br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <sup>*</sup>Arithmetic mean ± standard deviation, except T<sub>max</sub> values which are medians (ranges).</paragraph>
+                        <paragraph>Oral administration of a single dose of amoxicillin and clavulanate potassium for oral suspension at 45 mg/kg (based on the amoxicillin component) to pediatric patients (9 months to 8 years), yielded the following pharmacokinetic data for amoxicillin in plasma and middle ear fluid (MEF) (Table 11).</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 11: Amoxicillin Concentrations in Plasma and Middle Ear Fluid Following </content>
+                           <content styleCode="bold">Amoxicillin and Clavulanate Potassium for Oral Suspension (45 mg/kg) in Pediatric Patients*</content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="23%"/>
+                              <col width="19%"/>
+                              <col width="30%"/>
+                              <col width="25%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" colspan="2" align="center" valign="middle">
+                                    <content styleCode="bold">Timepoint</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">Amoxicillin concentration in plasma (mcg/mL)</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">Amoxicillin concentration in MEF (mcg/mL)</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="middle">1 hour<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">mean<br/>median<br/>range<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">7.7<br/>9.3<br/>1.5 to 14<br/>(n=5)<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">3.2<br/>3.5<br/>0.2 to 5.5<br/>(n=4)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="middle">2 hour<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">mean<br/>median<br/>range<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">15.7<br/>13<br/>11 to 25<br/>(n=7)<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">3.3<br/>2.4<br/>1.9 to 6<br/>(n=5)<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="center" valign="middle">3 hour<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">mean<br/>median<br/>range<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">13<br/>12<br/>5.5 to 21<br/>(n=5)<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">5.8<br/>6.5<br/>3.9 to 7.4<br/>(n=5)<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <sup>*</sup>Dose administered immediately prior to eating.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Drug Interaction Studies</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="italics">Clinical Studies </content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>Concurrent administration of probenecid delays amoxicillin excretion but does not delay renal excretion of clavulanic acid <content styleCode="italics">[see <linkHtml href="#Section_7.1">Drug Interactions (7.1)</linkHtml>]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_12.4">
+                     <id root="a34def58-af55-41ab-a9df-14b58bdc2a9b"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>12.4 Microbiology</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Mechanism of Action </content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>Amoxicillin binds to penicillin-binding proteins within the bacterial cell wall and inhibits bacterial cell wall synthesis. Clavulanic acid is a beta-lactam, structurally related to penicillin, that may inactivate certain beta‑lactamase enzymes.</paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Resistance</content>
+                           <br/>
+                           <br/> Resistance to penicillins may be mediated by destruction of the beta-lactam ring by a beta-­lactamase, altered affinity of penicillin for target, or decreased penetration of the antibacterial drug to reach the target site. Amoxicillin alone is susceptible to degradation by beta‑lactamases, and therefore its spectrum of activity does not include bacteria that produce these enzymes.<br/>
+                           <br/>
+                           <content styleCode="underline">Antimicrobial Activity</content>
+                           <br/>
+                           <br/> Amoxicillin and clavulanic acid has been shown to be active against most isolates of the following microorganisms, both <content styleCode="italics">in vitro </content>and in clinical infections <content styleCode="italics">[see <linkHtml href="#Section_1">Indications and Usage (1)</linkHtml>]</content>.<br/>
+                           <br/>
+                           <content styleCode="bold">Acute Bacterial Sinusitis</content>
+                        </paragraph>
+                        <paragraph>Gram-positive bacteria: </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Staphylococcus aureus </content>(methicillin-susceptible) </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Streptococcus pneumoniae </content>
+                        </paragraph>
+                        <paragraph>Gram-negative bacteria: </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Haemophilus influenzae </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Haemophilus parainfluenzae</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Klebsiella pneumoniae </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Moraxella catarrhalis </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Recurrent or Persistent Acute Otitis Media </content>
+                        </paragraph>
+                        <paragraph>Gram-positive bacteria: </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Streptococcus pneumoniae </content>
+                        </paragraph>
+                        <paragraph>Gram-negative bacteria: </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Haemophilus influenzae </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Moraxella catarrhalis</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics"> </content>
+                        </paragraph>
+                        <paragraph>The following <content styleCode="italics">in vitro </content>data are available, but their clinical significance is unknown. At least 90 percent of the following bacteria exhibit <content styleCode="italics">in vitro </content>minimum inhibitory concentration (MIC) less than or equal to the susceptible breakpoint for amoxicillin and clavulanic acid against isolates of similar genus or organism group. However, the efficacy of amoxicillin and clavulanic acid in treating clinical infections caused by these bacteria have not been established in adequate and well-controlled trials.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold"> </content>
+                        </paragraph>
+                        <paragraph>Gram-positive bacteria: </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Enterococcus faecalis </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Staphylococcus epidermidis </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Staphylococcus saprophyticus </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Streptococcus pyogenes </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Viridans group Streptococcus </content>
+                        </paragraph>
+                        <paragraph>Gram-negative Bacteria </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Eikenella corrodens</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Proteus mirabilis </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Anaerobic Bacteria </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Bacteroides species including Bacteroides fragilis </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Fusobacterium species </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Peptostreptococcus species<br/>
+                              <br/>
+                           </content>
+                           <content styleCode="underline">Susceptibility Testing:</content>
+                        </paragraph>
+                        <paragraph>
+                           <br/> For specific information regarding susceptibility test interpretive criteria and associated test methods and quality control standards recognized by FDA for this drug, please see https://www.fda.gov/STIC.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_13">
+               <id root="d028b6cf-f116-497d-b05f-82a24420442a"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20260903"/>
+               <component>
+                  <section ID="Section_13.1">
+                     <id root="5a8b70c6-33f5-4943-a4a8-7c95db501c29"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Carcinogenesis</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>Long-term studies in animals have not been performed to evaluate carcinogenic potential.<br/>
+                           <br/>
+                           <content styleCode="underline">Mutagenesis</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>Amoxicillin and clavulanate (4:1 ratio formulation of amoxicillin:clavulanate) was non-mutagenic in the Ames bacterial mutation assay, and the yeast gene conversion assay. Amoxicillin and clavulanate was weakly positive in the mouse lymphoma assay, but the trend toward increased mutation frequencies in this assay occurred at concentrations that were also associated with decreased cell survival. Amoxicillin and clavulanate was negative in the mouse micronucleus test, and in the dominant lethal assay in mice. Clavulanate potassium alone was tested in the Ames bacterial mutation assay and in the mouse micronucleus test and was negative in each of these assays.<br/>
+                           <br/>
+                           <content styleCode="underline">Impairment of Fertility</content>
+                        </paragraph>
+                        <br/>
+                        <paragraph>Amoxicillin and clavulanate (2:1 ratio formulation of amoxicillin:clavulanate) at oral doses of up to 1,200 mg/kg/day was found to have no effect on fertility and reproductive performance in rats. Based on body surface area comparisons, these doses correspond to approximately 4 times the MRHD for adults for amoxicillin trihydrate and 10 times the MRHD for clavulanate potassium.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_14">
+               <id root="5bc78ae2-21a4-456d-8231-8ca7edb4bfb9"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <effectiveTime value="20260903"/>
+               <component>
+                  <section ID="Section_14.1">
+                     <id root="ad782a4c-bad3-467e-9dbd-65aa60fbb15a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>14.4 Acute Bacterial Sinusitis in Adult and Pediatric Patients Weighing ≥40 kg Treated with AUGMENTIN XR Extended-Release Tablets</title>
+                     <text>
+                        <paragraph>Adults with a diagnosis of acute bacterial sinusitis (ABS) were evaluated in 3 clinical studies. In one study, 363 patients were randomized to receive either AUGMENTIN XR Extended-Release Tablets 2,000 mg/125 mg orally every 12 hours or levofloxacin 500 mg orally daily for 10 days in a double‑blind, multicenter, prospective trial. These patients were clinically and radiologically evaluated at the test of cure (day 17 to 28) visit. The combined clinical and radiological responses were 84% for AUGMENTIN XR Extended-Release Tablets and 84% for levofloxacin at the test of cure visit in clinically evaluable patients (95% CI for the treatment difference equals ‑9.4, 8.3). The clinical response rates at the test of cure were 87% and 89%, respectively.</paragraph>
+                        <br/>
+                        <paragraph>The other 2 trials were non‑comparative, multicenter studies designed to assess the bacteriological and clinical efficacy of AUGMENTIN XR Extended-Release Tablets (2,000 mg/125 mg orally every 12 hours for 10 days) in the treatment of 2,288 patients with ABS. Evaluation timepoints were the same as in the prior study. Patients underwent maxillary sinus puncture for culture prior to receiving study medication. Patients with acute bacterial sinusitis due to <content styleCode="italics">S. pneumoniae</content> with reduced susceptibility to penicillin were accrued through enrollment in these 2 open‑label non‑comparative clinical trials. Clinical success rates for key pathogens in these studies are shown in Table 15.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 15: Clinical Success Rates in Patients with Acute Bacterial Sinusitis</content>
+                        </paragraph>
+                        <br/>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="36%"/>
+                              <col width="9%"/>
+                              <col width="6%"/>
+                              <col width="12%"/>
+                              <col width="12%"/>
+                              <col width="9%"/>
+                              <col width="12%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" rowspan="2" valign="top">
+                                    <content styleCode="bold">Penicillin MICs of <content styleCode="italics">S. pneumoniae</content> Isolates</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" colspan="3" align="center" valign="top">
+                                    <content styleCode="bold">Intent-To-Treat</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" colspan="3" align="center" valign="top">
+                                    <content styleCode="bold">Clinically Evaluable</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="center" valign="top">
+                                    <content styleCode="bold">n/N<sup>a</sup>
+                                    </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">%</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">95% CI<sup>b</sup>
+                                    </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">n/N<sup>a</sup>
+                                    </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">%</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">
+                                    <content styleCode="bold">95% CI<sup>b</sup>
+                                    </content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">All <content styleCode="italics">S. pneumoniae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">344/370<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">93<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">-<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">318/326<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">98<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">-<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top"> MIC greater than or equal to <br/> 2.0 mcg/mL<sup>c</sup>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">35/36<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">97<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">85.5, 99.9<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">30/31<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">96<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">83.3, 99.9<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top"> MIC equal to 2.0 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">23/24<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">96<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">78.9, 99.9<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">19/20<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">95<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">75.1, 99.9<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top"> MIC greater than or equal to<br/> 4.0 mcg/mL<sup>d</sup>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">12/12<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">100<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">73.5, 100<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">11/11<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">100<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">71.5, 100<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">
+                                    <content styleCode="italics">H. influenzae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">265/305<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">87<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">-<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">242/259<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">93<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">-<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" valign="top">
+                                    <content styleCode="italics">M. catarrhalis</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">94/105<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">90<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">-<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">86/90<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">96<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="top">-<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <sup>a</sup>n/N equals patients with pathogen eradicated or presumed eradicated/total number of patients.</paragraph>
+                        <paragraph>
+                           <sup>b</sup>Confidence limits calculated using exact probabilities.</paragraph>
+                        <paragraph>
+                           <sup>c</sup>
+                           <content styleCode="italics">S. pneumoniae</content> strains with penicillin MICs of greater than or equal to 2 mcg/mL are considered resistant to penicillin.</paragraph>
+                        <paragraph>
+                           <sup>d</sup>Includes one patient each with <content styleCode="italics">S. pneumoniae</content> penicillin MICs of 8 and 16 mcg/mL.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_14.2">
+                     <id root="a1e2b3d3-8c88-425f-a273-5c43925e72b7"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="Spl Unclassified Section"/>
+                     <title>14.6 Recurrent or Persistent Acute Otitis Media in Pediatric Patients 3 Months to 12 Years Weighing 8 kg to 40 kg Treated with Amoxicillin and Clavulanate Potassium for Oral Suspension</title>
+                     <text>
+                        <paragraph>Two clinical studies were conducted in pediatric patients with acute otitis media. A non-comparative, open-label study assessed the bacteriologic and clinical efficacy of amoxicillin and clavulanate potassium for oral suspension (90/6.4 mg/kg/day, divided every 12 hours) for 10 days in 521 pediatric patients (3 to 50 months) with acute otitis media. The primary objective was to assess bacteriological response in pediatric patients with acute otitis media due to <content styleCode="italics">S. pneumoniae </content>with amoxicillin/clavulanic acid MICs of 4 mcg/mL. The study sought the enrollment of patients with the following risk factors: Failure of antibacterial therapy for acute otitis media in the previous 3 months, history of recurrent episodes of acute otitis media, 2 years or younger, or day care attendance. Prior to receiving amoxicillin and clavulanate potassium for oral suspension, all patients had tympanocentesis to obtain middle ear fluid for bacteriological evaluation. Patients from whom <content styleCode="italics">S. pneumoniae </content>(alone or in combination with other bacteria) was isolated had a second tympanocentesis 4 to 6 days after the start of therapy. Clinical assessments were planned for all patients during treatment (4 to 6 days after starting therapy), as well as 2 to 4 days post-treatment and 15 to 18 days post-treatment. Bacteriological success was defined as the absence of the pretreatment pathogen from the on-therapy tympanocentesis specimen. Clinical success was defined as improvement or resolution of signs and symptoms. Clinical failure was defined as lack of improvement or worsening of signs and/or symptoms at any time following at least 72 hours of amoxicillin and clavulanate potassium for oral suspension; patients who received an additional systemic antibacterial drug for otitis media after 3 days of therapy were considered clinical failures. Bacteriological eradication on therapy (day 4 to 6 visit) in the per protocol population is summarized in Table 17. </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="bold">Table 17: Bacteriologic Eradication Rates in the Per Protocol Population</content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="32%"/>
+                              <col width="22%"/>
+                              <col width="22%"/>
+                              <col width="22%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" colspan="4" align="center" valign="top">
+                                    <content styleCode="bold">Bacteriologic Eradication on Therapy</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="bold">Pathogen</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">n/N</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">%</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">95% CI*</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="middle">All <content styleCode="italics">S. pneumoniae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">121/123<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">98<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(94.3, 99.8)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="middle">
+                                    <content styleCode="italics">S. pneumoniae </content>with penicillin<br/>MIC equal to 2 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">19/19<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">100<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(82.4, 100.0)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="middle">
+                                    <content styleCode="italics">S. pneumoniae </content>with penicillin<br/>MIC equal to 4 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">12/14<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">86<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(57.2, 98.2)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="middle">
+                                    <content styleCode="italics">H. influenzae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">75/81<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">93<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(84.6, 97.2)<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="justify" valign="middle">
+                                    <content styleCode="italics">M. catarrhalis</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">11/11<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">100<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(71.5, 100.0)<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <sup>*</sup>CI equals confidence intervals; 95% CIs are not adjusted for multiple comparisons. </paragraph>
+                        <paragraph>Clinical assessments were made in the per protocol population 2 to 4 days post-therapy and 15 to 18 days post-therapy. Patients who responded to therapy 2 to 4 days post-therapy were followed for 15 to 18 days post-therapy to assess them for acute otitis media. Non-responders at 2 to 4 days post-therapy were considered failures at the latter timepoint. The clinical assessments in the per protocol population are presented in Table 18.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 18: Clinical Assessments in the Per Protocol Population (Includes <content styleCode="italics">S. pneumoniae </content>Patients with Penicillin MICs equal to 2 or 4 mcg/mL*) </content>
+                        </paragraph>
+                        <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                           <colgroup>
+                              <col width="32%"/>
+                              <col width="22%"/>
+                              <col width="22%"/>
+                              <col width="22%"/>
+                           </colgroup>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" colspan="4" align="center" valign="middle">
+                                    <content styleCode="bold">2 to 4 Days Post-Therapy (Primary Endpoint) </content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="bold">Pathogen </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">n/N </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">% </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">95% CI<sup>†</sup>
+                                    </content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">All <content styleCode="italics">S. pneumoniae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">122/137<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">89<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(82.6, 93.7)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="italics">S. pneumoniae </content>with penicillin<br/>MIC equal to 2 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">17/20<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">85<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(62.1, 96.8)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="italics">S. pneumoniae </content>with penicillin<br/>MIC equal to 4 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">11/14<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">79<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(49.2, 95.3)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="italics">H. influenzae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">141/162<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">87<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(80.9, 91.8)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="italics">M. catarrhalis</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">22/26<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">85<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(65.1, 95.6)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" colspan="4" align="center" valign="middle">
+                                    <content styleCode="bold">15 to 18 Days Post-Therapy</content>
+                                    <sup>‡</sup>
+                                    <content styleCode="bold"> (Secondary Endpoint) </content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="middle">
+                                    <content styleCode="bold">Pathogen </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">n/N </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">% </content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">
+                                    <content styleCode="bold">95% CI<sup>†</sup>
+                                    </content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">All <content styleCode="italics">S. pneumoniae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">95/136<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">70<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(61.4, 77.4)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">
+                                    <content styleCode="italics">S. pneumoniae </content>with penicillin<br/>MIC equal to 2 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">11/20<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">55<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(31.5, 76.9)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">
+                                    <content styleCode="italics">S. pneumoniae </content>with penicillin<br/>MIC equal to 4 mcg/mL<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">5/14<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">36<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(12.8, 64.9)<br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">
+                                    <content styleCode="italics">H. influenzae</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">106/156<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">68<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(60, 75.2)<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" align="justify" valign="top">
+                                    <content styleCode="italics">M</content>. <content styleCode="italics">catarrhalis</content>
+                                    <br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">14/25<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">56<br/>
+                                 </td>
+                                 <td styleCode="Rrule" align="center" valign="middle">(34.9, 75.6)<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <content styleCode="italics">
+                              <sup>*</sup>
+                           </content>
+                           <content styleCode="italics">S. pneumoniae</content> strains with penicillin MICs of 2 or 4 mcg/mL are considered resistant to penicillin.</paragraph>
+                        <paragraph>
+                           <sup>†</sup>CI equals confidence intervals; 95% CIs are not adjusted for multiple comparisons. </paragraph>
+                        <paragraph>
+                           <sup>‡</sup>Clinical assessments at 15 to 18 days post-therapy may have been confounded by viral infections and new episodes of acute otitis media with time elapsed post-treatment.</paragraph>
+                        <paragraph>In the intent-to-treat analysis, overall clinical outcomes at 2 to 4 days and 15 to 18 days post- treatment in patients with <content styleCode="italics">S. pneumoniae </content>with penicillin MIC equal to 2 mcg/mL and 4 mcg/mL were 29/41 (71%) and 17/41 (42%), respectively.</paragraph>
+                     </text>
+                     <effectiveTime value="20260903"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_15">
+               <id root="a468cdb8-6bce-45e7-b6b2-470a0bc4df4d"/>
+               <code code="34093-5" codeSystem="2.16.840.1.113883.6.1" displayName="REFERENCES SECTION"/>
+               <title>15 REFERENCES</title>
+               <text>
+                  <paragraph>1. Swanson-Biearman B, Dean BS, Lopez G, Krenzelok EP. The effects of penicillin and cephalosporin ingestions in children less than six years of age. Vet Hum Toxicol. 1988; 30:66-67.</paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_16">
+               <id root="3e61b154-41fe-423c-9ac1-6cc60f30a580"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">How Supplied</content>
+                     <br/>
+                     <content styleCode="bold">
+                        <br/>
+                     </content>
+                     <content styleCode="bold"> Amoxicillin and Clavulanate Potassium for Oral Suspension, USP:</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold"> 600 mg/42.9 mg per 5 mL:</content>White to off-white, strawberry-flavored powder for oral suspension. Following constitution, each 5 mL of oral suspension contains 600 mg of amoxicillin USP as the trihydrate and 42.9 mg of clavulanic acid as the potassium salt (equivalent to 51.1 mg of clavulanate potassium).<br/>
+                     <br/> Bottles of 75 mL NDC 65862-535-75<br/>Bottles of 125 mL NDC 65862-535-13<br/>Bottles of 200 mL NDC 65862-535-02<br/>
+                     <br/>
+                     <content styleCode="underline">Storage</content>
+                     <br/>
+                     <br/>
+                     <content styleCode="bold">Powder for Oral Suspension</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold"> </content>
+                  </paragraph>
+                  <paragraph>Store dry powder at 20º to 25ºC (68º to 77ºF). [See USP Controlled Room Temperature.] </paragraph>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold">Reconstituted Oral Suspension</content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>Store reconstituted amoxicillin and clavulanate potassium for oral suspension in the original container under refrigeration. Discard unused reconstituted suspension after 10 days. A slight color change during storage is normal. <content styleCode="italics">[see <linkHtml href="#Section_2.5">Dosage and Administration (2.7)</linkHtml>]</content>.</paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_17">
+               <id root="39748029-b52e-4680-98b6-29efb55c0aa6"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">Administration Instructions<br/>
+                     </content>
+                     <br/> Advise patients or caregivers that when dosing a child with amoxicillin and clavulanate potassium for oral suspension, they should use a dosing spoon or medicine dropper. Be sure to rinse the spoon or dropper after each use <content styleCode="italics">[see <linkHtml href="#Section_2.5">Dosage and Administration (2.7)</linkHtml>].</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">
+                        <br/> Allergic Reactions<br/>
+                     </content>
+                     <br/> Counsel patients that amoxicillin and clavulanate potassium for oral suspension contains a penicillin class drug product that can cause allergic reactions in some individuals <content styleCode="italics">[see <linkHtml href="#Section_5.1">Warnings and Precautions (5.1</linkHtml>, <linkHtml href="#Section_5.9">5.3)</linkHtml>]</content>.<br/>
+                     <content styleCode="underline">
+                        <br/> Severe Cutaneous Adverse Reactions (SCAR</content>)<br/>
+                     <br/> Advise patients about the signs and symptoms of serious skin manifestations. Instruct patients to stop taking amoxicillin and clavulanate potassium for oral suspension immediately and promptly report the first signs or symptoms of skin rash, mucosal lesions, or any other sign of hypersensitivity <content styleCode="italics">[see <linkHtml href="#Section_5.2">Warnings and Precautions (5.2)</linkHtml>].<br/>
+                     </content>
+                     <content styleCode="underline">
+                        <br/> Diarrhea<br/>
+                     </content> Counsel patients that diarrhea is a common problem caused by antibacterial drugs, including amoxicillin and clavulanate potassium for oral suspension, which usually ends when the antibacterial is discontinued. Sometimes after starting treatment with antibacterial drugs, patients can develop watery and bloody stools (with or without stomach cramps and fever) even as late as 2 or more months after having taken the last dose of the antibacterial drug. If this occurs, patients should contact their physician as soon as possible. If diarrhea develops and is severe or lasts more than 2 or 3 days, advise the patients to call their doctor <content styleCode="italics">[see <linkHtml href="#Section_5.4">Warnings and Precautions (5.5)</linkHtml>]</content>. </paragraph>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="underline">Risks in Patients with Phenylketonuria</content>
+                     <br/>
+                     <br/> Counsel patients with phenylketonuria that certain amoxicillin and clavulanate potassium for oral suspension contain aspartame, a source of phenylalanine <content styleCode="italics">[see <linkHtml href="#Section_5.7">Warnings and Precautions (5.8)</linkHtml>]:</content>
+                  </paragraph>
+                  <br/>
+                  <list listType="unordered" styleCode="Disc">
+                     <item>Each 5 mL of amoxicillin and clavulanate potassium for oral suspension contains 7.02 mg phenylalanine.</item>
+                  </list>
+                  <paragraph> <content styleCode="underline"> </content>
+                     <content styleCode="underline">Antibacterial Resistance<br/>
+                     </content>
+                     <br/> Patients should be counseled that antibacterial drugs, including amoxicillin and clavulanate potassium for oral suspension, should only be used to treat bacterial infections. Antibacterial drugs do not treat viral infections (e.g., the common cold). When amoxicillin and clavulanate potassium for oral suspension is prescribed to treat a bacterial infection, patients should be told that although it is common to feel better early in the course of therapy, the medication should be taken exactly as directed. Skipping doses or not completing the full course of therapy may: (1) decrease the effectiveness of the immediate treatment, and (2) increase the likelihood that bacteria will develop resistance and will not be treatable by amoxicillin and clavulanate potassium for oral suspension or other antibacterial drugs in the future <content styleCode="italics">[see <linkHtml href="#Section_5.8">Warnings and Precautions (5.9)</linkHtml>]</content>.<br/>
+                     <content styleCode="underline">
+                        <br/> Storage Instructions<br/>
+                     </content>
+                     <br/> Advise patients to keep amoxicillin and clavulanate potassium for oral suspension refrigerated and to shake well before using. Bottles of amoxicillin and clavulanate potassium for oral suspension may contain more liquid than required. Advise patients to follow their doctor’s instructions about the amount to use and the days of treatment required. Discard any unused medicine <content styleCode="italics">[see <linkHtml href="#Section_2.5">Dosage and Administration (2.7)</linkHtml>, <linkHtml href="#Section_16">How Supplied/Storage and Handling (16)</linkHtml>].</content>
+                  </paragraph>
+                  <paragraph>
+                     <br/> The brands listed are trademarks of their respective owners and are not trademarks of the Aurobindo Pharma Limited.<br/>
+                     <br/> Distributed by:<br/>
+                     <content styleCode="bold">Aurobindo Pharma USA, Inc.<br/>
+                     </content>279 Princeton-Hightstown Road<br/>East Windsor, NJ 08520<br/>
+                     <br/> Manufactured by:<br/>
+                     <content styleCode="bold">Aurobindo Pharma Limited<br/>
+                     </content>Hyderabad-500 032, India<br/>
+                     <br/> Revised: 09/2026</paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_19">
+               <id root="6be394b9-ca5a-4b4c-ad5b-4f25540bf31a"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PACKAGE LABEL-PRINCIPAL DISPLAY PANEL - 600 mg/42.9 mg* per 5 mL</title>
+               <text>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold">NDC 65862-535-02<br/> Rx only</content> <br/>
+                     <content styleCode="bold">Amoxicillin and <br/> Clavulanate Potassium for <br/> Oral Suspension, USP</content>
+                     <br/>
+                     <content styleCode="bold">600 mg/42.9 mg* per 5 mL</content>
+                     <br/>
+                     <content styleCode="bold">200 mL when reconstituted</content>
+                     <br/>
+                     <br/>
+                     <content styleCode="bold">AUROBINDO<br/>
+                        <br/>
+                        <renderMultiMedia referencedObject="MM3"/>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260903"/>
+               <component>
+                  <observationMedia ID="MM3">
+                     <text>PACKAGE LABEL-PRINCIPAL DISPLAY PANEL - 600 mg/42.9 mg* per 5 mL</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="amoxiclav-fig1.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

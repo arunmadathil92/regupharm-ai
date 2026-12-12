@@ -1,0 +1,263 @@
+
+CREATE TABLE stg.stg_fda_ingestion_run
+(
+    ingestion_run_id BIGINT
+        GENERATED ALWAYS AS IDENTITY,
+
+    source_system VARCHAR(30) NOT NULL
+        DEFAULT 'FDA',
+
+    api_endpoint TEXT NOT NULL,
+
+    query_parameters JSONB,
+
+    fda_response_meta JSONB,
+
+    run_status VARCHAR(20) NOT NULL
+        DEFAULT 'RUNNING',
+
+    records_received INTEGER NOT NULL DEFAULT 0,
+
+    records_inserted INTEGER NOT NULL DEFAULT 0,
+
+    records_updated INTEGER NOT NULL DEFAULT 0,
+
+    records_skipped INTEGER NOT NULL DEFAULT 0,
+
+    started_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    completed_at TIMESTAMPTZ,
+
+    error_message TEXT,
+
+    CONSTRAINT pk_stg_fda_ingestion_run
+        PRIMARY KEY (ingestion_run_id),
+
+    CONSTRAINT chk_fda_ingestion_run_status
+        CHECK (run_status IN
+            ('RUNNING', 'SUCCESS', 'FAILED', 'PARTIAL')),
+
+    CONSTRAINT chk_fda_ingestion_counts
+        CHECK (
+            records_received >= 0
+            AND records_inserted >= 0
+            AND records_updated >= 0
+            AND records_skipped >= 0
+        )
+);
+
+
+
+CREATE TABLE stg.stg_fda_drug_label
+(
+    fda_drug_label_sk BIGINT
+        GENERATED ALWAYS AS IDENTITY,
+
+    ingestion_run_id BIGINT NOT NULL,
+
+    source_record_id TEXT NOT NULL,
+
+    spl_set_id TEXT,
+
+    effective_time VARCHAR(8),
+
+    label_version TEXT,
+
+    openfda_data JSONB,
+
+    raw_payload JSONB NOT NULL,
+
+    record_hash CHAR(64) NOT NULL,
+
+    api_endpoint TEXT NOT NULL,
+
+    retrieved_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT pk_stg_fda_drug_label
+        PRIMARY KEY (fda_drug_label_sk),
+
+    CONSTRAINT fk_stg_fda_drug_label_run
+        FOREIGN KEY (ingestion_run_id)
+        REFERENCES stg.stg_fda_ingestion_run
+            (ingestion_run_id),
+
+    CONSTRAINT uq_stg_fda_source_record
+        UNIQUE (source_record_id)
+);
+
+
+CREATE TABLE stg.stg_dailymed_document
+(
+    dailymed_document_sk BIGINT
+        GENERATED ALWAYS AS IDENTITY,
+
+    fda_drug_label_sk BIGINT NOT NULL,
+
+    spl_set_id TEXT NOT NULL,
+
+    document_version TEXT,
+
+    effective_time VARCHAR(8),
+
+    xml_file_path TEXT,
+
+    xml_file_size_bytes BIGINT,
+
+    xml_checksum CHAR(64),
+
+    xml_download_status VARCHAR(20)
+        NOT NULL DEFAULT 'PENDING',
+
+    xml_downloaded_at TIMESTAMPTZ,
+
+    pdf_file_path TEXT,
+
+    pdf_file_size_bytes BIGINT,
+
+    pdf_checksum CHAR(64),
+
+    pdf_download_status VARCHAR(20)
+        NOT NULL DEFAULT 'PENDING',
+
+    pdf_downloaded_at TIMESTAMPTZ,
+
+    source_url TEXT,
+
+    last_error TEXT,
+
+    created_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    updated_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT pk_stg_dailymed_document
+        PRIMARY KEY (dailymed_document_sk),
+
+    CONSTRAINT fk_stg_dailymed_fda_label
+        FOREIGN KEY (fda_drug_label_sk)
+        REFERENCES stg.stg_fda_drug_label
+            (fda_drug_label_sk),
+
+    CONSTRAINT uq_dailymed_spl_version
+        UNIQUE (spl_set_id, document_version),
+
+    CONSTRAINT chk_dailymed_xml_status
+        CHECK (xml_download_status IN
+            ('PENDING', 'SUCCESS', 'FAILED', 'NOT_AVAILABLE')),
+
+    CONSTRAINT chk_dailymed_pdf_status
+        CHECK (pdf_download_status IN
+            ('PENDING', 'SUCCESS', 'FAILED', 'NOT_AVAILABLE'))
+);
+
+
+CREATE TABLE cfg.fda_product_selection
+(
+    product_selection_sk BIGINT
+        GENERATED ALWAYS AS IDENTITY,
+
+    product_key TEXT NOT NULL,
+
+    generic_name TEXT NOT NULL,
+
+    brand_name TEXT,
+
+    active_ingredient TEXT NOT NULL,
+
+    strength TEXT,
+
+    dosage_form TEXT,
+
+    route TEXT,
+
+    therapeutic_category VARCHAR(50) NOT NULL,
+
+    product_type VARCHAR(20) NOT NULL,
+
+    selection_status VARCHAR(20) NOT NULL
+        DEFAULT 'CANDIDATE',
+
+    selection_reason TEXT,
+
+    source_query TEXT,
+
+    created_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    updated_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT pk_fda_product_selection
+        PRIMARY KEY (product_selection_sk),
+
+    CONSTRAINT uq_fda_product_key
+        UNIQUE (product_key),
+
+    CONSTRAINT chk_fda_product_category
+        CHECK (therapeutic_category IN (
+            'PAIN_FEVER',
+            'ANTIBIOTICS',
+            'CARDIOVASCULAR',
+            'DIABETES',
+            'RESPIRATORY',
+            'GASTROINTESTINAL',
+            'OTHER'
+        )),
+
+    CONSTRAINT chk_fda_product_type
+        CHECK (product_type IN (
+            'OTC',
+            'PRESCRIPTION'
+        )),
+
+    CONSTRAINT chk_fda_selection_status
+        CHECK (selection_status IN (
+            'CANDIDATE',
+            'SELECTED',
+            'REJECTED'
+        ))
+);
+
+
+ALTER TABLE stg.stg_dailymed_document
+DROP CONSTRAINT fk_stg_dailymed_fda_label;
+
+
+ALTER TABLE stg.stg_dailymed_document
+DROP COLUMN fda_drug_label_sk;
+
+
+
+
+ALTER TABLE stg.stg_dailymed_document
+DROP CONSTRAINT uq_dailymed_spl_version;
+
+ALTER TABLE stg.stg_dailymed_document
+ADD CONSTRAINT uq_dailymed_spl_version
+UNIQUE NULLS NOT DISTINCT (spl_set_id, document_version);
+
+
+
+SELECT
+    conname,
+    pg_get_constraintdef(oid) AS constraint_definition
+FROM pg_constraint
+WHERE conrelid = 'stg.stg_dailymed_document'::regclass
+  AND conname = 'uq_dailymed_spl_version';
+
+
+
+-- FDA label to product mapping
+CREATE INDEX idx_fda_product_label_map_fda_label
+ON cfg.fda_product_label_map (fda_drug_label_sk);
+
+-- DailyMed mapping: FDA label lookup
+CREATE INDEX idx_fda_label_dailymed_map_fda_label
+ON cfg.fda_label_dailymed_map (fda_drug_label_sk);
+
+-- DailyMed mapping: document lookup
+CREATE INDEX idx_fda_label_dailymed_map_document
+ON cfg.fda_label_dailymed_map (dailymed_document_sk);

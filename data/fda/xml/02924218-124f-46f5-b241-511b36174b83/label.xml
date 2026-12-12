@@ -1,0 +1,895 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="http://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 http://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="67603831-69d7-4c18-8ed5-3e17d714b69c"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Wal-Mart DayTime and NiteTime Drug Facts</title>
+   <effectiveTime value="20171103"/>
+   <setId root="02924218-124f-46f5-b241-511b36174b83"/>
+   <versionNumber value="2"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="051957769" root="1.3.6.1.4.1.519.1"/>
+            <name>Wal-Mart Stores Inc</name>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="4ee9a63b-bbdb-42e6-8dad-c33714dd3753"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20171103"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="49035-515" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>equate daytime nitetime</name>
+                        <formCode code="C47916" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen, Doxylamine succinate , Phenylephrine HCl</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="1" value="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="49035-515-05" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20070803"/>
+                                    <high value="20180220"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <part>
+                           <quantity>
+                              <numerator unit="1" value="20"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <name>nitetime</name>
+                              <formCode code="C42954" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CAPSULE, LIQUID FILLED"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>acetaminophen, doxylamine succinate , phenylephrine hcl</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="325"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="6.25"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="V9BI9B5YI2" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DOXYLAMINE SUCCINATE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="95QB77JKPL" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DOXYLAMINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="5"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="04JA59TNSJ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PHENYLEPHRINE HYDROCHLORIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="1WS297W6MV" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>PHENYLEPHRINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="H3R47K3TBD" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C BLUE NO. 1</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="2G86QN327L" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GELATIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="PDC6A3C0OX" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GLYCERIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3OWL53L36A" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MANNITOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3WJQ0SDW1A" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYETHYLENE GLYCOLS</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="FZ989GH94E" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POVIDONES</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYLENE GLYCOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>WATER</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6O92ICV9RU" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SORBITAN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="506T60A25R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SORBITOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="10"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator unit="1" value="2"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code/>
+                                          <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic classCode="OBS">
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                                 <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph final"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20070803"/>
+                                    <high value="20180220"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48333" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLUE" xsi:type="CE">
+                                    <originalText>transparent</originalText>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value unit="mm" value="20" xsi:type="PQ"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48336" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CAPSULE" xsi:type="CE">
+                                    <originalText>softgel</originalText>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value value="1" xsi:type="INT"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value xsi:type="ST">L247</value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                        <part>
+                           <quantity>
+                              <numerator unit="1" value="20"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <name>daytime</name>
+                              <formCode code="C42954" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CAPSULE, LIQUID FILLED"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>acetaminophen, phenylephrine hcl</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="325"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="5"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="04JA59TNSJ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PHENYLEPHRINE HYDROCHLORIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="1WS297W6MV" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>PHENYLEPHRINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="H77VEI93A8" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C YELLOW NO. 6</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="2G86QN327L" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GELATIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="PDC6A3C0OX" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GLYCERIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3OWL53L36A" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MANNITOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3WJQ0SDW1A" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYETHYLENE GLYCOLS</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="FZ989GH94E" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POVIDONES</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYLENE GLYCOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>WATER</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6O92ICV9RU" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SORBITAN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="506T60A25R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SORBITOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="10"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator unit="1" value="2"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code/>
+                                          <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic classCode="OBS">
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                                 <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph final"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20070803"/>
+                                    <high value="20180220"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48331" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORANGE" xsi:type="CE">
+                                    <originalText>light;transparent</originalText>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value unit="mm" value="20" xsi:type="PQ"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48336" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CAPSULE" xsi:type="CE">
+                                    <originalText>softgel</originalText>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value value="1" xsi:type="INT"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value xsi:type="ST">L565</value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                           <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph final"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="20070803"/>
+                              <high value="20180220"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Active_Ingredient_id_57eaec98-1919-4533-88e9-5c7404ca2dfc">
+               <id root="3d9d99ea-9baf-42e3-97e6-9477c394eca9"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>Active ingredient for Nighttime Sinus (in each softgel)</title>
+               <text>
+                  <paragraph>Acetaminophen 325 mg </paragraph>
+                  <paragraph>Doxylamine succinate 6.25 mg </paragraph>
+                  <paragraph>Phenylephrine HCl 5 mg </paragraph>
+               </text>
+               <effectiveTime value="20101206"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Active_Ingredient_id_30ef0326-2621-4058-9aba-4c35095c3f5e">
+               <id root="0d70595c-cc58-46cc-971a-1bb6c92050b8"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>Active ingredient for Daytime Sinus (in each softgel)</title>
+               <text>
+                  <paragraph>Acetaminophen 325 mg </paragraph>
+                  <paragraph>Phenylephrine HCl 5 mg  </paragraph>
+               </text>
+               <effectiveTime value="20120215"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Purpose_id_628804e2-4ea1-4091-8e5d-4a5db78cc8c8">
+               <id root="c4eccce1-3aab-48e5-97a5-866397ca4476"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>Purpose (for Nighttime Sinus)</title>
+               <text>
+                  <paragraph>Pain reliever</paragraph>
+                  <paragraph>Antihistamine</paragraph>
+                  <paragraph>Nasal decongestant</paragraph>
+               </text>
+               <effectiveTime value="20101206"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Purpose_id_07bd40d3-1f4c-4921-9dc5-318d20e3db5f">
+               <id root="94e0deb7-cfc7-42db-8bec-55e327b1663a"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>Purpose (for Daytime Sinus)</title>
+               <text>
+                  <paragraph>Pain reliever</paragraph>
+                  <paragraph>Nasal decongestant</paragraph>
+               </text>
+               <effectiveTime value="20120215"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_indications_id_b5c91e65-6fd3-4385-aa1b-626082988300">
+               <id root="29482216-bca4-4ede-8305-7ff383100430"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses</title>
+               <text>
+                  <paragraph>temporarily relieves nasal and sinus symptoms:</paragraph>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>sinus pain </item>
+                     <item>
+                        <caption>•</caption>headache  </item>
+                     <item>
+                        <caption>•</caption>nasal and sinus congestion              </item>
+                     <item>
+                        <caption>•</caption>runny nose and sneezing (Nighttime Sinus only)</item>
+                  </list>
+               </text>
+               <effectiveTime value="20171103"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_warnings_id_e150a31f-2d51-49ba-88c8-41ed3431bf54">
+               <id root="7ad039e1-12db-4c74-9da5-72e62272e02b"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings</title>
+               <text>
+                  <paragraph>Liver warning: These products contain acetaminophen. Severe liver damage may occur if you take </paragraph>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>more than 12 softgels in 24 hours (Nighttime) or more than 12 softgels in 24 hours (Daytime), which is the maximum daily amount</item>
+                     <item>
+                        <caption>•</caption>with other drugs containing acetaminophen</item>
+                     <item>
+                        <caption>•</caption>3 or more alcoholic drinks every day while using these products</item>
+                  </list>
+               </text>
+               <effectiveTime value="20171103"/>
+               <component>
+                  <section ID="i4i_OTC_Do_not_use_id_f634b580-574e-4dab-88cf-31af5cf681e2">
+                     <id root="8e0fa362-9126-4bd7-bab7-e054837b7f91"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use</title>
+                     <text>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</item>
+                           <item>
+                              <caption>•</caption>if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric or emotional conditions, or Parkinson’s disease), or for 2 weeks after stopping the MAOI drug.  If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product. </item>
+                           <item>
+                              <caption>•</caption>to make a child sleepy </item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20171103"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Ask_Doctor_id_f00564e5-87ab-4c53-a6b8-12535fa2b740">
+                     <id root="00dbd46b-022f-47e6-ac87-973529d40554"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if you have </title>
+                     <text>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>liver disease</item>
+                           <item>
+                              <caption>•</caption>heart disease   </item>
+                           <item>
+                              <caption>•</caption>thyroid disease</item>
+                           <item>
+                              <caption>•</caption>diabetes        </item>
+                           <item>
+                              <caption>•</caption>high blood pressure </item>
+                           <item>
+                              <caption>•</caption>trouble urinating due to an enlarged prostate gland </item>
+                           <item>
+                              <caption>•</caption>a breathing problem such as emphysema or chronic bronchitis (Nighttime Sinus only)</item>
+                           <item>
+                              <caption>•</caption>glaucoma (Nighttime Sinus only)</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20171103"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Ask_Doctor_Pharmacist_id_dc600390-924a-4dc4-8bc4-87ae0e80557f">
+                     <id root="010d5574-2d1e-46d9-b688-a22817e1a22f"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if you are </title>
+                     <text>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>taking sedatives or tranquilizers  </item>
+                           <item>
+                              <caption>•</caption>taking the blood thinning drug warfarin</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20171103"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_When_Using_id_a7eca6bd-b0ad-45c1-8616-81fce09738d5">
+                     <id root="1c677f18-70b9-4c06-9324-8697a8c7c581"/>
+                     <code code="50567-7" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - WHEN USING SECTION"/>
+                     <title>When using these products</title>
+                     <text>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>do not use more than directed</item>
+                        </list>
+                        <paragraph>In addition, when using Nighttime Sinus:</paragraph>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>excitability may occur, especially in children</item>
+                           <item>
+                              <caption>•</caption>marked drowsiness may occur</item>
+                           <item>
+                              <caption>•</caption>avoid alcoholic drinks </item>
+                           <item>
+                              <caption>•</caption>be careful when driving a motor vehicle or operating machinery</item>
+                           <item>
+                              <caption>•</caption>alcohol, sedatives and tranquilizers may increase drowsiness</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20171103"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Stop_Use_id_6aa1c07d-aebd-44fd-9b09-3b24fb544863">
+                     <id root="2e343019-c950-403f-9250-5e3e1283cd13"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if    </title>
+                     <text>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>redness or swelling is present </item>
+                           <item>
+                              <caption>•</caption>pain or nasal congestion gets worse or lasts more than 7 days</item>
+                           <item>
+                              <caption>•</caption>you get nervous, dizzy or sleepless</item>
+                           <item>
+                              <caption>•</caption>fever gets worse or lasts more than 3 days</item>
+                           <item>
+                              <caption>•</caption>new symptoms occur </item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20171103"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Pregancy_Breastfeeding_id_e59bbc19-b2c9-4ab2-b55c-5096a3430076">
+                     <id root="a32349a5-6306-426a-8a04-a8b9746dfd7e"/>
+                     <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+                     <title>If pregnant or breast-feeding,</title>
+                     <text>
+                        <paragraph>ask a health professional before use.</paragraph>
+                     </text>
+                     <effectiveTime value="20120215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Keep_Away_Children_id_38e0d3d1-f04f-4d76-8697-38538abaf600">
+                     <id root="0dc73399-f979-40a8-8a90-7000e1bf67e2"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <title>Keep out of reach of children.</title>
+                     <text>
+                        <paragraph>In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222) Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20120215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_dosage_admin_id_dbda2244-c78a-46ed-8ae2-4eda84e5de02">
+               <id root="dca04876-f926-4900-b1eb-6c8e175b906b"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions</title>
+               <text>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>take only as recommended - see Liver warning</item>
+                     <item>
+                        <caption>•</caption>do not exceed 6 doses per 24 hours</item>
+                  </list>
+                  <paragraph>Nighttime Sinus </paragraph>
+                  <table width="100%">
+                     <col width="57%"/>
+                     <col width="43%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Botrule Lrule Toprule " valign="top">
+                              <paragraph>adults and children 12 years and over</paragraph>
+                           </td>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>2 softgels with water every</paragraph>
+                              <paragraph>4-6 hours</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Botrule " valign="top">
+                              <paragraph>children 4 to under 12 years</paragraph>
+                           </td>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>ask a doctor</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Botrule Lrule " valign="top">
+                              <paragraph>children under 4 years</paragraph>
+                           </td>
+                           <td styleCode="Rrule Botrule Lrule " valign="top">
+                              <paragraph>do not use</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>Daytime Sinus</paragraph>
+                  <table width="100%">
+                     <col width="57%"/>
+                     <col width="43%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Botrule Lrule Toprule " valign="top">
+                              <paragraph>adults and children 12 years and over</paragraph>
+                           </td>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>2 softgels with water every</paragraph>
+                              <paragraph>4 hours</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Botrule " valign="top">
+                              <paragraph>children 4 to under 12 years</paragraph>
+                           </td>
+                           <td styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>ask a doctor</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Botrule Lrule " valign="top">
+                              <paragraph>children under 4 years</paragraph>
+                           </td>
+                           <td styleCode="Rrule Botrule Lrule " valign="top">
+                              <paragraph>do not use</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>when using other Daytime or Nighttime products, carefully read each  label to insure correct dosing</item>
+                  </list>
+               </text>
+               <effectiveTime value="20171103"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_storage_id_8e1a3c37-540a-4df1-ba15-588eb70e6c13">
+               <id root="a941873d-ba02-419d-8296-783b73d8b9a3"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <title>Other information</title>
+               <text>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>store at 20°-25°C (68°-77°F) </item>
+                  </list>
+               </text>
+               <effectiveTime value="20171103"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_inactive_ingredients_id_6e4ecdcf-170b-49d4-8cc6-3a4ed58b9bd1">
+               <id root="1c6ebf8e-86b2-42ef-a2ee-44c6101ab3b6"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients</title>
+               <text>
+                  <paragraph>Nighttime Sinus edible ink, FD&amp;C blue no. 1, gelatin, glycerin, mannitol, polyethylene glycol, povidone, propylene glycol, purified water, sorbitan, sorbitol</paragraph>
+                  <paragraph>Daytime Sinus edible ink, FD&amp;C yellow no. 6, gelatin, glycerin, mannitol, polyethylene glycol, povidone, propylene glycol, purified water, sorbitan, sorbitol</paragraph>
+               </text>
+               <effectiveTime value="20101206"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Questions_id_eb770753-e5a8-4ebd-a92c-58a9fcf19d8e">
+               <id root="1fb5cba3-ef05-4597-b88d-32b991c77f6d"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>Questions or comments?</title>
+               <text>
+                  <paragraph>1-888-287-1915</paragraph>
+               </text>
+               <effectiveTime value="20120215"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_Principal_display_panel_id_0c559905-b2e7-406d-a132-a49ae4682417">
+               <id root="6a889717-6167-4475-9641-e6083f03e335"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>Package/Label Principal Display Panel</title>
+               <text>
+                  <paragraph>SEE NEW WARNINGS INFORMATION</paragraph>
+                  <paragraph>Compare to DayQuil® Sinus LiquiCaps® &amp; NyQuil® Sinus LiquiCaps® Active Ingredients</paragraph>
+                  <paragraph>Non-Drowsy</paragraph>
+                  <paragraph>DayTime</paragraph>
+                  <paragraph>Sinus</paragraph>
+                  <paragraph>Pain Reliever, Nasal Decongestant</paragraph>
+                  <paragraph>Relief of Your Daytime Sinus Symptoms</paragraph>
+                  <paragraph>Sinus headache and pain - Acetaminophen</paragraph>
+                  <paragraph>Sinus pressure and congestion - Phenylephrine HCl</paragraph>
+                  <paragraph>Alcohol Free and Antihistamine Free</paragraph>
+                  <paragraph>Actual Size</paragraph>
+                  <paragraph>NiteTime</paragraph>
+                  <paragraph>Sinus</paragraph>
+                  <paragraph>Pain Reliever, Antihistamine, Nasal Decongestant</paragraph>
+                  <paragraph>Relief of Your Nighttime Sinus Symptoms</paragraph>
+                  <paragraph>Sinus headache and pain - Acetaminophen</paragraph>
+                  <paragraph>Runny nose - Doxylamine Succinate</paragraph>
+                  <paragraph>Sinus pressure and congestion - Phenylephrine HCl</paragraph>
+                  <paragraph>Alcohol Free</paragraph>
+                  <paragraph>Actual Size</paragraph>
+                  <renderMultiMedia ID="id612" referencedObject="id_adc54d1e-94ff-41e2-a3f9-aab24db2fec6">
+                     <caption>DayTime and NiteTime Carton Image 1 </caption>
+                  </renderMultiMedia>
+                  <renderMultiMedia ID="id615" referencedObject="id_cbea273d-a33e-4bd9-907d-c0bef6efc734">
+                     <caption>DayTime and NiteTime Carton Image 1 </caption>
+                  </renderMultiMedia>
+                  <paragraph>DayTime and NiteTime Carton Image 2 </paragraph>
+               </text>
+               <effectiveTime value="20171103"/>
+               <component>
+                  <observationMedia ID="id_adc54d1e-94ff-41e2-a3f9-aab24db2fec6">
+                     <text>DayTime and NiteTime Carton Image 1</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="image-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="id_cbea273d-a33e-4bd9-907d-c0bef6efc734">
+                     <text>DayTime and NiteTime Carton Image 2</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="image-02.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

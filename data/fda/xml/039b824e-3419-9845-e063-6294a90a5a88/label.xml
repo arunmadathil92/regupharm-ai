@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="0b65287a-963d-b4ed-e063-6394a90aa521"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Mucinex® Fast-Max Cold &amp; Flu Arctic Burst and Nightshift Severe Cold &amp; Flu Arctic Burst</title>
+   <effectiveTime value="20231130"/>
+   <setId root="039b824e-3419-9845-e063-6294a90a5a88"/>
+   <versionNumber value="4"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="081049410"/>
+            <name>RB Health (US) LLC</name>
+            <assignedEntity>
+               <assignedOrganization/>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="0b6579e9-6b49-f5f4-e063-6394a90a0297"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20231130"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="72854-135" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Mucinex Fast-Max Cold and Flu Arctic Burst and Nightshift Severe Cold and Flu Arctic Burst</name>
+                        <formCode code="C47916" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen, Dextromethorphan Hydrobromide, Guaifenesin, Phenylephrine Hydrochloride, Triprolidine Hydrochloride</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <asContent>
+                           <quantity>
+                              <numerator value="1" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="72854-135-26" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43198" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACKAGE, COMBINATION"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20210601"/>
+                                    <high value="20230515"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <part>
+                           <quantity>
+                              <numerator value="180" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <code code="72854-250" codeSystem="2.16.840.1.113883.6.69"/>
+                              <name>Mucinex Nightshift Severe Cold and Flu Arctic Burst</name>
+                              <formCode code="C42986" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="SOLUTION"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>acetaminophen, dextromethorphan hydrobromide, phenylephrine hydrochloride, and triprolidine hydrochloride</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3VRD35U26C" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>AMMONIUM GLYCYRRHIZATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="XF417D3PSL" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ANHYDROUS CITRIC ACID</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="35SW5USQ3G" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>D&amp;C YELLOW NO. 10</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="7FLD91C86K" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>EDETATE DISODIUM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="H3R47K3TBD" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C BLUE NO. 1</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="PDC6A3C0OX" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GLYCERIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYLENE GLYCOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="OJ245FE5EU" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SODIUM BENZOATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="506T60A25R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SORBITOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SUCRALOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>WATER</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="TTV12P4NEE" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>XANTHAN GUM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="650"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="20"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DEXTROMETHORPHAN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="10"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="04JA59TNSJ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PHENYLEPHRINE HYDROCHLORIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="1WS297W6MV" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>PHENYLEPHRINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="2.5"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="YAN7R5L890" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TRIPROLIDINE HYDROCHLORIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="2L8T9S52QM" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>TRIPROLIDINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="180" unit="mL"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="72854-250-66" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic>
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C102842" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 9: Other Type of Part 3 Combination Product (e.g., Drug/Device/Biological Product)" xsi:type="CV"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="M012" root="2.16.840.1.113883.3.9421"/>
+                                 <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20210701"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48333" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="blue" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C73403" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MENTHOL" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                        <part>
+                           <quantity>
+                              <numerator value="180" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <code code="72854-133" codeSystem="2.16.840.1.113883.6.69"/>
+                              <name>Mucinex Fast-Max Cold and Flu Arctic Burst<suffix>Maximum Strength</suffix>
+                              </name>
+                              <formCode code="C42986" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="SOLUTION"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>acetaminophen, dextromethorphan hydrobromide, guaifenesin, and phenylephrine hydrochloride</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="XF417D3PSL" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ANHYDROUS CITRIC ACID</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="35SW5USQ3G" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>D&amp;C YELLOW NO. 10</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="7FLD91C86K" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>EDETATE DISODIUM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="H3R47K3TBD" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C BLUE NO. 1</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="PDC6A3C0OX" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GLYCERIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="8D4SNN7V92" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYL GALLATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYLENE GLYCOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="OJ245FE5EU" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SODIUM BENZOATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="1Q73Q2JULR" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SODIUM CITRATE, UNSPECIFIED FORM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="506T60A25R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SORBITOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SUCRALOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>WATER</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="TTV12P4NEE" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>XANTHAN GUM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="650"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="20"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DEXTROMETHORPHAN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="400"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="495W7451VQ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>GUAIFENESIN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="495W7451VQ" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>GUAIFENESIN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="10"/>
+                                    <denominator unit="mL" value="20"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="04JA59TNSJ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PHENYLEPHRINE HYDROCHLORIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="1WS297W6MV" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>PHENYLEPHRINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="180" unit="mL"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="72854-133-66" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic>
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C102842" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 9: Other Type of Part 3 Combination Product (e.g., Drug/Device/Biological Product)" xsi:type="CV"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="M012" root="2.16.840.1.113883.3.9421"/>
+                                 <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20210701"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48329" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="green" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C73403" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MENTHOL" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="M012" root="2.16.840.1.113883.3.9421"/>
+                           <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="20210601"/>
+                              <high value="20250515"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-963e-b4ed-e063-6394a90aa521"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Drug Facts</content>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20221215"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-963f-b4ed-e063-6394a90aa521"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <section ID="id_link_039c3a30-6f40-23c1-e063-6394a90ace01">
+                     <id root="0b65287a-9640-b4ed-e063-6394a90aa521"/>
+                     <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+                     <text>
+                        <table width="65%">
+                           <col align="left" valign="top" width="60%"/>
+                           <col align="right" valign="top" width="40%"/>
+                           <thead>
+                              <tr>
+                                 <th>
+                                    <content styleCode="italics">Active ingredients (in each 20 mL)</content>
+                                    <br/>
+                                 </th>
+                                 <th>
+                                    <content styleCode="italics">Purposes</content>
+                                 </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr>
+                                 <td>Dextromethorphan HBr 20 mg</td>
+                                 <td>Cough suppressant</td>
+                              </tr>
+                              <tr>
+                                 <td>Guaifenesin 400 mg</td>
+                                 <td>Expectorant</td>
+                              </tr>
+                              <tr>
+                                 <td>Phenylephrine HCl 10mg</td>
+                                 <td>Nasal decongestant</td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <paragraph>ACETAMINOPHEN 650 mg</paragraph>
+                                 </td>
+                                 <td>Pain Reliever</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9641-b4ed-e063-6394a90aa521"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <section ID="id_link_039c64f3-1d12-711f-e063-6294a90aa251">
+                     <id root="0b65287a-9642-b4ed-e063-6394a90aa521"/>
+                     <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+                     <text>
+                        <table width="65%">
+                           <col align="left" valign="top" width="60%"/>
+                           <col align="right" valign="top" width="40%"/>
+                           <thead>
+                              <tr>
+                                 <th>
+                                    <content styleCode="italics">Active ingredients (in each 20 mL)</content>
+                                    <br/>
+                                 </th>
+                                 <th>
+                                    <content styleCode="italics">Purposes</content>
+                                 </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr>
+                                 <td>
+                                    <content styleCode="bold">Acetaminophen 650 mg</content>
+                                 </td>
+                                 <td>
+                                    <content styleCode="bold">Pain reliever/fever reducer</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>Dextromethorphan HBr 20 mg</td>
+                                 <td>Cough suppressant</td>
+                              </tr>
+                              <tr>
+                                 <td>Phenylephrine HCl 10 mg</td>
+                                 <td>Nasal decongestant</td>
+                              </tr>
+                              <tr>
+                                 <td>Triprolidine HCl 2.5 mg</td>
+                                 <td>Antihistamine</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9643-b4ed-e063-6394a90aa521"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses</title>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <section ID="id_link_039c3a30-6f42-23c1-e063-6394a90ace01">
+                     <id root="0b65287a-9644-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Mucinex Fast-Max</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>helps loosen phlegm (mucus) and thin bronchial secretions to rid the bronchial passageways of bothersome mucus and make coughs more productive</item>
+                           <item>temporarily relieves:
+  
+   <list listType="unordered" styleCode="Square">
+                                 <item>cough due to minor throat and bronchial irritation as may occur with the common cold or inhaled irritants</item>
+                                 <item>the intensity of coughing</item>
+                                 <item>nasal congestion due to a cold</item>
+                                 <item>temporarily helps you cough less</item>
+                              </list>
+                           </item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_039c8f42-f62e-f0ff-e063-6394a90a4378">
+                     <id root="0b65287a-9645-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Mucinex Nightshift</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>temporarily relieves these common cold and flu symptoms:
+  
+   <list listType="unordered" styleCode="Square">
+                                 <item>cough</item>
+                                 <item>nasal congestion</item>
+                                 <item>minor aches and pains</item>
+                                 <item>sore throat</item>
+                                 <item>headache</item>
+                                 <item>sinus congestion and pressure</item>
+                                 <item>runny nose</item>
+                                 <item>sneezing</item>
+                                 <item>itching of the nose or throat</item>
+                                 <item>itchy, watery eyes due to hay fever</item>
+                              </list>
+                           </item>
+                           <item>temporarily reduces fever</item>
+                           <item>controls cough to help you get to sleep</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9646-b4ed-e063-6394a90aa521"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings</title>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <section ID="id_link_039c4a1a-cbc8-bd61-e063-6294a90a0cd2">
+                     <id root="0b65287a-9647-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Liver warning (Nightshift only)</title>
+                     <text>
+                        <paragraph>This product contains acetaminophen. Severe liver damage may occur if you take:</paragraph>
+                        <list listType="unordered" styleCode="Square">
+                           <item>more than 4000 mg in 24 hours, which is the maximum daily amount</item>
+                           <item>with other drugs containing acetaminophen</item>
+                           <item>3 or more alcoholic drinks daily while using this product</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_039c3bd4-4d0c-a30a-e063-6294a90aad0e">
+                     <id root="0b65287a-9648-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Allergy alert (Nightshift only)</title>
+                     <text>
+                        <paragraph>Acetaminophen may cause severe skin reactions. Symptoms may include:</paragraph>
+                        <list listType="unordered" styleCode="Square">
+                           <item>skin reddening</item>
+                           <item>blisters</item>
+                           <item>rash</item>
+                        </list>
+                        <paragraph>If a skin reaction occurs, stop use and seek medical help right away.</paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_039c955b-d090-19a6-e063-6394a90a5d65">
+                     <id root="0b65287a-9649-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Sore throat warning (Nightshift only)</title>
+                     <text>
+                        <paragraph>If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_039c6e46-f99b-c744-e063-6294a90a537e">
+                     <id root="0b65287a-964a-b4ed-e063-6394a90aa521"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.
+  
+   <content styleCode="bold">(Nightshift only)</content>
+                           </item>
+                           <item>if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_039c8f42-f630-f0ff-e063-6394a90a4378">
+                     <id root="0b65287a-964b-b4ed-e063-6394a90aa521"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if you have</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>liver disease
+  
+   <content styleCode="bold">(Nightshift only)</content>
+                           </item>
+                           <item>heart disease</item>
+                           <item>high blood pressure</item>
+                           <item>thyroid disease</item>
+                           <item>diabetes</item>
+                           <item>glaucoma
+  
+   <content styleCode="bold">(Nightshift only)</content>
+                           </item>
+                           <item>trouble urinating due to an enlarged prostate gland</item>
+                           <item>a breathing problem such as emphysema or chronic bronchitis
+  
+   <content styleCode="bold">(Nightshift only)</content>
+                           </item>
+                           <item>persistent or chronic cough such as occurs with smoking, asthma, chronic bronchitis, or emphysema</item>
+                           <item>cough that occurs with too much phlegm (mucus)</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-964c-b4ed-e063-6394a90aa521"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if you are</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>taking the blood thinning drug warfarin
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>taking sedatives or tranquilizers
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-964d-b4ed-e063-6394a90aa521"/>
+                     <code code="50567-7" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - WHEN USING SECTION"/>
+                     <title>When using this product</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>
+                              <content styleCode="bold">do not use more than directed</content>
+                           </item>
+                           <item>excitability may occur, especially in children
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>marked drowsiness may occur
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>alcohol, sedatives, and tranquilizers may increase drowsiness
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>avoid alcoholic drinks
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>use caution when driving a motor vehicle or operating machinery
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-964e-b4ed-e063-6394a90aa521"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>nervousness, dizziness, or sleeplessness occur</item>
+                           <item>pain, nasal congestion, or cough gets worse or lasts more than 7 days
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>fever gets worse or lasts more than 3 days
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>redness or swelling is present
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>new symptoms occur
+  
+   <content styleCode="bold">(Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                           </item>
+                           <item>symptoms do not get better within 7 days or occur with fever
+  
+   <content styleCode="bold">(Fast-Max Severe Congestion &amp; Cough Clear &amp; Cool only)</content>
+                           </item>
+                           <item>cough comes back, or occurs with fever, rash, or headache that lasts. These could be signs of a serious condition.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-964f-b4ed-e063-6394a90aa521"/>
+                     <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">If pregnant or breast-feeding,</content>ask a health professional before use.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-9650-b4ed-e063-6394a90aa521"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Keep out of reach of children.</content>In case of overdose, get medical help or contact a Poison Control Center right away.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="odw">
+                     <id root="0b65287a-9651-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Overdose warning (Nightshift Cold &amp; Flu Clear &amp; Cool only)</title>
+                     <text>
+                        <paragraph>Taking more than the recommended dose (overdose) may cause liver damage. Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9652-b4ed-e063-6394a90aa521"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions</title>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <section>
+                     <id root="0b65287a-9653-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Mucinex Fast-Max Severe Congestion &amp; Cough Clear &amp; Cool</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>do not take more than 6 doses in any 24-hour period</item>
+                           <item>measure only with dosing cup provided</item>
+                           <item>do not use dosing cup with other products</item>
+                           <item>dose as follows or as directed by a doctor</item>
+                           <item>adults and children 12 years of age and over: 20 mL in dosing cup provided every 4 hours</item>
+                           <item>children under 12 years of age: do not use</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-9654-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Mucinex Nightshift Cold &amp; Flu Clear &amp; Cool</title>
+                     <text>
+                        <list listType="unordered" styleCode="Square">
+                           <item>
+                              <content styleCode="bold">do not take more than directed (see
+   
+    <linkHtml href="#odw">Overdose warning</linkHtml>)
+  
+   </content>
+                           </item>
+                           <item>do not take more than 4 doses in any 24-hour period</item>
+                           <item>measure only with dosing cup provided</item>
+                           <item>do not use dosing cup with other products</item>
+                           <item>dose as follows or as directed by a doctor</item>
+                           <item>adults and children 12 years of age and over: 20 mL in dosing cup provided every 4 hours</item>
+                           <item>children under 12 years of age: do not use</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9655-b4ed-e063-6394a90aa521"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <title>Other information</title>
+               <text>
+                  <list listType="unordered" styleCode="Square">
+                     <item>each 20 mL contains:
+  
+   <content styleCode="bold">sodium 9 mg (Fast-Max Severe Congestion &amp; Cough Clear &amp; Cool only)</content>and
+  
+   <content styleCode="bold">sodium 16 mg (Nightshift Cold &amp; Flu Clear &amp; Cool only)</content>
+                     </item>
+                     <item>store at 20-25°C (68-77°F)</item>
+                     <item>do not refrigerate</item>
+                  </list>
+               </text>
+               <effectiveTime value="20221215"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9656-b4ed-e063-6394a90aa521"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients</title>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <section>
+                     <id root="0b65287a-9657-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>(Mucinex Fast-Max Severe Congestion &amp; Cough Clear &amp; Cool)</title>
+                     <text>
+                        <paragraph>anhydrous citric acid, D&amp;C yellow no. 10, edetate disodium, FD&amp;C blue no. 1, flavors, glycerin, propyl gallate, propylene glycol, sodium benzoate, sodium citrate, sorbitol, sucralose, water, xanthan gum</paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="0b65287a-9658-b4ed-e063-6394a90aa521"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>(Mucinex Nightshift Cold &amp; Flu Clear &amp; Cool)</title>
+                     <text>
+                        <paragraph>ammonium glycyrrhizate, anhydrous citric acid, D&amp;C yellow no. 10, edetate disodium, FD&amp;C blue no. 1, flavors, glycerin (soy), propylene glycol, sodium benzoate, sorbitol, sucralose, water, xanthan gum</paragraph>
+                     </text>
+                     <effectiveTime value="20221215"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-9659-b4ed-e063-6394a90aa521"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>Questions?</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">1-866-MUCINEX 
+   <br/>  (1-866-682-4639)
+  </content>
+                  </paragraph>
+                  <paragraph>You may also report side effects to this phone number.</paragraph>
+               </text>
+               <effectiveTime value="20221215"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="0b65287a-965a-b4ed-e063-6394a90aa521"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <text>
+                  <paragraph>Dist. by: RB Health (US), Parsippany, NJ 07054-0224</paragraph>
+               </text>
+               <effectiveTime value="20221215"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_039b9ee7-e916-f323-e063-6294a90ab428">
+               <id root="0b65287a-965b-b4ed-e063-6394a90aa521"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PRINCIPAL DISPLAY PANEL - Kit Carton</title>
+               <text>
+                  <paragraph>MAXIMUM STRENGTH</paragraph>
+                  <paragraph>NDC 63824-135-26</paragraph>
+                  <paragraph>Mucinex® 
+  <br/>  FAST-MAX
+ 
+  <sup>®</sup>
+                  </paragraph>
+                  <paragraph>
+                     <sup>Acetaminophen – Pain Reliever/Fever Reducer</sup>
+                  </paragraph>
+                  <paragraph>Dextromethorphan HBr – Cough Suppressant 
+  <br/>  Guaifenesin – Expectorant 
+  <br/>  Phenylephrine HCl – Nasal Decongestant
+ </paragraph>
+                  <list listType="unordered">
+                     <item>Controls Cough</item>
+                     <item>Relieves Nasal &amp; Chest Congestion</item>
+                     <item>Thins &amp; Loosens Mucus</item>
+                  </list>
+                  <paragraph>FOR 
+  <br/>  AGES 12+
+ </paragraph>
+                  <paragraph>TWO – 6 FL OZ (180 mL) bottles</paragraph>
+                  <paragraph>Mucinex® 
+  <br/>  NIGHTSHIFT
+ </paragraph>
+                  <paragraph>Acetaminophen – Pain Reliever/Fever Reducer 
+  <br/>  Dextromethorphan HBr – Cough Suppressant 
+  <br/>  Phenylephrine HCl – Nasal Decongestant 
+  <br/>  Triprolidine HCl – Antihistamine
+ </paragraph>
+                  <paragraph>NIGHTTIME 
+  <br/>  RELIEF FOR A BETTER 
+  <br/>  MORNING
+ </paragraph>
+                  <paragraph>✔ COUGH ✔ FEVER ✔ SORE THROAT 
+  <br/>  ✔ RUNNY NOSE ✔ SNEEZING ✔ NASAL CONGESTION
+ </paragraph>
+                  <paragraph>TOTAL – 12 FL OZ (360 mL)</paragraph>
+                  <paragraph>FOR 
+  <br/>  AGES 12+
+ </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_039b8171-3c36-a477-e063-6394a90a518d"/>
+                     <renderMultiMedia referencedObject="img_039b9cdc-d958-e05c-e063-6394a90aa1dd"/>
+                     <renderMultiMedia referencedObject="img_039b824e-3418-9845-e063-6294a90a5a88"/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20221215"/>
+               <component>
+                  <observationMedia ID="img_039b8171-3c36-a477-e063-6394a90a518d">
+                     <text>Label</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="72854-135 label 1.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="img_039b9cdc-d958-e05c-e063-6394a90aa1dd">
+                     <text>Label</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="72854-135 label 2.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="img_039b824e-3418-9845-e063-6294a90a5a88">
+                     <text>Label</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="72854-135 label 3.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

@@ -1,0 +1,1149 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="5b88e8cd-2fcd-4c22-a4a8-6bb7c401f9fe"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title> Amazon Basics Daytime Nighttime Cold and Flu Drug Facts</title>
+   <effectiveTime value="20260914"/>
+   <setId root="0175332e-9cd9-491b-b6b9-a72ff33f4e7d"/>
+   <versionNumber value="2"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="128990418" root="1.3.6.1.4.1.519.1"/>
+            <name>Amazon.com Services LLC</name>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="d36b19a0-30cb-4a87-b4b8-52a2850d0e79"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20260914"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="72288-744" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Daytime Nighttime Cold and Flu</name>
+                        <formCode code="C47916" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>acetaminophen, dextromethorphan hydrobromide, doxylamine succinate</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="1" value="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="72288-744-72" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20260909"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <part>
+                           <quantity>
+                              <numerator unit="1" value="32"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <code code="72288-710" codeSystem="2.16.840.1.113883.6.69"/>
+                              <name>daytime cold and flu</name>
+                              <formCode code="C42931" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, FILM COATED"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>acetaminophen, dextromethorphan hydrobromide</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="325"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="10"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DEXTROMETHORPHAN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SILICON DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="M28OL1HH48" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CROSCARMELLOSE SODIUM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="2S7830E561" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CROSPOVIDONE, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="GYP6Z2JR6Q" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C YELLOW NO. 6 ALUMINUM LAKE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MAGNESIUM STEARATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MICROCRYSTALLINE CELLULOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="G2M7P15E5P" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYETHYLENE GLYCOL 3350</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="532B59J990" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYVINYL ALCOHOL, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="FZ989GH94E" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POVIDONE, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYLENE GLYCOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>STEARIC ACID</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SUCRALOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TALC</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TITANIUM DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="2"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator unit="1" value="16"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code code="72288-710-32" codeSystem="2.16.840.1.113883.6.69"/>
+                                          <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic classCode="OBS">
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="M012" root="2.16.840.1.113883.3.9421"/>
+                                 <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48331" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORANGE" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value unit="mm" value="19" xsi:type="PQ"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48345" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OVAL" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value value="1" xsi:type="INT"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value xsi:type="ST">71P</value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                        <part>
+                           <quantity>
+                              <numerator unit="1" value="16"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <code code="72288-117" codeSystem="2.16.840.1.113883.6.69"/>
+                              <name>Nighttime Cold and Flu</name>
+                              <formCode code="C42931" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, FILM COATED"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>acetaminophen, dextromethorphan hydrobromide, doxylamine succinate</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="325"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="10"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DEXTROMETHORPHAN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="6.25"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="V9BI9B5YI2" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DOXYLAMINE SUCCINATE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="95QB77JKPL" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DOXYLAMINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SILICON DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="M28OL1HH48" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CROSCARMELLOSE SODIUM</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="2S7830E561" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CROSPOVIDONE, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="CQ3XH3DET6" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>D&amp;C YELLOW NO. 10 ALUMINUM LAKE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="4AQJ3LG584" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C BLUE NO. 2 ALUMINUM LAKE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="GYP6Z2JR6Q" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C YELLOW NO. 6 ALUMINUM LAKE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MAGNESIUM STEARATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MICROCRYSTALLINE CELLULOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="G2M7P15E5P" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYETHYLENE GLYCOL 3350</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="532B59J990" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYVINYL ALCOHOL, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="FZ989GH94E" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POVIDONE, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PROPYLENE GLYCOL</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>STEARIC ACID</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SUCRALOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TALC</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TITANIUM DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="2"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator unit="1" value="8"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code code="72288-117-16" codeSystem="2.16.840.1.113883.6.69"/>
+                                          <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic classCode="OBS">
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="M012" root="2.16.840.1.113883.3.9421"/>
+                                 <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48329" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="GREEN" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value unit="mm" value="19" xsi:type="PQ"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48345" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OVAL" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value value="1" xsi:type="INT"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value xsi:type="ST">13G</value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="M012" root="2.16.840.1.113883.3.9421"/>
+                           <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20260909"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_c328115d-77ca-49c9-898a-3809c60516b3">
+               <id root="c328115d-77ca-49c9-898a-3809c60516b3"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <title>Daytime Cold &amp; Flu</title>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_15704274-BA3C-48EE-B4A3-6FB0ACA4AE66">
+               <id root="ab1b7fc3-030e-441d-a0b6-115828b756f1"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>Active ingredients (in each caplet) </title>
+               <text>
+                  <paragraph>Acetaminophen 325 mg</paragraph>
+                  <paragraph>Dextromethorphan HBr 10 mg</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_8E90D4DF-ABAC-4A8F-A2F2-703111402951">
+               <id root="f5093981-5c38-4be8-a753-65d8fcd42f93"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>Purpose </title>
+               <text>
+                  <paragraph>Pain reliever/fever reducer</paragraph>
+                  <paragraph>Cough suppressant</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_D9436F94-4ED1-4998-BF61-623A4E4E2F27">
+               <id root="f9bf96ad-d082-4208-a3e2-263f4be9f417"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses </title>
+               <text>
+                  <paragraph>temporarily relieves common cold/flu symptoms:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>cough due to minor throat and bronchial irritation</item>
+                     <item>
+                        <caption>•</caption>sore throat</item>
+                     <item>
+                        <caption>•</caption>headache</item>
+                     <item>
+                        <caption>•</caption>minor aches and pains</item>
+                     <item>
+                        <caption>•</caption>fever</item>
+                  </list>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_85275BE0-730B-43DE-AA52-38A056F37494">
+               <id root="82ad0da9-2e3a-4ab5-af5f-f0f2e67a7786"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Liver warning: </content>This product contains acetaminophen. Severe liver damage may occur if you take</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>more than 4,000 mg of acetaminophen in 24 hours</item>
+                     <item>
+                        <caption>•</caption>with other drugs containing acetaminophen</item>
+                     <item>
+                        <caption>•</caption>3 or more alcoholic drinks every day while using this product</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Allergy alert: </content>Acetaminophen may cause severe skin reactions. Symptoms may include:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>skin reddening </item>
+                     <item>
+                        <caption>•</caption>blisters </item>
+                     <item>
+                        <caption>•</caption>rash</item>
+                  </list>
+                  <paragraph>If a skin reaction occurs, stop use and seek medical help right away.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Sore throat warning: </content>If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+               <component>
+                  <section ID="ID_b806028c-e732-42c5-961c-db68017864fb">
+                     <id root="b806028c-e732-42c5-961c-db68017864fb"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</item>
+                           <item>
+                              <caption>•</caption>if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson’s disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.</item>
+                           <item>
+                              <caption>•</caption>if you have ever had an allergic reaction to this product or any of its ingredients</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_af84461f-b418-418a-91f0-6b7d7af222d5">
+                     <id root="af84461f-b418-418a-91f0-6b7d7af222d5"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if you have </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>liver disease</item>
+                           <item>
+                              <caption>•</caption>cough that occurs with too much phlegm (mucus)</item>
+                           <item>
+                              <caption>•</caption>persistent or chronic cough such as occurs with smoking, asthma, or emphysema</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_6ab4b427-7b0c-4fe7-8556-5116a138d72e">
+                     <id root="6ab4b427-7b0c-4fe7-8556-5116a138d72e"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if you are </title>
+                     <text>
+                        <paragraph>taking the blood thinning drug warfarin</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_b8afe574-d3b5-4425-bbea-bf0f4b390aa3">
+                     <id root="b8afe574-d3b5-4425-bbea-bf0f4b390aa3"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>pain or cough gets worse or lasts more than 7 days</item>
+                           <item>
+                              <caption>•</caption>fever gets worse or lasts more than 3 days</item>
+                           <item>
+                              <caption>•</caption>redness or swelling is present</item>
+                           <item>
+                              <caption>•</caption>new symptoms occur</item>
+                           <item>
+                              <caption>•</caption>cough comes back or occurs with rash or headache that lasts.</item>
+                        </list>
+                        <paragraph>These could be signs of a serious condition.</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_b1a37704-6c9c-4c0a-9cd0-fb0d50cf92cb">
+                     <id root="b1a37704-6c9c-4c0a-9cd0-fb0d50cf92cb"/>
+                     <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+                     <title>If pregnant or breast-feeding, </title>
+                     <text>
+                        <paragraph>ask a health professional before use.</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_83499E66-7425-453B-9FCF-25C40F6EC167">
+                     <id root="e084792d-a79d-4b24-bf31-b5c8878b3e9a"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <title>Keep out of reach of children. </title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Overdose warning:</content> In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222). Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_33565725-5643-4CC6-A62F-D3113E84DCBC">
+               <id root="ee3aea90-35f9-4d09-9ec0-a0fad73a3078"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions </title>
+               <text>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>take only as directed - see overdose warning</item>
+                     <item>
+                        <caption>•</caption>do not exceed 8 caplets per 24 hrs</item>
+                  </list>
+                  <table styleCode="Noautorules" width="100%">
+                     <col width="49%"/>
+                     <col width="49%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Toprule " valign="top">
+                              <paragraph>adults &amp; children 12 yrs &amp; over</paragraph>
+                           </td>
+                           <td styleCode="Botrule Lrule Toprule " valign="top">
+                              <paragraph>2 caplets with water every 4 hrs</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule " valign="top">
+                              <paragraph>children 4 to under 12 yrs</paragraph>
+                           </td>
+                           <td styleCode="Lrule Toprule Botrule " valign="top">
+                              <paragraph>ask a doctor</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule Toprule " valign="top">
+                              <paragraph>children under 4 yrs</paragraph>
+                           </td>
+                           <td styleCode="Botrule Lrule Toprule " valign="top">
+                              <paragraph>do not use</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_343fc711-0cec-48ac-a621-bff80ac67e0f">
+               <id root="343fc711-0cec-48ac-a621-bff80ac67e0f"/>
+               <code code="60561-8" codeSystem="2.16.840.1.113883.6.1" displayName="OTHER SAFETY INFORMATION"/>
+               <title>Other information </title>
+               <text>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>store at 20-25°C (68-77°F)</item>
+                  </list>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_6D13571F-9A1B-4A66-822F-338B6E973D68">
+               <id root="0f7a842a-b200-40a8-876a-aca6d853a265"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients </title>
+               <text>
+                  <paragraph>colloidal silicon dioxide, croscarmellose sodium, crospovidone, FD&amp;C yellow #6 aluminum lake, flavor, magnesium stearate, microcrystalline cellulose, polyethylene glycol 3350, polyvinyl alcohol, povidone, pregelatinized starch, propylene glycol, stearic acid, sucralose, talc, titanium dioxide</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_34287d88-ba30-422a-95ef-9b23ed291a2b">
+               <id root="34287d88-ba30-422a-95ef-9b23ed291a2b"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>Questions or comments? </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">1-800-719-9260</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_e7aaf594-5502-4656-a68e-add1c7e1040b">
+               <id root="e7aaf594-5502-4656-a68e-add1c7e1040b"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <title>Nighttime Cold &amp; Flu </title>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_2d405161-441d-4f55-856e-f7ad074d9fbf">
+               <id root="2d405161-441d-4f55-856e-f7ad074d9fbf"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>Active ingredients (in each caplet) </title>
+               <text>
+                  <paragraph>Acetaminophen 325 mg</paragraph>
+                  <paragraph>Dextromethorphan HBr 10 mg</paragraph>
+                  <paragraph>Doxylamine succinate 6.25 mg</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_bf66935d-5e45-402a-b1f1-8db34aed3280">
+               <id root="bf66935d-5e45-402a-b1f1-8db34aed3280"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>Purpose </title>
+               <text>
+                  <paragraph>Pain reliever/fever reducer</paragraph>
+                  <paragraph>Cough suppressant</paragraph>
+                  <paragraph>Antihistamine</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_5E7BDDDE-E1D2-47FD-9F4B-0A55AB78FA19">
+               <id root="27d01a43-776d-41d5-9559-7214a7e14594"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses </title>
+               <text>
+                  <paragraph>temporarily relieves common cold/flu symptoms:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>cough due to minor throat and bronchial irritation</item>
+                     <item>
+                        <caption>•</caption>cough to help you sleep</item>
+                     <item>
+                        <caption>•</caption>sore throat</item>
+                     <item>
+                        <caption>•</caption>headache</item>
+                     <item>
+                        <caption>•</caption>minor aches and pains</item>
+                     <item>
+                        <caption>•</caption>fever</item>
+                     <item>
+                        <caption>•</caption>runny nose and sneezing</item>
+                  </list>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_9C312F36-4D72-4395-8518-DA2E9B4B9B00">
+               <id root="b78f7061-5f90-459b-868c-b9b3a456cd68"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Liver warning: </content>This product contains acetaminophen. Severe liver damage may occur if you take</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>more than 4,000 mg of acetaminophen in 24 hours</item>
+                     <item>
+                        <caption>•</caption>with other drugs containing acetaminophen</item>
+                     <item>
+                        <caption>•</caption>3 or more alcoholic drinks every day while using this product</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Allergy alert: </content>Acetaminophen may cause severe skin reactions. Symptoms may include:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>skin reddening </item>
+                     <item>
+                        <caption>•</caption>blisters </item>
+                     <item>
+                        <caption>•</caption>rash</item>
+                  </list>
+                  <paragraph>If a skin reaction occurs, stop use and seek medical help right away.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Sore throat warning: </content>If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+               <component>
+                  <section ID="ID_01e918f1-fa08-4b87-a47c-52f723270da2">
+                     <id root="01e918f1-fa08-4b87-a47c-52f723270da2"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</item>
+                           <item>
+                              <caption>•</caption>if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson’s disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.</item>
+                           <item>
+                              <caption>•</caption>if you have ever had an allergic reaction to this product or any of its ingredients</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_c991dfc5-4337-4f35-8b00-e91663c0d10a">
+                     <id root="c991dfc5-4337-4f35-8b00-e91663c0d10a"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if you have </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>liver disease</item>
+                           <item>
+                              <caption>•</caption>glaucoma</item>
+                           <item>
+                              <caption>•</caption>cough that occurs with too much phlegm (mucus)</item>
+                           <item>
+                              <caption>•</caption>a breathing problem such as emphysema or chronic bronchitis</item>
+                           <item>
+                              <caption>•</caption>persistent or chronic cough such as occurs with smoking, asthma, or emphysema</item>
+                           <item>
+                              <caption>•</caption>trouble urinating due to an enlarged prostate gland</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_8f7bcee0-28fe-4b8b-a240-5dcc1e84af55">
+                     <id root="8f7bcee0-28fe-4b8b-a240-5dcc1e84af55"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if you are </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>taking sedatives or tranquilizers</item>
+                           <item>
+                              <caption>•</caption>taking the blood thinning drug warfarin</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_43ddfefb-713a-4543-8517-d487e05d756a">
+                     <id root="43ddfefb-713a-4543-8517-d487e05d756a"/>
+                     <code code="50567-7" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - WHEN USING SECTION"/>
+                     <title>When using this product </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>excitability may occur, especially in children</item>
+                           <item>
+                              <caption>•</caption>marked drowsiness may occur</item>
+                           <item>
+                              <caption>•</caption>alcohol, sedatives, and tranquilizers may increase drowsiness</item>
+                           <item>
+                              <caption>•</caption>avoid alcoholic drinks</item>
+                           <item>
+                              <caption>•</caption>be careful when driving a motor vehicle or operating machinery</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_f99d51a3-d80a-4b46-a705-6d45adfc5528">
+                     <id root="f99d51a3-d80a-4b46-a705-6d45adfc5528"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if </title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>pain or cough gets worse or lasts more than 7 days</item>
+                           <item>
+                              <caption>•</caption>fever gets worse or lasts more than 3 days</item>
+                           <item>
+                              <caption>•</caption>redness or swelling is present</item>
+                           <item>
+                              <caption>•</caption>new symptoms occur</item>
+                           <item>
+                              <caption>•</caption>cough comes back or occurs with rash or headache that lasts.</item>
+                        </list>
+                        <paragraph>These could be signs of a serious condition.</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_5af62976-3526-487c-ae8d-c1a0d05f50b6">
+                     <id root="5af62976-3526-487c-ae8d-c1a0d05f50b6"/>
+                     <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+                     <title>If pregnant or breast-feeding, </title>
+                     <text>
+                        <paragraph>ask a health professional before use.</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_0f07a309-bdcc-44aa-881f-6c033f8ef4db">
+                     <id root="0f07a309-bdcc-44aa-881f-6c033f8ef4db"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <title>Keep out of reach of children. </title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Overdose warning: </content>In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222). Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20251113"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_2435A870-B66E-4168-B20A-C2740160F66B">
+               <id root="4394f841-6d25-4eab-b173-ab84cf16f322"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions </title>
+               <text>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>take only as directed - see overdose warning</item>
+                     <item>
+                        <caption>•</caption>do not exceed 8 caplets per 24 hrs</item>
+                  </list>
+                  <table styleCode="Noautorules" width="100%">
+                     <col width="49%"/>
+                     <col width="49%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Toprule " valign="top">
+                              <paragraph>adults &amp; children 12 yrs &amp; over</paragraph>
+                           </td>
+                           <td styleCode="Botrule Lrule Toprule " valign="top">
+                              <paragraph>2 caplets with water every 4 hrs</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule " valign="top">
+                              <paragraph>children 4 to under 12 yrs</paragraph>
+                           </td>
+                           <td styleCode="Lrule Toprule Botrule " valign="top">
+                              <paragraph>ask a doctor</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule Toprule " valign="top">
+                              <paragraph>children under 4 yrs</paragraph>
+                           </td>
+                           <td styleCode="Botrule Lrule Toprule " valign="top">
+                              <paragraph>do not use</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_aff0b282-3be0-4e85-a320-fcdd1ec1ab1e">
+               <id root="aff0b282-3be0-4e85-a320-fcdd1ec1ab1e"/>
+               <code code="60561-8" codeSystem="2.16.840.1.113883.6.1" displayName="OTHER SAFETY INFORMATION"/>
+               <title>Other information </title>
+               <text>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>store at 20-25°C (68-77°F)</item>
+                  </list>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_05af73a8-9aeb-44c5-b07c-9ea273649ea0">
+               <id root="05af73a8-9aeb-44c5-b07c-9ea273649ea0"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients </title>
+               <text>
+                  <paragraph>colloidal silicon dioxide, croscarmellose sodium, crospovidone, D&amp;C yellow #10 aluminum lake, FD&amp;C blue #2 aluminum lake, FD&amp;C yellow #6 aluminum lake, flavor, magnesium stearate, microcrystalline cellulose, polyethylene glycol 3350, polyvinyl alcohol, povidone, pregelatinized starch, propylene glycol, stearic acid, sucralose, talc, titanium dioxide</paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_c3a1dedb-310b-4ccb-86e5-1f775c12a1a2">
+               <id root="c3a1dedb-310b-4ccb-86e5-1f775c12a1a2"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>Questions or comments? </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">1-800-719-9260</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20251113"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_949E8E18-D1DF-4DE6-9132-B14EEE2E5AF9">
+               <id root="10856a85-aaa5-401a-afad-7f1a25e2c02b"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>Package/Label Principal Display Panel </title>
+               <text>
+                  <paragraph>amazon basics</paragraph>
+                  <paragraph>New Formula</paragraph>
+                  <paragraph>Compare to Vicks<sup>®</sup> DayQuil<sup>®</sup> VapoCOOL<sup>®</sup> active ingredients</paragraph>
+                  <paragraph>Daytime Relief</paragraph>
+                  <paragraph>Daytime Cold &amp; Flu</paragraph>
+                  <paragraph>Acetaminophen, Dextromethorphan HBr</paragraph>
+                  <paragraph>Pain Reliever/Fever Reducer, Cough Suppressant</paragraph>
+                  <paragraph>Non – Drowsy</paragraph>
+                  <paragraph>actual size</paragraph>
+                  <paragraph>32 CAPLETS</paragraph>
+                  <paragraph>Vapor Ice<sup>®</sup>
+                  </paragraph>
+                  <paragraph>New Formula</paragraph>
+                  <paragraph>Compare to Vicks<sup>®</sup> NyQuil<sup>®</sup> VapoCOOL<sup>®</sup> active ingredients</paragraph>
+                  <paragraph>Nighttime Relief</paragraph>
+                  <paragraph>Nighttime Cold &amp; Flu</paragraph>
+                  <paragraph>Acetaminophen, Doxylamine Succinate, Dextromethorphan HBr</paragraph>
+                  <paragraph>Pain Reliever/Fever Reducer, Antihistamine, Cough Suppressant</paragraph>
+                  <paragraph>actual size</paragraph>
+                  <paragraph>16 CAPLETS</paragraph>
+                  <paragraph>Vapor Ice<sup>®</sup>
+                  </paragraph>
+                  <renderMultiMedia ID="id-1555460600" referencedObject="f2bb8498-5ae5-495a-8d39-3a187ea60d4e"/>
+                  <renderMultiMedia ID="id277618927" referencedObject="ID_4f15e57f-4671-4655-be7c-711f20a772df"/>
+               </text>
+               <effectiveTime value="20251113"/>
+               <component>
+                  <observationMedia ID="f2bb8498-5ae5-495a-8d39-3a187ea60d4e">
+                     <text>Daytime Nighttime Cold and Flu Carton Image 1</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="55X7285C1_Image_1.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="ID_4f15e57f-4671-4655-be7c-711f20a772df">
+                     <text>Daytime Nighttime Cold and Flu Carton Image 2</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="55X7285C1_Image_2.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

@@ -82,3 +82,38 @@ Never mark planned work as completed without evidence.
 - [x] requirements.txt created
 - [ ] Python version selected
 - [ ] Dependencies selected and pinned
+
+## GitHub and source control
+
+- [x] Git repository initialized
+- [x] Main branch created
+- [x] Git identity configured
+- [x] Initial commit created
+- [x] GitHub authentication completed
+- [x] Origin remote configured
+- [x] Main branch pushed to GitHub
+- [x] Upstream tracking configured
+- [x] Clean working tree verified
+- [ ] Repository visibility independently verified
+
+
+## Current project status (2026-12-12)
+
+This section supersedes earlier "not started" status entries above.
+
+### Completed
+- Local PostgreSQL database `regupharm_ai` is set up with staging, document, core, configuration and AI schemas.
+- FDA label and NDC data are staged; canonical product catalog records have been promoted for acetaminophen and amoxicillin.
+- DailyMed documents have been processed into searchable sections, chunks and pgvector embeddings. Last recorded totals: 400 XML documents, 6,234 sections, 11,125 chunks and 11,125 embeddings.
+- Local Ollama RAG uses `embeddinggemma` for embeddings and `qwen3:1.7b` for answer generation.
+- Hybrid retrieval, product catalog lookup, evidence-focused answers and source citations are implemented.
+- The latest recorded RAG evaluation covered 8 cases. Required phrase and citation checks passed; the patient-specific blood-pressure question correctly abstained.
+
+### Deferred / pending
+- Broader evaluation cases for other drugs and question types are deferred for later.
+- Airflow orchestration is deferred until the manual ETL pipeline is ready.
+- Application API/UI and cloud deployment remain future work.
+- Do not modify the separate `reg_intel` database.
+- Do not commit or push project changes to GitHub.
+
+Continue using: Plan → Document → Execute → Verify → Update status → Proceed.

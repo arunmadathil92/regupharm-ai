@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="http://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 http://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="7ee2690f-e861-3bed-e053-2991aa0a1ed5"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Rugby Pain &amp; Fever APAP Chewable Tablets</title>
+   <effectiveTime value="20190107"/>
+   <setId root="013198b9-3c13-4f75-ab55-6de3598619c7"/>
+   <versionNumber value="6"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="079246066"/>
+            <name>RUGBY LABORATORIES</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <id root="1.3.6.1.4.1.519.1" extension="055942270"/>
+                  <name>Gemini Pharmaceuticals, Inc.</name>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="055942270"/>
+                        <name>Gemini Pharmaceuticals, Inc.</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="0536-1014" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="7ee329d5-7718-736a-e053-2a91aa0ae82f"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20190107"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="0536-1014" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Pain and Fever</name>
+                        <formCode code="C42893" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, CHEWABLE"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="Z0H242BBR1" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ASPARTAME</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="2LRS185U6K" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>D&amp;C RED NO. 27</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3NXW29V3WO" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSES</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3OWL53L36A" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MANNITOL</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="FZ989GH94E" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POVIDONE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="451W47IQ8X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM CHLORIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="AG9B65PV6B" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM STARCH GLYCOLATE TYPE A CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="506T60A25R" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SORBITOL</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SUCRALOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SILICON DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="80"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ACETAMINOPHEN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="30" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43173" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, PLASTIC"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="1" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="0536-1014-07" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="completed"/>
+                                       <effectiveTime>
+                                          <low value="20131201"/>
+                                          <high value="20210531"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="part343" root="2.16.840.1.113883.3.149"/>
+                           <code code="C73604" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph not final"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="20131201"/>
+                              <high value="20210531"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C73365" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BERRY" xsi:type="CE">
+                              <originalText>Natural and Artificial</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48328" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="pink" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText>ROUND BICONVEX TABLET</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">1G</value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="10" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0b57bc-7423-41e1-e053-2991aa0a27d1">
+               <id root="7ee2690f-e86a-3bed-e053-2991aa0a1ed5"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">SAVE CARTON FOR COMPLETE DRUG FACTS</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Drug Facts</content>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20131201"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e56aea7-d713-21dd-e053-2a91aa0a2e95">
+               <id root="7ee2690f-e86c-3bed-e053-2991aa0a1ed5"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Active ingredient (in each chewable tablet)</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>Acetaminophen 80 mg</paragraph>
+               </text>
+               <effectiveTime value="20131201"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0b8efe-d6af-2368-e053-2a91aa0ac72b">
+               <id root="7ee2690f-e862-3bed-e053-2991aa0a1ed5"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Purposes</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>Pain Reliever/Fever Reducer</paragraph>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20131201"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0b9c54-1d13-0fbd-e053-2991aa0a7dee">
+               <id root="7ee2690f-e863-3bed-e053-2991aa0a1ed5"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Uses</content>
+                     </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>temporarily relieves minor aches and pains due to:</item>
+                     <item>the common cold</item>
+                     <item>flu</item>
+                     <item>headache</item>
+                     <item>sore throat</item>
+                     <item>toothache</item>
+                     <item>temporarily reduces fever.</item>
+                  </list>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20131201"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0c09ed-44d0-a0f4-e053-2a91aa0a91ea">
+               <id root="7ee2690f-e864-3bed-e053-2991aa0a1ed5"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Warnings</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Liver Warning:</content> This product contains acetaminophen. Severe liver damage may occur if your child takes
+ </paragraph>
+                  <list listType="unordered">
+                     <item>more than 5 doses in 24 hours, which is the maximum daily amount</item>
+                     <item>with other drugs containing acetaminophen</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Allergy alert:</content> acetaminophen may cause severe skin reactions. Symptoms may include:
+ </paragraph>
+                  <list listType="unordered">
+                     <item>skin reddening</item>
+                     <item>blisters</item>
+                     <item>rash</item>
+                  </list>
+                  <paragraph>If a skin reaction occurs, stop use and seek medical help right away.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Sore throat warning:</content> If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.
+ </paragraph>
+               </text>
+               <effectiveTime value="20171115"/>
+               <component>
+                  <section ID="id_link_5e0c0fa8-60c0-a0fe-e053-2a91aa0a2410">
+                     <id root="7ee2690f-e86d-3bed-e053-2991aa0a1ed5"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Do not use </content>
+                        </paragraph>
+                        <list listType="unordered">
+                           <item>with any other other drug containing acetaminophen (prescription or non prescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or  pharmacist.</item>
+                           <item>if your child is allergic to acetaminophen or any of the inactive ingredients in this product</item>
+                        </list>
+                        <paragraph/>
+                     </text>
+                     <effectiveTime value="20131201"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_5e0c0fa8-60c2-a0fe-e053-2a91aa0a2410">
+                     <id root="7ee2690f-e86e-3bed-e053-2991aa0a1ed5"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Ask a doctor before use if your child has</content> liver disease.
+ </paragraph>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                     </text>
+                     <effectiveTime value="20131201"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_5e0c0fa8-60c4-a0fe-e053-2a91aa0a2410">
+                     <id root="7ee2690f-e86f-3bed-e053-2991aa0a1ed5"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Ask a doctor or pharmacist before use if your child is</content> taking the blood thinning drug warfarin.
+ </paragraph>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph/>
+                     </text>
+                     <effectiveTime value="20131201"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_5e0b68ac-e000-2e42-e053-2a91aa0a7b47">
+                     <id root="7ee2690f-e870-3bed-e053-2991aa0a1ed5"/>
+                     <code code="50567-7" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - WHEN USING SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">When using this product,do not exceed recommended dose (see overdose warning).</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20171115"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_5e0b5805-08b0-3de1-e053-2991aa0ac18c">
+                     <id root="7ee2690f-e871-3bed-e053-2991aa0a1ed5"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Stop use and ask a doctor if</content>
+                        </paragraph>
+                        <list listType="unordered">
+                           <item>pain gets worse or lasts more than 5 days</item>
+                           <item>fever gets worse or lasts more than 3 days</item>
+                           <item>new symptoms occur</item>
+                           <item>redness or swelling is present</item>
+                        </list>
+                        <paragraph>These could be signs of a serious condition.</paragraph>
+                        <paragraph/>
+                     </text>
+                     <effectiveTime value="20131201"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_5e0b68ac-e002-2e42-e053-2a91aa0a7b47">
+                     <id root="7ee2690f-e872-3bed-e053-2991aa0a1ed5"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Keep out of reach of children.</content>
+                        </paragraph>
+                        <paragraph/>
+                        <paragraph/>
+                     </text>
+                     <effectiveTime value="20131201"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_5e0b68ac-e004-2e42-e053-2a91aa0a7b47">
+                     <id root="7ee2690f-e873-3bed-e053-2991aa0a1ed5"/>
+                     <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Overdose warning: </content>In the case of overdose, get medical help or contact a Poison Control Center right away. (1-800- 222-1222). Quick medical attention is critical even if you do not notice any signs or symptoms.
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20171115"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e56b9cc-9ce2-681a-e053-2991aa0aca3c">
+               <id root="7ee2690f-e868-3bed-e053-2991aa0a1ed5"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Directions</content>
+                     </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <content styleCode="bold">this product does not contain directions or warnings for adult use.</content>
+                     </item>
+                     <item>find right dose on chart below. If possible, use weight to dose; otherwise use age.</item>
+                     <item>chew before swallowing</item>
+                     <item>if needed, repeat dose every 4 hours while symptoms last</item>
+                     <item>do not give more than 5 times in 24 hours</item>
+                     <item>do not give more than 5 days unless directed by a doctor</item>
+                  </list>
+                  <table border="0" width="100%">
+                     <tbody>
+                        <tr>
+                           <td>
+                              <content styleCode="bold">Weight</content>
+                           </td>
+                           <td>
+                              <content styleCode="bold">Age</content>
+                           </td>
+                           <td>
+                              <content styleCode="bold">Dosage</content>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td>Under 24 lbs</td>
+                           <td>Under 2 years</td>
+                           <td>Ask a doctor</td>
+                        </tr>
+                        <tr>
+                           <td>24-35 lbs</td>
+                           <td>2-3 years</td>
+                           <td>2 tablets</td>
+                        </tr>
+                        <tr>
+                           <td>36-47 lbs</td>
+                           <td>4-5 years</td>
+                           <td>3 tablets</td>
+                        </tr>
+                        <tr>
+                           <td>48-59 lbs</td>
+                           <td>6-8 years</td>
+                           <td>4 tablets</td>
+                        </tr>
+                        <tr>
+                           <td>60-71 lbs</td>
+                           <td>9-10 years</td>
+                           <td>5 tablets</td>
+                        </tr>
+                        <tr>
+                           <td>72-95 lbs</td>
+                           <td>11 years</td>
+                           <td>6 tablets</td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20171115"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0b7059-8333-64f3-e053-2991aa0a7443">
+               <id root="7ee2690f-e865-3bed-e053-2991aa0a1ed5"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Other information</content>
+                     </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Phenylketonurics: Contains Phenylalanine 14 mg per tablet</item>
+                     <item>Store at room temperature in a dry place</item>
+                  </list>
+               </text>
+               <effectiveTime value="20171115"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0b68ac-e009-2e42-e053-2a91aa0a7b47">
+               <id root="7ee2690f-e866-3bed-e053-2991aa0a1ed5"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Inactive ingredients</content>
+                     </content> Aspartame, Colloidal Silicon Dioxide, D&amp;C Red #27 Lake, Hypromellose, Magnesium Stearate, Mannitol, Natural and Artificial Berry Flavors, Povidone, Pregelatinized Starch, Sodium Chloride, Sodium Starch Glycolate, Sorbitol, Stearic Acid and Sucralose.
+ </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20131201"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0b68ac-e00c-2e42-e053-2a91aa0a7b47">
+               <id root="7ee2690f-e867-3bed-e053-2991aa0a1ed5"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Questions or comments? </content>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Call 1-800-645-2158</content>
+                  </paragraph>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20131201"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0c3967-d2a9-4acb-e053-2a91aa0af2bf">
+               <id root="7ee2690f-e86b-3bed-e053-2991aa0a1ed5"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <text>
+                  <paragraph>Distributed by: 
+  <content styleCode="bold">Rugby Laboratories</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">17177 N. Laurel Park Drive, Suite 233</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Livonia, MI 48152</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">www.rugbylaboratories.com</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">DO NOT USE IF IMPRINTED SAFETY SEAL UNDER CAP IS BROKEN OR MISSING</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20171115"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_5e0a2f58-620d-6102-e053-2a91aa0ad7c5">
+               <id root="7ee2690f-e869-3bed-e053-2991aa0a1ed5"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <text>
+                  <paragraph>Rugby®</paragraph>
+                  <paragraph>See New Warnings Information</paragraph>
+                  <paragraph>NDC 0536-1014-07</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">RELIEVES CHILDREN'S</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Pain and Fever</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">WITHOUT ASPIRIN</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">
+                        <content styleCode="bold">Acetaminophen</content>, 80 mg EACH
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">NATURAL &amp; ARTIFICIAL BERRY FLAVORS</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">30 CHEWABLE TABLETS</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">AGES 2-11</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_5e0c39cc-63b7-30fc-e053-2991aa0a8587"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20171115"/>
+               <component>
+                  <observationMedia ID="img_5e0c39cc-63b7-30fc-e053-2991aa0a8587">
+                     <text>Rugby 0536-1014-07</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="Rugby 0536-1014-07.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

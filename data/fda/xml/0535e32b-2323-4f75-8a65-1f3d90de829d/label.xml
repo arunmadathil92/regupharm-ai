@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="2c292187-51d0-4804-8e7e-03e28f659351"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Pain Aid ESF</title>
+   <effectiveTime value="20221230"/>
+   <setId root="0535e32b-2323-4f75-8a65-1f3d90de829d"/>
+   <versionNumber value="2"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="056481716" root="1.3.6.1.4.1.519.1"/>
+            <name>Cintas Corporation</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <id extension="085752004" root="1.3.6.1.4.1.519.1"/>
+                  <name>Ultra Seal Corporation</name>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id extension="151051757" root="1.3.6.1.4.1.519.1"/>
+                        <name>Ultratab Laboratories, Inc.</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="manufacture"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="42961-047" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="e03490d8-41ef-4ad9-a8fd-a7913488a80d"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL listing data elements section"/>
+               <effectiveTime value="20221230"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="42961-047" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Pain Aid ESF</name>
+                        <formCode code="C42998" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen, Aspirin, Caffeine</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7CVR7L4A2D" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MALTODEXTRIN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5655G9Y8AQ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLYETHYLENE GLYCOL 300</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="390RMW2PEQ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POVIDONE K29/32</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="368GB5141J" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM LAURYL SULFATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5856J3G2A2" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM STARCH GLYCOLATE TYPE A POTATO</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TITANIUM DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="250" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ACETAMINOPHEN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="250" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="R16CO5Y76E" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ASPIRIN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="R16CO5Y76E" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ASPIRIN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="65" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="3G6A5W338E" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CAFFEINE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="3G6A5W338E" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CAFFEINE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="2" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="42961-047-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43199" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACKET"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="12" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="42961-047-02" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator value="125" unit="1"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code code="42961-047-03" codeSystem="2.16.840.1.113883.6.69"/>
+                                          <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                          <asContent>
+                                             <quantity>
+                                                <numerator value="50" unit="1"/>
+                                                <denominator value="1"/>
+                                             </quantity>
+                                             <containerPackagedProduct>
+                                                <code code="42961-047-04" codeSystem="2.16.840.1.113883.6.69"/>
+                                                <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                             </containerPackagedProduct>
+                                             <subjectOf>
+                                                <marketingAct>
+                                                   <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                                   <statusCode code="active"/>
+                                                   <effectiveTime>
+                                                      <low value="20210106"/>
+                                                   </effectiveTime>
+                                                </marketingAct>
+                                             </subjectOf>
+                                          </asContent>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" displayName="Type 0: Not a Combination Product" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="20210106"/>
+                              <high value="20221230"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <approval>
+                           <id extension="part343" root="2.16.840.1.113883.3.149"/>
+                           <code code="C73604" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph not final"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                              <originalText>snow white</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText>ZEE;ESF</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">ZEE;ESF</value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="12" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="c5e50a98-662a-44c5-aad0-f5c71f9b4166"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <text>
+                  <paragraph>Active Ingredient (in each tablet)  Acetaminophen 250 mg, Aspirin 250 mg, Caffeine 65 mg</paragraph>
+               </text>
+               <effectiveTime value="20221230"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="b299b85e-2032-48b9-83ca-7b592d54d560"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <text>
+                  <paragraph>Purpose-Pain reliever, Fever Reducer<br/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="16a65997-7fcf-4667-998e-1efdbd4242b9"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <text>
+                  <paragraph>Uses<br/>■ temporarily relieves pain due to:<br/>■ headache ■ muscular aches ■ colds ■ flu<br/>■ temporarily reduces fever<br/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="ba657f16-46a6-426d-9032-770361623886"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <text>
+                  <paragraph> Directions</paragraph>
+                  <list listType="unordered">
+                     <item>adults: take 2 tablets every 6 hours, not more than 8 tablets in</item>
+                  </list>
+                  <paragraph>24 hours</paragraph>
+                  <list listType="unordered">
+                     <item>children under 12 years: ask a doctor</item>
+                  </list>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="900d9f4c-ec18-421f-9002-19732d88cca0"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <text>
+                  <br/>
+                  <paragraph>Warnings<br/>Reye's syndrome: Children and teenagers who have or are<br/>recovering from chicken pox or flu-like symptoms should not use<br/>this product. When using this product, if changes in behavior with<br/>nausea and vomiting occur, consult a doctor because these<br/>symptoms could be an early sign of Reye's syndrome, a rare but<br/>serious illness.<br/>Allergy alert: Aspirin may cause a severe allergic reaction which<br/>may include:<br/>■ hives ■ facial swelling ■ asthma (wheezing) ■ shock<br/>Liver warning: This product contains acetaminophen. Severe<br/>liver damage may occur if you take ■ more than 8 tablets in 24<br/>hours, which is the maximum daily amount<br/>■ with other drugs containing acetaminophen<br/>■ 3 or more alcoholic drinks every day while using this product<br/>Stomach bleeding warning: This product contains a<br/>nonsteroidal anti-inflammatory drug (NSAID), which may cause<br/>severe stomach bleeding. The chance is higher if you<br/>■ are age 60 or older<br/>■ have had stomach ulcers or bleeding problems<br/>■ take a blood thinning (anticoagulant) or steroid drug<br/>■ take other drugs containing prescription or nonprescription<br/>NSAIDs (aspirin, ibuprofen, naproxen, or others)<br/>■ have 3 or more alcoholic drinks every day while using this product<br/>■ take more or for a longer time than directed<br/>Caffeine warning: The recommended dose of this product<br/>contains about as much caffeine as a cup of coffee. Limit the use of<br/>caffeine-containing medications, foods, or beverages while taking<br/>this product because too much caffeine may cause nervousness,<br/>irritability, sleeplessness, and, occasionally, rapid heart beat.<br/>Do not use<br/>■ if you have ever had an allergic reaction to any other pain<br/>reliever/fever reducer<br/>■ with any other drug containing acetaminophen (prescription<br/>or nonprescription). If you are not sure whether a drug<br/>contains acetaminophen, ask a doctor or pharmacist.<br/>Stop use and ask a doctor if<br/>■ an allergic reaction occurs. Seek medical help right away.<br/>■ you experience any of the following signs of stomach bleeding:<br/>■ feel faint ■ vomit blood ■ have bloody or black stools<br/>■ have stomach pain that does not get better<br/>■ ringing in the ears or loss of hearing occurs<br/>■ pain gets worse or lasts more than 10 days<br/>■ fever gets worse or lasts more than 3 days<br/>■ redness or swelling is present in the painful area<br/>■ any new symptoms appearAsk a doctor before use if you are taking a prescription drug for diabetes, gout, or arthritis■ stomach bleeding warning applies to you■ you have a history of stomach problems, such as heartburn you have asthma, high blood pressure, heart disease, live rdisease, or kidney disease■ you are taking a diuretic</paragraph>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="d0ce90d3-04cf-43cc-bc57-c3e095e39ef8"/>
+               <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+               <text>
+                  <paragraph>If pregnant or breast-feeding baby, ask a health professional  <br/>before use<br/>
+                     <br/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="f5799d0a-40fc-4273-b974-905f44913425"/>
+               <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+               <text>
+                  <paragraph>KEEP OUT OF REACH OF CHILDREN. In case of overdose,  <br/>get medical help or contact a Poison Control Center right away.  <br/>Prompt medical attention is critical for adults as well as for  <br/>children even if you do not notice any signs or symptoms.</paragraph>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="8a24ed10-25a7-4dc9-b9fb-845e2d45ba8b"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <text>
+                  <paragraph>Inactive ingredients cellulose*, hydroxypropyl<br/>methylcellulose, maltodextrin*, polyethylene glycol, povidone,<br/>propylene glycol*, sodium lauryl sulfate*, sodium starch<br/>glycolate, starch, stearic acid, titanium dioxide<br/>*contains one or more of these ingredients<br/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20210106"/>
+            </section>
+         </component>
+         <component>
+            <section>
+               <id root="27d2b164-6a9d-4c1e-933a-1b227fabb504"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <text>
+                  <paragraph>ZEE</paragraph>
+                  <paragraph>painaid ESF</paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="L06e9a145-d592-4b80-919a-3de768b2931b"/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20221230"/>
+               <component>
+                  <observationMedia ID="L06e9a145-d592-4b80-919a-3de768b2931b">
+                     <text>box-01</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="box-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

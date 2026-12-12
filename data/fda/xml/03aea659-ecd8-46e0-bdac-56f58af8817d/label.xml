@@ -1,0 +1,1318 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="9dafcb11-d054-4414-9cad-d67b1550dcea"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>CVS Health<sub>™</sub>   Day and Night Twin Pack     Non-Drowsy Daytime Cold and Flu Relief Single Serve Cups    Nighttime Cold and Flu Relief Single Serve Cups</title>
+   <effectiveTime value="20190726"/>
+   <setId root="03aea659-ecd8-46e0-bdac-56f58af8817d"/>
+   <versionNumber value="3"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="062312574" root="1.3.6.1.4.1.519.1"/>
+            <name>CVS Pharmacy,Inc.</name>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="c4fb47a9-d98f-415f-9904-c6c2025d7385"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20190726"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="59779-690" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>CVS Health Non Drowsy Daytime Cold and Flu Relief And Nighttime Cold and Flu Relief<suffix>Day and Night Twin Pack</suffix>
+                        </name>
+                        <formCode code="C47916" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen ,Dextromethorphan Hydrobromide and Phenylephrine HCl ,Acetaminophen,Dextromethorphan HBR,Doxylamine succinate</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="1" value="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="59779-690-08" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20160815"/>
+                                    <high value="20190722"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C102834" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 1: Convenience Kit of Co-Package" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <part>
+                           <quantity>
+                              <numerator unit="1" value="4"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <name>CVS Health Daytime Cold and Flu Relief<suffix>Daytime</suffix>
+                              </name>
+                              <formCode code="C42973" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="POWDER, FOR SOLUTION"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>Acetaminophen ,Dextromethorphan Hydrobromide and Phenylephrine HCl</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="650"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="20"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DEXTROMETHORPHAN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="10"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="04JA59TNSJ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PHENYLEPHRINE HYDROCHLORIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="1WS297W6MV" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>PHENYLEPHRINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="XF417D3PSL" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ANHYDROUS CITRIC ACID</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="WZB9127XOA" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C RED NO. 40</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="S870P55O2W" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ISOMALT</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SILICON DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SUCRALOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43187" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CUP"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator unit="1" value="4"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code/>
+                                          <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic classCode="OBS">
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                                 <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph final"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20160815"/>
+                                    <high value="20190722"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48328" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PINK" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C73365" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BERRY" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                        <part>
+                           <quantity>
+                              <numerator unit="1" value="4"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <name>VS Health Nighttime Cold and Flu Relief<suffix>Nighttime</suffix>
+                              </name>
+                              <formCode code="C42973" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="POWDER, FOR SOLUTION"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>Acetaminophen,Dextromethorphan HBr,Doxylamine succinate</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="650"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>ACETAMINOPHEN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="30"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DEXTROMETHORPHAN</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="12.5"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="V9BI9B5YI2" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DOXYLAMINE SUCCINATE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="95QB77JKPL" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DOXYLAMINE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="XF417D3PSL" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ANHYDROUS CITRIC ACID</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="H77VEI93A8" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C YELLOW NO. 6</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="S870P55O2W" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ISOMALT</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SILICON DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="96K6UQ3ZD4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SUCRALOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43187" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CUP"/>
+                                    <asContent>
+                                       <quantity>
+                                          <numerator unit="1" value="4"/>
+                                          <denominator value="1"/>
+                                       </quantity>
+                                       <containerPackagedProduct>
+                                          <code/>
+                                          <formCode code="C43197" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                                       </containerPackagedProduct>
+                                    </asContent>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic classCode="OBS">
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                                 <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph final"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="completed"/>
+                                 <effectiveTime>
+                                    <low value="20160815"/>
+                                    <high value="20190722"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48331" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORANGE" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C73394" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="HONEY" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                           <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph final"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="20160815"/>
+                              <high value="20190722"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_6264f96d-5b6e-459b-996f-e0b49656241d">
+               <id root="6264f96d-5b6e-459b-996f-e0b49656241d"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="italics">Drug Facts Daytime Cold &amp; Flu Relief</content>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20160818"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_c98f7b0b-5a44-4d3d-9eb0-1762f1187cfc">
+               <id root="d90e60b5-19a5-4c5c-a74c-ea081989ce37"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <effectiveTime value="20190726"/>
+               <component>
+                  <section ID="ID_a8aaf72b-5f74-4cf0-bfd3-62ef12f94f1c">
+                     <id root="3b73d825-0c0c-4879-9abd-a202efc8ea71"/>
+                     <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+                     <text>
+                        <table width="60%">
+                           <col width="31%"/>
+                           <col width="29%"/>
+                           <thead>
+                              <tr>
+                                 <th align="left" styleCode="Botrule Toprule " valign="top">
+                                    <content styleCode="bold">
+                                       <content styleCode="italics">Active ingredients (in each single serve cup)</content>
+                                    </content>
+                                 </th>
+                                 <th align="left" styleCode="Botrule Toprule " valign="top">
+                                    <content styleCode="bold">
+                                       <content styleCode="italics">Purposes</content>
+                                    </content>
+                                 </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr>
+                                 <td styleCode="Toprule " valign="top">
+                                    <paragraph>Acetaminophen 650 mg</paragraph>
+                                 </td>
+                                 <td styleCode="Toprule " valign="top">
+                                    <paragraph>Pain reliever/fever reducer</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Dextromethorphan HBr 20 mg</paragraph>
+                                 </td>
+                                 <td valign="top">
+                                    <paragraph>Cough suppressant</paragraph>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Botrule " valign="top">
+                                    <paragraph>Phenylephrine HCl 10 mg</paragraph>
+                                 </td>
+                                 <td styleCode="Botrule " valign="top">
+                                    <paragraph>Nasal decongestant</paragraph>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <content styleCode="bold">
+                              <content styleCode="italics">Drug Facts   Nighttime Cold &amp; Flu Relief</content>
+                           </content>
+                        </paragraph>
+                        <table width="122.66%">
+                           <col width="26%"/>
+                           <col width="26%"/>
+                           <col width="26%"/>
+                           <col width="23%"/>
+                           <thead>
+                              <tr>
+                                 <th align="center" styleCode="Botrule Toprule " valign="top">
+                                    <content styleCode="bold">
+                                       <content styleCode="italics">Active ingredients (in each single serve cup)</content>
+                                    </content>
+                                 </th>
+                                 <th align="center" styleCode="Botrule Toprule " valign="top">
+                                    <content styleCode="bold">
+                                       <content styleCode="italics">Purposes</content>
+                                    </content>
+                                 </th>
+                                 <th align="left" styleCode="Botrule Toprule " valign="top"/>
+                                 <th align="left" styleCode="Botrule Toprule " valign="top"/>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr>
+                                 <td styleCode="Toprule " valign="top">
+                                    <paragraph>Acetaminophen 650 mg</paragraph>
+                                 </td>
+                                 <td styleCode="Toprule " valign="top">
+                                    <paragraph>Pain reliever/Fever reducer</paragraph>
+                                 </td>
+                                 <td styleCode="Toprule " valign="top"/>
+                                 <td styleCode="Toprule " valign="top"/>
+                              </tr>
+                              <tr>
+                                 <td valign="top">
+                                    <paragraph>Dextromethorphan HBr 30 mg</paragraph>
+                                 </td>
+                                 <td valign="top">
+                                    <paragraph>Cough suppressant</paragraph>
+                                 </td>
+                                 <td valign="top"/>
+                                 <td valign="top"/>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Botrule " valign="top">
+                                    <paragraph>Doxylamine succinate 12.5 mg</paragraph>
+                                 </td>
+                                 <td styleCode="Botrule " valign="top">
+                                    <paragraph>Antihistamine</paragraph>
+                                 </td>
+                                 <td styleCode="Botrule " valign="top"/>
+                                 <td styleCode="Botrule " valign="top"/>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20190726"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_2c910e59-e643-4cc1-b523-ae47b92331ca">
+               <id root="84b6d845-3570-4e0e-99f4-0469316b0d12"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Daytime</content>
+                  </paragraph>
+                  <paragraph>temporarily relieves common cold/flu symptoms:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>nasal congestion</item>
+                     <item>
+                        <caption>•</caption>cough due to minor throat &amp; bronchial irritation</item>
+                     <item>
+                        <caption>•</caption>sore throat</item>
+                     <item>
+                        <caption>•</caption>headache</item>
+                     <item>
+                        <caption>•</caption>minor aches &amp; pains</item>
+                     <item>
+                        <caption>•</caption>fever</item>
+                     <item>
+                        <caption> </caption>
+                        <content styleCode="bold">Nighttime</content>
+                     </item>
+                  </list>
+                  <paragraph> temporarily relieves common cold/flu symptoms:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>cough due to minor throat &amp; bronchial irritation</item>
+                     <item>
+                        <caption>•</caption>sore throat</item>
+                     <item>
+                        <caption>•</caption>headache</item>
+                     <item>
+                        <caption>•</caption>minor aches &amp; pains</item>
+                     <item>
+                        <caption>•</caption>fever</item>
+                     <item>
+                        <caption>•</caption>runny nose &amp; sneezing</item>
+                  </list>
+               </text>
+               <effectiveTime value="20190726"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_bd304f55-c95c-48b5-acee-ff8e4cc98038">
+               <id root="3c9240f9-d898-4431-bd33-8f3c3a168cfc"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings</title>
+               <effectiveTime value="20190726"/>
+               <component>
+                  <section ID="ID_f54a06aa-9ff7-4d00-8027-0a3be11d3ca3">
+                     <id root="f500560a-5b0c-4aa9-bd32-96cfbadb72b0"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Liver warning:</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Daytime</content>
+                        </paragraph>
+                        <paragraph>This product contains acetaminophen.</paragraph>
+                        <paragraph>Severe liver damage may occur if you take</paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>more than 4 doses in 24 hours, which is the maximum daily amount for this product</item>
+                           <item>
+                              <caption>•</caption>with other drugs containing acetaminophen</item>
+                           <item>
+                              <caption>•</caption>3 or more alcoholic drinks daily while using this product</item>
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime</content>
+                           </item>
+                        </list>
+                        <paragraph>This product contains acetaminophen.</paragraph>
+                        <paragraph>Severe liver damage may occur if you take</paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>more than 4 doses in 24 hours, which is the maximum daily amount for this product</item>
+                           <item>
+                              <caption>•</caption>with other drugs containing acetaminophen</item>
+                           <item>
+                              <caption>•</caption>3 or more alcoholic drinks every day while using this product</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20190726"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_d0f26a89-b206-4d15-99e5-6a840e0552a1">
+                     <id root="4fbec8f1-5e23-406c-a5ec-4e28e34b3fbb"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Sore throat warning:</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Daytime</content>
+                        </paragraph>
+                        <paragraph>If sore throat is severe, lasts for more than 2 days, is accompanied with or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime</content>
+                           </item>
+                        </list>
+                        <paragraph>If sore throat is severe, lasts for more than 2 days, is accompanied with or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+                     </text>
+                     <effectiveTime value="20190726"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_4990f906-92a8-4ccc-9a5d-937272e59f1b">
+                     <id root="0c481429-5dfa-4043-913d-c98f238d458d"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use</title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Daytime</content>
+                           </item>
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime</content>
+                           </item>
+                        </list>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>with any other products containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</item>
+                           <item>
+                              <caption>•</caption>if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drugs. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.</item>
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime</content>
+                           </item>
+                           <item>
+                              <caption> </caption>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</item>
+                           <item>
+                              <caption>•</caption>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</item>
+                           <item>
+                              <caption>•</caption>if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20190726"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_5fec54ac-50eb-47f9-acb8-03e8ac471b6c">
+                     <id root="bafab994-e2d8-4b1f-8ad1-dd8eaab113a2"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if you have</title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Daytime</content>
+                           </item>
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime                                                                                                                                                          </content>
+                           </item>
+                        </list>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>liver disease</item>
+                           <item>
+                              <caption>•</caption>heart disease</item>
+                           <item>
+                              <caption>•</caption>thyroid disease</item>
+                           <item>
+                              <caption>•</caption>diabetes</item>
+                           <item>
+                              <caption>•</caption>high blood pressure</item>
+                           <item>
+                              <caption>•</caption>trouble urinating due to enlarged prostate gland</item>
+                           <item>
+                              <caption>•</caption>cough that occurs with too much phlegm (mucus)</item>
+                           <item>
+                              <caption>•</caption>persistent or chronic cough such as occurs with smoking, asthma, or emphysema</item>
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime                                                                                                                                                          </content>
+                           </item>
+                           <item>
+                              <caption> </caption>liver disease</item>
+                           <item>
+                              <caption>•</caption>liver disease</item>
+                           <item>
+                              <caption>•</caption>glaucoma</item>
+                           <item>
+                              <caption>•</caption>cough that occurs with too much phlegm (mucus)</item>
+                           <item>
+                              <caption>•</caption>a breathing problem or chronic cough that lasts or as occurs with smoking, asthma, chronic bronchitis or emphysema</item>
+                           <item>
+                              <caption>•</caption>trouble urinating due to enlarged prostate gland</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20190726"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_c2ad2cb1-1c76-42d6-b75c-434613bf246d">
+                     <id root="c2ad2cb1-1c76-42d6-b75c-434613bf246d"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if you are </title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Daytime   </content>
+                        </paragraph>
+                        <paragraph>           taking the blood thinning drug warfarin.</paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime</content>
+                           </item>
+                           <item>
+                              <caption> </caption>taking sedatives or tranquilizers</item>
+                           <item>
+                              <caption> </caption>taking the blood thinning drug warfarin</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20160818"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_ca66c83e-d078-4d9a-bb03-bce21f39b620">
+                     <id root="ca66c83e-d078-4d9a-bb03-bce21f39b620"/>
+                     <code code="50567-7" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - WHEN USING SECTION"/>
+                     <title>When using this product, do not use more than directed.</title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Daytime</content>
+                           </item>
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Nighttime</content>
+                           </item>
+                        </list>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>excitability may occur, especially in children</item>
+                           <item>
+                              <caption>•</caption>marked drowsiness may occur</item>
+                           <item>
+                              <caption>•</caption>avoid alcoholic drinks</item>
+                           <item>
+                              <caption>•</caption>be careful when driving a motor vehicle or operating machinery</item>
+                           <item>
+                              <caption>•</caption>alcohol, sedatives, &amp; tranquilizers may increase drowsiness</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20160818"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_ed1b0979-9ec2-453b-8450-edd0b227aeec">
+                     <id root="ed1b0979-9ec2-453b-8450-edd0b227aeec"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if</title>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption> </caption>
+                              <content styleCode="bold">Daytime</content>
+                           </item>
+                        </list>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>you get nervous, dizzy or sleepless</item>
+                           <item>
+                              <caption>•</caption>pain, nasal congestion or cough gets worse or lasts  more than 5 days(children) or 7 days(adults)</item>
+                           <item>
+                              <caption>•</caption>fever gets worse or lasts more than 3 days</item>
+                           <item>
+                              <caption>•</caption>redness or swelling is present</item>
+                           <item>
+                              <caption>•</caption>new symptoms occur</item>
+                           <item>
+                              <caption>•</caption>cough comes back, or occurs with rash or headache that lasts.</item>
+                        </list>
+                        <paragraph>These could be signs of a serious condition.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">            Nighttime</content>
+                        </paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>pain or cough gets worse or lasts more than 7 days</item>
+                           <item>
+                              <caption>•</caption>fever gets worse or lasts more than 3 days</item>
+                           <item>
+                              <caption>•</caption>redness or swelling is present</item>
+                           <item>
+                              <caption>•</caption>new symptoms occur</item>
+                           <item>
+                              <caption>•</caption>cough comes back, or occurs with rash or headache that lasts.</item>
+                        </list>
+                        <paragraph>These could be signs of a serious condition.</paragraph>
+                     </text>
+                     <effectiveTime value="20160818"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_4a950128-ce68-446e-baac-69a94edb91d8">
+                     <id root="4a950128-ce68-446e-baac-69a94edb91d8"/>
+                     <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">If pregnant or breast-feeding</content>, ask a health care professional before use.</paragraph>
+                     </text>
+                     <effectiveTime value="20160818"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_5c1e47e6-7fc1-4ad5-92eb-1ed929e2ce9c">
+                     <id root="5c1e47e6-7fc1-4ad5-92eb-1ed929e2ce9c"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Keep out of reach of children.</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20160818"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Overdose">
+                     <id root="cae59b12-94e3-414f-8a8b-dc84d8c54bec"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Daytime</content>
+                        </paragraph>
+                        <paragraph>In case of overdose, get medical help or contact a Poison Control Center right away at 1-800-222-1222. Prompt medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Nighttime</content>
+                        </paragraph>
+                        <paragraph>In case of overdose, get medical help or contact a Poison Control Center right away at 1-800-222-1222. Prompt medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20160818"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_d0ea9883-e5fa-4eab-a558-fe70925d8ac3">
+               <id root="9df74364-b541-4410-b9bf-d8d8b38ebb69"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Daytime</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>take only as directed - see <linkHtml href="#_Ref">Overdose</linkHtml> warning</item>
+                     <item>
+                        <caption>•</caption>do not exceed 4 doses per 24 hours</item>
+                  </list>
+                  <table width="60%">
+                     <col width="31%"/>
+                     <col width="30%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Toprule " valign="top">
+                              <paragraph>adults &amp; children 12yrs &amp; over</paragraph>
+                           </td>
+                           <td styleCode="Botrule Toprule " valign="top">
+                              <paragraph>one cup every 4 hrs</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule " valign="top">
+                              <paragraph>children under 12yrs</paragraph>
+                           </td>
+                           <td styleCode="Botrule " valign="top">
+                              <paragraph>do not use</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule " valign="top"/>
+                           <td styleCode="Botrule " valign="top"/>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>place single–serve cup in K-cup<sup>®</sup>compatible brewer†</item>
+                     <item>
+                        <caption>•</caption>use a minimum of 8 oz of water     </item>
+                     <item>
+                        <caption>•</caption>when finished, the single serve cups are hot and may drip. Tilt the cup during removal to avoid dripping.</item>
+                     <item>
+                        <caption>•</caption>DO NOT REMOVE THE FOIL SEAL as the cup will not work properly in the K-Cup<sup>®</sup> compatible brewer and could result in hot water burns.</item>
+                     <item>
+                        <caption>•</caption>Flush brewer after use</item>
+                     <item>
+                        <caption> </caption>
+                        <content styleCode="bold">Nighttime</content>
+                     </item>
+                     <item>
+                        <caption> </caption>take only as directed - see <linkHtml href="#_Ref">Overdose</linkHtml> warning</item>
+                     <item>
+                        <caption>•</caption>take only as directed - see <linkHtml href="#_Ref">Overdose</linkHtml> warning</item>
+                     <item>
+                        <caption>•</caption>do not exceed 4 doses per 24 hours</item>
+                  </list>
+                  <table width="60%">
+                     <col width="31%"/>
+                     <col width="30%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Toprule " valign="top">
+                              <paragraph>adults &amp; children 12yrs &amp; over</paragraph>
+                           </td>
+                           <td styleCode="Botrule Toprule " valign="top">
+                              <paragraph>one cup every 6 hrs</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule " valign="top">
+                              <paragraph>children under 12yrs</paragraph>
+                           </td>
+                           <td styleCode="Botrule " valign="top">
+                              <paragraph>do not use</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Rrule Botrule " valign="top"/>
+                           <td styleCode="Botrule " valign="top"/>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>place single-serve cup in K-Cup<sup>®</sup>compatible brewer†</item>
+                     <item>
+                        <caption>•</caption>use  a minimum of 8 oz of water</item>
+                     <item>
+                        <caption>•</caption>when finished, the single serve cups are hot and may drip.</item>
+                     <item>
+                        <caption> </caption>Tilt the cup during removal to avoid dripping.</item>
+                     <item>
+                        <caption> </caption>DO NOT REMOVE THE FOIL SEAL as the cup will not work properly in the K-Cup<sup>®</sup> compatible brewer and could result in hot water burns</item>
+                     <item>
+                        <caption>•</caption>DO NOT REMOVE THE FOIL SEAL as the cup will not work properly in the K-Cup<sup>®</sup> compatible brewer and could result in hot water burns</item>
+                     <item>
+                        <caption>•</caption>Flush brewer after use                                                                                                                                                             </item>
+                  </list>
+               </text>
+               <effectiveTime value="20190726"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_137a0d60-5377-48b8-ad89-51fb9e28a089">
+               <id root="e93ef5b5-6809-4d0b-ba9a-cc939f9636b7"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <title>Other information</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Daytime</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>store at room temperature  </item>
+                     <item>
+                        <caption> </caption>
+                        <content styleCode="bold">      Nighttime</content>
+                     </item>
+                  </list>
+               </text>
+               <effectiveTime value="20190726"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_aaaa8b7c-af00-4ef8-8e4d-ac9a3780e109">
+               <id root="aaaa8b7c-af00-4ef8-8e4d-ac9a3780e109"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Daytime</content>
+                  </paragraph>
+                  <paragraph> citric acid, FD&amp;C Red No. 40, flavors, isomalt , silica, sucralose</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Nighttime </content>
+                  </paragraph>
+                  <paragraph>citric acid, FD&amp;C Yellow No.6, flavors, isomalt, silica , sucralose</paragraph>
+               </text>
+               <effectiveTime value="20160818"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_59b3cfdc-f21d-4359-9990-ab62a4a10761">
+               <id root="59b3cfdc-f21d-4359-9990-ab62a4a10761"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>Questions or comments?</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Daytime</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">1-866-467-2748</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Nighttime </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">1-866-467-2748</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20160818"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_46e5cfb7-9b44-489a-b8ff-d5b52eab6de3">
+               <id root="2196756c-dbfb-4ac6-8d93-15ad2ee754a4"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PRINCIPAL DISPLAY PANEL  </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">DAY &amp; NIGHT TWIN PACK</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">CVS  Health  <sub>™</sub>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">NDC 59779-690-08</content>
+                  </paragraph>
+                  <paragraph>Compare to the active ingredients in Vicks<sup>®</sup> DayQuil<sup>®</sup>Cold &amp; Flu*        </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Non-Drowsy</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold"> Daytime</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Cold &amp; Flu Relief</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Single serve </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Cups</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">COMPATIBLE WITH ALL KEURIG<sup>®</sup> K- CUP MACHINES†</content>
+                     <br/>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">ACETAMINOPHEN</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Pain reliever/Fever reducer</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">DEXTROMETHORPHAN HBr</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Cough suppressant</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">PHENYLEPHRINE HCl </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Nasal decongestant </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Relieves:</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>Headache, fever, sore throat</item>
+                     <item>
+                        <caption>•</caption>Minor aches &amp; pains</item>
+                     <item>
+                        <caption>•</caption>Nasal congestion</item>
+                     <item>
+                        <caption>•</caption>Cough</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Berry infused with Menthol &amp; Green Tea Flavors</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Naturally and Artificially Flavored</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Alcohol free</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">4 DAYTIME CUPS</content>
+                  </paragraph>
+                  <paragraph>Compare to the active ingredients in Vicks<sup>®</sup> NyQuil<sup>®</sup>Cold &amp; Flu*        </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Nighttime</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Cold &amp; Flu Relief</content>
+                     <br/>Single Serve</paragraph>
+                  <paragraph>Cups</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">COMPATIBLE WITH ALL KEURIG<sup>®</sup> K- CUP MACHINES†</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">ACETAMINOPHEN</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Pain reliever/Fever reducer</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">DEXTROMETHORPHAN HBr</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Cough suppressant</content>
+                     <br/>
+                     <content styleCode="bold">DOXYLAMINE SUCCINATE</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Antihistamine</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Relieves:</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>
+                        <content styleCode="bold">Headache, fever, sore throat</content>
+                     </item>
+                     <item>
+                        <caption>•</caption>
+                        <content styleCode="bold">Minor aches and pains</content>
+                     </item>
+                     <item>
+                        <caption>•</caption>
+                        <content styleCode="bold">Sneezing, runny Nose</content>
+                     </item>
+                     <item>
+                        <caption>•</caption>
+                        <content styleCode="bold">Cough</content>
+                     </item>
+                     <item>
+                        <caption> </caption>
+                        <content styleCode="bold">Honey Lemon Infused Chamomile &amp; White Tea Flavors</content>
+                     </item>
+                     <item>
+                        <caption> </caption>
+                        <content styleCode="bold">Naturally and Artificially Flavored</content>
+                     </item>
+                     <item>
+                        <caption> </caption>
+                        <content styleCode="bold">Alcohol free</content>
+                     </item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">4 NIGHTTIME CUPS</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">8 TOTAL SINGLE SERVE CUPS</content>
+                  </paragraph>
+                  <paragraph>Our single serve cold and flu relief cups are a warm and easy way to feel better fast. Just use our cups as you would any other single serve cup in your Keurig<sup>®</sup> machine for a great- tasting, flu-relieving drink anytime .Whether you need a non- drowsy way to get through a long day ahead ,or you are finally tucking yourself into bed at night, take a moment and toast to relief.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">*This product is not manufactured or distributed by Procter and Gamble, distributor of Vicks</content>
+                     <sup>®</sup>
+                     <content styleCode="bold"> DayQuil <sup>®</sup>Cold &amp; Flu and Vicks</content>
+                     <sup>®</sup>
+                     <content styleCode="bold"> NyQuil</content>
+                     <sup>®</sup>
+                     <content styleCode="bold"> Cold &amp;Flu.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">†COMPATIBLE WITH KEURIG</content>
+                     <sup>®</sup>
+                     <content styleCode="bold"> K- CUP</content>
+                     <sup>®</sup>
+                     <content styleCode="bold"> BREWERS &amp; 2.0 BREWING SYSTEMS.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">THIS PRODUCT IS NOT AFFILIATED WITH KEURIG, INC.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Distributed by: CVS Pharmacy, Inc.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">One CVS Drive ,Woonsocket, RI 02895</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">©2016 CVS/Pharmacy</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">CVS.com</content>
+                     <sup>®</sup>
+                     <content styleCode="bold">   1-800-SHOP CVS</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Made in the U.S.A with domestic and foreign ingredients</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">V-12431</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">CVS Quality</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Money Back Guarantee</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">PATENT PENDING</content>
+                  </paragraph>
+                  <table width="100%">
+                     <col width="100%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">TAMPER EVIDENT: DO NOT USE IF SEALED CUP IS TORN AND BROKEN.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <table width="100%">
+                     <col width="100%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">READ ALL WARNINGS AND DIRECTIONS ON CARTON BEFORE USE .KEEP CARTON FOR REFERENCE, DO NOT DISCARD.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <table width="100%">
+                     <col width="100%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">DO NOT TAKE BOTH PRODUCTS AT THE SAME TIME OR TAKE MORE THAN 4 DOSES IN ANY 24 –HOUR PERIOD.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <table width="100%">
+                     <col width="100%"/>
+                     <tbody>
+                        <tr>
+                           <td styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>
+                                 <content styleCode="bold">DO NOT TAKE A DOSE OF THE NIGHTTIME PRODUCT SOONER THAN 4 HOURS AFTER THE LAST DOSE OF DAYTIME PRODUCT UNLESS DIRECTED BY DOCTOR.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <renderMultiMedia ID="id553" referencedObject="ID_4b44b85d-0561-4a8c-9fd0-1a25a937e7c7"/>
+               </text>
+               <effectiveTime value="20190726"/>
+               <component>
+                  <observationMedia ID="ID_4b44b85d-0561-4a8c-9fd0-1a25a937e7c7">
+                     <text>CVS Health Combo </text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="nyquil-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

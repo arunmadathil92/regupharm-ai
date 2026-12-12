@@ -83,3 +83,10 @@ cases explicitly. Do not silently discard them.
 
 No document discovery, download or extraction implementation has
 been created yet.
+
+
+## 10. Current processing status (2026-12-12)
+
+DailyMed XML download and processing are implemented locally. The pipeline extracts sections, creates chunks, generates local embeddings, and promotes document metadata, sections, chunks and embeddings into the document/AI schemas. Last recorded totals were 400 XML documents, 6,234 sections, 11,125 chunks and 11,125 embeddings.
+
+These are the last recorded counts, not a live database check. Airflow scheduling is deferred until the manual pipeline is complete and stable.

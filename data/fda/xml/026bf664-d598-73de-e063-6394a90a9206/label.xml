@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="1ab8553b-2249-fd6f-e063-6294a90a684b"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Acetaminophen 500mg</title>
+   <effectiveTime value="20240612"/>
+   <setId root="026bf664-d598-73de-e063-6394a90a9206"/>
+   <versionNumber value="5"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="079424163"/>
+            <name>Trifecta Pharmaceuticals USA LLC</name>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="1ab8d305-4b9f-c3f1-e063-6394a90a3df9"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20240612"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="69396-140" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Acetaminophen</name>
+                        <formCode code="C42998" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3WJQ0SDW1A" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLYETHYLENE GLYCOL, UNSPECIFIED</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5856J3G2A2" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM STARCH GLYCOLATE TYPE A POTATO</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3NXW29V3WO" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSE, UNSPECIFIED</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="U725QWY32X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POVIDONE K30</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="500"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ACETAMINOPHEN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="2" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43199" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACKET"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="10000" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="69396-140-03" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43167" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BAG"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20230808"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="2" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43199" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACKET"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="50" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="69396-140-01" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43178" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOX"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20230808"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="M013" root="2.16.840.1.113883.3.9421"/>
+                           <code code="C200263" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC Monograph Drug"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20230808"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="12" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">G552</value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_05e52376-ebea-c676-e063-6294a90aaecc">
+               <id root="090a705d-8cd0-6711-e063-6394a90a9297"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>
+                  <content styleCode="bold">Active Ingredient</content>
+               </title>
+               <text>
+                  <paragraph>Acetaminophen USP, 500mg (in each tablet)</paragraph>
+               </text>
+               <effectiveTime value="20230921"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_05e53efb-52d3-ba4b-e063-6394a90a89ee">
+               <id root="05e53efb-52d2-ba4b-e063-6394a90a89ee"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>
+                  <content styleCode="bold">Purpose</content>
+               </title>
+               <text>
+                  <paragraph>Pain Releiver / Fever Reducer</paragraph>
+               </text>
+               <effectiveTime value="20230921"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_05e56d22-5011-5ac1-e063-6294a90ab53d">
+               <id root="0909e89d-1f78-c20a-e063-6294a90a0b46"/>
+               <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+               <title>
+                  <content styleCode="bold">Do Not Use</content>
+               </title>
+               <text>
+                  <paragraph>With any other drug containing acetaminophen (prescription or nonprescription), if you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</paragraph>
+                  <paragraph>If you are allergic to acetaminophen or any of the inactive ingredients in this product.</paragraph>
+               </text>
+               <effectiveTime value="20230921"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_0909dee7-1650-c6fa-e063-6294a90a256e">
+               <id root="090a124e-5c0a-d2c8-e063-6294a90a46f0"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses</title>
+               <text>
+                  <paragraph>Temporarily relieves minor aches and pains due to</paragraph>
+                  <paragraph>Common cold</paragraph>
+                  <paragraph>headache</paragraph>
+                  <paragraph>minor pain of arthritis</paragraph>
+                  <paragraph>toothache</paragraph>
+                  <paragraph>muscular aches</paragraph>
+                  <paragraph>premenstrual and menstrual cramps</paragraph>
+                  <paragraph>temporarily relieves fever</paragraph>
+               </text>
+               <effectiveTime value="20231031"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_091a3387-1d4d-f9e7-e063-6394a90adb14">
+               <id root="0945d132-3f2e-abcf-e063-6294a90a2414"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings</title>
+               <text>
+                  <paragraph>Liver warning</paragraph>
+                  <paragraph>This product contains acetaminophen. Sever liver damage may occur if you take</paragraph>
+                  <list listType="unordered">
+                     <item>more than 4000mg of acetaminophen in 24 hours</item>
+                     <item>with other drugs containing acetaminophen</item>
+                     <item>3 or more alcoholic drinks every day while using this product</item>
+                  </list>
+                  <paragraph/>
+                  <paragraph>Allergy alert</paragraph>
+                  <paragraph>Acetaminophen may cause severe skin reactions. Symptoms may include</paragraph>
+                  <list listType="unordered">
+                     <item>skin reddening</item>
+                     <item>blisters</item>
+                     <item>rash</item>
+                  </list>
+                  <paragraph>if a skin reaction occurs stop use ad seek medical medical help right away</paragraph>
+               </text>
+               <effectiveTime value="20231101"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060c945c-1ea7-de5c-e063-6294a90a72aa">
+               <id root="060c945c-1ea6-de5c-e063-6294a90a72aa"/>
+               <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+               <title>
+                  <content styleCode="bold">Ask a doctor before use if you have</content>
+               </title>
+               <text>
+                  <paragraph>Liver Disease</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060ca0f6-b1ec-5c8e-e063-6294a90a3957">
+               <id root="060ca0f6-b1eb-5c8e-e063-6294a90a3957"/>
+               <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+               <title>
+                  <content styleCode="bold">Ask a doctor or pharmacist before use if you are</content>
+               </title>
+               <text>
+                  <paragraph>taking the blood thinning drug warfarin.</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_091add41-1fd1-2f10-e063-6294a90a075c">
+               <id root="091add41-1fd0-2f10-e063-6294a90a075c"/>
+               <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+               <title>Keep out of reach of children</title>
+               <text>
+                  <paragraph>Keep out of reach of children</paragraph>
+               </text>
+               <effectiveTime value="20231101"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_091a6475-b1a5-10e2-e063-6394a90ad211">
+               <id root="091a6475-b1a6-10e2-e063-6394a90ad211"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions</title>
+               <text>
+                  <paragraph>Do not take more than directed. See overdose warning</paragraph>
+                  <paragraph>Adults and children 12 years and older</paragraph>
+                  <list listType="unordered">
+                     <item>Take 2 tablets every 6 hours while symptoms last</item>
+                     <item>Do not take more than 6 tablets in 24 hours unless directed by a doctor</item>
+                     <item>Do not use for more than 10 days unless directed by a doctor</item>
+                  </list>
+                  <paragraph/>
+                  <paragraph>Children under 12 years of age</paragraph>
+                  <list listType="unordered">
+                     <item>Ask a doctor</item>
+                  </list>
+               </text>
+               <effectiveTime value="20231101"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060ca9cb-59cb-c44f-e063-6394a90a1c39">
+               <id root="060ca9cb-59ca-c44f-e063-6394a90a1c39"/>
+               <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+               <title>
+                  <content styleCode="bold">Stop Use and ask a doctor if</content>
+               </title>
+               <text>
+                  <list listType="unordered">
+                     <item>Pain gets worse or lasts more than 10 days</item>
+                     <item>fever gets worse or lasts more than 3 days</item>
+                     <item>new symptoms occur</item>
+                     <item>redness or swelling is present</item>
+                  </list>
+                  <paragraph>These could be a sign of a serious condition</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060c945c-1ea9-de5c-e063-6294a90a72aa">
+               <id root="060c945c-1ea8-de5c-e063-6294a90a72aa"/>
+               <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+               <title>
+                  <content styleCode="bold">If pregnant or breast-feeding </content>
+               </title>
+               <text>
+                  <paragraph>Ask a health professional before use</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060c9a5f-9572-359a-e063-6294a90a2e0c">
+               <id root="060c9a5f-9571-359a-e063-6294a90a2e0c"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>
+                  <content styleCode="bold">Overdose Warning</content>
+               </title>
+               <text>
+                  <paragraph>In case of overdose, get medical help or contact a Poison Control  Center right away (1-800-222-1222). Quick medical attention is cretical for adults as well as children even if you do not notice symptoms.</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060cd01d-7ad2-441c-e063-6394a90ad179">
+               <id root="060cd01d-7ad1-441c-e063-6394a90ad179"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <title>
+                  <content styleCode="bold">Other Information</content>
+               </title>
+               <text>
+                  <list listType="unordered">
+                     <item>Store at 20ºC - 25ºC (68ºF - 77ºF)</item>
+                     <item>Avoid high humidity</item>
+                     <item>See end panel for expiration date and lot number</item>
+                  </list>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060cc712-d04e-dac9-e063-6294a90afbc8">
+               <id root="060cc712-d04d-dac9-e063-6294a90afbc8"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>
+                  <content styleCode="bold">Inactive Ingredients</content>
+               </title>
+               <text>
+                  <paragraph>hydroxypropyl methyl cellulose, polyethylene glycol, povidone K-30, Pregelatinized starch, Sodium starch glycoate, Stearic Acid</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060cd8be-8162-97a3-e063-6294a90a80da">
+               <id root="060cd8be-8161-97a3-e063-6294a90a80da"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>
+                  <content styleCode="bold">Questions or Comments?</content>
+               </title>
+               <text>
+                  <paragraph>Call 1-888-296-9067</paragraph>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_060ca0f6-b1ee-5c8e-e063-6294a90a3957">
+               <id root="090a0b09-997c-53dc-e063-6394a90ab613"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <title>
+                  <content styleCode="bold">Distributed By:</content>
+               </title>
+               <text>
+                  <paragraph>Distributed By:</paragraph>
+                  <paragraph>Trifecta Pharmaceuticals USA®</paragraph>
+                  <paragraph>Ft. Lauderdale, FL. 33301 USA</paragraph>
+                  <paragraph>1-888-296-9067</paragraph>
+                  <paragraph/>
+                  <paragraph>*This product is not manufactured or distributed by the Johnson &amp; Johnson Corporation, owner of the registered trademark Tylenol®</paragraph>
+                  <paragraph>Reorder No. 2004</paragraph>
+                  <paragraph>Made in the USA</paragraph>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20230923"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_1ab86f77-7adf-d1fc-e063-6394a90acc6a">
+               <id root="1ab86f77-7ae0-d1fc-e063-6394a90acc6a"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>Label</title>
+               <text>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_1ab871ec-ec8e-0347-e063-6394a90a2972"/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20240612"/>
+               <component>
+                  <observationMedia ID="img_1ab871ec-ec8e-0347-e063-6394a90a2972">
+                     <text>CS 2004 Globe Acetaminophen 500mg 50pk 030624 CDER</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="CS 2004 Globe Acetaminophen 500mg 50pk 030624 CDER.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

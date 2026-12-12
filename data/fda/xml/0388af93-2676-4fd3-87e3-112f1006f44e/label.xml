@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="http://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 http://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="e4800d4c-2fc5-44be-a869-6f1713c038b1"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Publix Super Markets, Inc. Infants' Pain Relief Drug Facts</title>
+   <effectiveTime value="20171127"/>
+   <setId root="0388af93-2676-4fd3-87e3-112f1006f44e"/>
+   <versionNumber value="2"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="006922009" root="1.3.6.1.4.1.519.1"/>
+            <name>Publix Super Markets Inc</name>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="3769714c-b45f-41a1-bd4b-8c4a806b8104"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20171127"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="56062-008" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Pain relief<suffix>infants</suffix>
+                        </name>
+                        <formCode code="C60995" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="SUSPENSION/ DROPS"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Acetaminophen</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="80"/>
+                              <denominator unit="mL" value="0.8"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ACETAMINOPHEN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="XF417D3PSL" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ANHYDROUS CITRIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3QPI1U3FV8" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>BUTYLPARABEN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="K679OBS311" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CARBOXYMETHYLCELLULOSE SODIUM</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5C69YCD2YJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CARRAGEENAN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="WZB9127XOA" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>FD&amp;C RED NO. 40</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="PDC6A3C0OX" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>GLYCERIN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="XY6UN3QB6S" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HIGH FRUCTOSE CORN SYRUP</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="6DC9Q167V3" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>PROPYLENE GLYCOL</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>WATER</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OJ245FE5EU" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM BENZOATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="506T60A25R" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SORBITOL</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="mL" value="15"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43171" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, DROPPER"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="56062-008-05" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="completed"/>
+                                       <effectiveTime>
+                                          <low value="19930818"/>
+                                          <high value="20140321"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="part343" root="2.16.840.1.113883.3.149"/>
+                           <code code="C73604" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC monograph not final"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="19930818"/>
+                              <high value="20140321"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48326" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="RED" xsi:type="CE">
+                              <originalText>opaque</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C73375" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CHERRY" xsi:type="CE">
+                              <originalText>sweet</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Active_Ingredient_id_e7166d16-d1ac-4a50-b129-ba719ed6542d">
+               <id root="2686d08d-b5f2-4179-8421-4127db897eda"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>Active ingredient (in each 0.8 mL)</title>
+               <text>
+                  <paragraph>Acetaminophen 80 mg</paragraph>
+               </text>
+               <effectiveTime value="20090717"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_OTC_Purpose_id_93660ba1-22fc-41ea-b5dd-946af966c282">
+               <id root="32911a0a-d150-4d6f-a0c1-5641cef08570"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>Purpose</title>
+               <text>
+                  <paragraph>Fever reducer/pain reliever</paragraph>
+               </text>
+               <effectiveTime value="20090717"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_indications_id_0d486971-66d4-433b-a632-5e0273e8091c">
+               <id root="a834f7be-4001-4165-acfa-4089a98f3be6"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>Uses</title>
+               <text>
+                  <paragraph>temporarily:</paragraph>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>reduces fever </item>
+                     <item>
+                        <caption>•</caption>relieves minor aches and pains due to:</item>
+                     <item>
+                        <caption>•</caption>the common cold   </item>
+                     <item>
+                        <caption>•</caption>flu   </item>
+                     <item>
+                        <caption>•</caption>headache</item>
+                     <item>
+                        <caption>•</caption>sore throat       </item>
+                     <item>
+                        <caption>•</caption>toothache</item>
+                  </list>
+               </text>
+               <effectiveTime value="20171127"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_warnings_id_abc599b9-4ad0-4383-8966-74b10882b206">
+               <id root="42c04281-9a25-409b-8e07-13bbbdeb7762"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings</title>
+               <text>
+                  <paragraph>Liver warning: This product contains acetaminophen. Severe liver damage may occur if your child takes </paragraph>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>more than 5 doses in 24 hours, which is the maximum daily amount</item>
+                     <item>
+                        <caption>•</caption>with other drugs containing acetaminophen</item>
+                  </list>
+                  <paragraph>Sore throat warning: If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+               </text>
+               <effectiveTime value="20171127"/>
+               <component>
+                  <section ID="i4i_OTC_Do_not_use_id_e3581de2-b89e-40fe-ac6b-0032f4d8bd84">
+                     <id root="c6ee9075-d0f9-4823-b731-37620acac3cc"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use </title>
+                     <text>
+                        <paragraph>with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.</paragraph>
+                     </text>
+                     <effectiveTime value="20090717"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Ask_Doctor_id_53219898-406d-40b1-ae6f-21ea782b1e65">
+                     <id root="4177b1f0-07b1-492e-86f0-3055a58adde8"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if your child has</title>
+                     <text>
+                        <paragraph>liver disease</paragraph>
+                     </text>
+                     <effectiveTime value="20090717"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Ask_Doctor_Pharmacist_id_e5e60948-5a6e-4382-98b6-852b67adfe65">
+                     <id root="6727e7fc-6885-41ae-8b16-7c440dd47334"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if your child is</title>
+                     <text>
+                        <paragraph>taking the blood thinning drug warfarin</paragraph>
+                     </text>
+                     <effectiveTime value="20090717"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Stop_Use_id_4383c58a-20f2-4ed3-9260-3935876e59d1">
+                     <id root="f980fda7-be83-4096-8031-47e7a12371a2"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if</title>
+                     <text>
+                        <list listType="ordered">
+                           <item>
+                              <caption>•</caption>pain gets worse or lasts more than 5 days </item>
+                           <item>
+                              <caption>•</caption>fever gets worse or lasts more than 3 days</item>
+                           <item>
+                              <caption>•</caption>new symptoms occur</item>
+                           <item>
+                              <caption>•</caption>redness or swelling is present</item>
+                        </list>
+                        <paragraph>These could be signs of a serious condition.</paragraph>
+                     </text>
+                     <effectiveTime value="20171127"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_OTC_Keep_Away_Children_id_db781f16-cff7-46d9-a51c-5c5cfafc3c15">
+                     <id root="595505b2-85fa-4ef4-ba51-10b08171e42d"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <title>Keep out of reach of children.</title>
+                     <text>
+                        <paragraph>In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222) Quick medical attention is critical even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20090717"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_dosage_admin_id_c9c391d2-cc88-4261-8af0-16853cbaef8a">
+               <id root="11038c08-ac38-4799-89b3-ba6ea69a60da"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions</title>
+               <text>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>do not give more than directed (see Liver warning)</item>
+                     <item>
+                        <caption>•</caption>shake well before using</item>
+                     <item>
+                        <caption>•</caption>find right dose on chart. If possible, use weight to dose; otherwise use age.  </item>
+                     <item>
+                        <caption>•</caption>use only enclosed dropper designed for use with this product. Do not use any other dosing device.</item>
+                     <item>
+                        <caption>•</caption>fill to dose level</item>
+                     <item>
+                        <caption>•</caption>dispense liquid slowly into child’s mouth, toward inner cheek</item>
+                     <item>
+                        <caption>•</caption>if needed, repeat dose every 4 hours while symptoms last </item>
+                     <item>
+                        <caption>•</caption>do not give more than 5 times in 24 hours </item>
+                     <item>
+                        <caption>•</caption>do not give for more than 5 days unless directed by a doctor</item>
+                     <item>
+                        <caption>•</caption>replace dropper tightly to maintain child resistance</item>
+                     <item>
+                        <caption>•</caption>this product does not contain directions or complete warnings for adult use</item>
+                  </list>
+                  <table width="100%">
+                     <col width="22%"/>
+                     <col width="26%"/>
+                     <col width="38%"/>
+                     <tbody>
+                        <tr>
+                           <td align="center" colspan="3" styleCode="Rrule Botrule Lrule Toprule " valign="top">
+                              <paragraph>Dosing Chart</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td align="center" styleCode="Lrule Botrule " valign="top">
+                              <paragraph>Weight(lb) </paragraph>
+                           </td>
+                           <td align="center" styleCode="Lrule Botrule " valign="top">
+                              <paragraph>Age(yr)</paragraph>
+                           </td>
+                           <td align="center" styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>Dose (mL)</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td align="center" styleCode="Lrule Botrule " valign="top">
+                              <paragraph>under 24</paragraph>
+                           </td>
+                           <td align="center" styleCode="Lrule Botrule " valign="top">
+                              <paragraph>under 2 years </paragraph>
+                           </td>
+                           <td align="center" styleCode="Rrule Lrule Botrule " valign="top">
+                              <paragraph>ask a doctor</paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td align="center" styleCode="Botrule Lrule " valign="top">
+                              <paragraph>24-35</paragraph>
+                           </td>
+                           <td align="center" styleCode="Botrule Lrule " valign="top">
+                              <paragraph>2–3 years </paragraph>
+                           </td>
+                           <td align="center" styleCode="Rrule Botrule Lrule " valign="top">
+                              <paragraph>1.6 mL (0.8 + 0.8 mL)</paragraph>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>Attention: use only enclosed dropper specifically designed for use with this product. Do not use any other dosing device.</paragraph>
+               </text>
+               <effectiveTime value="20171127"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_storage_id_5bb8e4da-1b8c-4ee6-bfa4-5f2068e19238">
+               <id root="3bf61344-3df2-4c7f-b622-96466116a553"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <title>Other information </title>
+               <text>
+                  <list listType="ordered">
+                     <item>
+                        <caption>•</caption>store at 20°-25°C (68°-77°F)</item>
+                     <item>
+                        <caption>•</caption>do not use if printed bottle wrap is broken or missing </item>
+                  </list>
+               </text>
+               <effectiveTime value="20171127"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_inactive_ingredients_id_6979fcbc-4622-4b19-ace6-4abe973c2b26">
+               <id root="c3e92c0e-2a1a-49ae-8974-5a79b765ab40"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients</title>
+               <text>
+                  <paragraph>anhydrous citric acid, butylparaben, carboxymethylcellulose sodium, carrageenan, FD&amp;C red no. 40, flavor, glycerin, high fructose corn syrup, hydroxyethyl cellulose, microcrystalline cellulose, propylene glycol, purified water, sodium benzoate, sorbitol solution</paragraph>
+               </text>
+               <effectiveTime value="20090717"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_Principal_display_panel_id_237a92ba-b12e-4eb1-be6e-3010eb13bc9d">
+               <id root="9791b473-9ab8-4159-9441-a9155c04d50c"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>Principal Display Panel</title>
+               <text>
+                  <paragraph>See New Warnings Information</paragraph>
+                  <paragraph>Infants’</paragraph>
+                  <paragraph>Pain Relief</paragraph>
+                  <paragraph>Concentrated Drops</paragraph>
+                  <paragraph>Acetaminophen</paragraph>
+                  <paragraph>80 mg per 0.8 mL</paragraph>
+                  <paragraph> Pain Reliever</paragraph>
+                  <paragraph>Fever Reducer </paragraph>
+                  <paragraph>Cherry Flavor</paragraph>
+                  <paragraph>Compare to Active Ingredient in Concentrated Tylenol® Infants’ Drops </paragraph>
+                  <paragraph>Use Only with Enclosed Dropper</paragraph>
+                  <renderMultiMedia ID="id355" referencedObject="id_49697d2f-4b10-4ce1-9b16-480900ff21fa">
+                     <caption>Infants' Pain Relief Carton Image 1 </caption>
+                  </renderMultiMedia>
+                  <renderMultiMedia ID="id358" referencedObject="id_766f42d3-357f-4b1f-a944-394dc42865b4">
+                     <caption>Infants' Pain Relief Carton Image 1 </caption>
+                  </renderMultiMedia>
+                  <paragraph>Infants' Pain Relief Carton Image 2 </paragraph>
+               </text>
+               <effectiveTime value="20171127"/>
+               <component>
+                  <observationMedia ID="id_49697d2f-4b10-4ce1-9b16-480900ff21fa">
+                     <text>Infant's Pain Relief Carton Image 1</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="image-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="id_766f42d3-357f-4b1f-a944-394dc42865b4">
+                     <text>Infant's Pain Relief Carton Image 2</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="image-02.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

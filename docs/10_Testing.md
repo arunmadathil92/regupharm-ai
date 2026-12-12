@@ -72,3 +72,10 @@ For each test, record:
 ## 8. Status
 
 No automated tests have been implemented or executed yet.
+
+
+## 9. Current evaluation status (2026-12-12)
+
+The project has a saved RAG evaluation runner and JSON cases at `data/evaluation/rag_cases.json`. The latest recorded run covered 8 cases. Required phrase checks, expected-section checks where applicable, citations, and the patient-specific no-evidence abstention were reviewed and passed.
+
+The runner reports checks for human review; this result is not a comprehensive quality or safety guarantee. Broader cases for other drugs and question types are deferred.

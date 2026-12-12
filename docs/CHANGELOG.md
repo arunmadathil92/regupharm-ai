@@ -29,3 +29,20 @@ has been completed.
 - Verified documentation updater script.
 - Confirmed dependency files are intentionally empty.
 - First Git commit remains pending.
+
+## 2026-11-16 - GitHub connection
+
+- Connected local repository to GitHub origin.
+- Authenticated Git operations using GitHub CLI.
+- Pushed initial commit 8846479 to origin/main.
+- Verified local branch tracks origin/main.
+- Verified clean working tree.
+
+
+## 2026-12-12 - RAG and product catalog status
+
+- Updated project documentation to reflect the local PostgreSQL, FDA/DailyMed processing, product catalog, pgvector search and Ollama RAG workflow.
+- Recorded the latest known RAG evaluation status: 8 cases reviewed; required phrase and citation checks passed, including no-evidence abstention.
+- Deferred broader evaluation cases for other drugs and question types.
+- Kept Airflow deferred until the manual ETL workflow is ready.
+- No database changes, commits or pushes were made as part of this documentation update.

@@ -93,3 +93,14 @@ remain outside Git.
 
 `requirements.in` and `requirements.txt` exist and are intentionally
 empty. Dependencies will be added after Python compatibility review.
+
+## 10. GitHub repository
+
+- Repository: https://github.com/arunmadathil92/regupharm-ai
+- Remote name: origin
+- Remote branch: main
+- Local branch: main
+- Upstream tracking: origin/main
+- Initial commit: 8846479
+- Push: Successful
+- Working tree: Clean at verification

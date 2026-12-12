@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="http://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 http://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="4f681cb1-403b-45e1-9361-1f7f23951653"/>
+   <code code="34390-5" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN OTC DRUG LABEL"/>
+   <title>Robitussin Night Time Cough, Cold &amp; Flu<br/>(acetaminophen, chlorpheniramine maleate, dextromethorphan HBr, and phenylephrine HCl)</title>
+   <effectiveTime value="20121109"/>
+   <setId root="0374b3cf-2742-c082-6eb2-3333531e940c"/>
+   <versionNumber value="4"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="829390835" root="1.3.6.1.4.1.519.1"/>
+            <name>Richmond Division of Wyeth</name>
+            <assignedEntity>
+               <assignedOrganization/>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section ID="DLDE">
+               <id root="beb75939-4c80-486d-a9d7-503de1d566f8"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL PRODUCT DATA ELEMENTS SECTION"/>
+               <effectiveTime value="20121109"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="0031-8642" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>ROBITUSSIN NIGHT TIME COUGH, COLD AND FLU</name>
+                        <formCode code="C42953" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="LIQUID"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>acetaminophen, chlorpheniramine maleate, dextromethorphan hbr, phenylephrine hcl</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIM">
+                           <quantity>
+                              <numerator value="160" unit="mg"/>
+                              <denominator value="5" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ACETAMINOPHEN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="362O9ITL9D" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ACETAMINOPHEN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="1" unit="mg"/>
+                              <denominator value="5" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="V1Q0O9OJ9Z" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CHLORPHENIRAMINE MALEATE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="3U6IO1965U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>CHLORPHENIRAMINE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="5" unit="mg"/>
+                              <denominator value="5" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="9D2RTI9KYH" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>DEXTROMETHORPHAN HYDROBROMIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="7355X3ROTS" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DEXTROMETHORPHAN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="2.5" unit="mg"/>
+                              <denominator value="5" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="04JA59TNSJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>PHENYLEPHRINE HYDROCHLORIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="1WS297W6MV" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>PHENYLEPHRINE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="118" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="1" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="0031-8642-13" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                              </asContent>
+                           </containerPackagedProduct>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="236" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="1" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="0031-8642-19" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                              </asContent>
+                           </containerPackagedProduct>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="part341" root="2.16.840.1.113883.3.149"/>
+                           <code code="C73603" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OTC MONOGRAPH FINAL"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="completed"/>
+                           <effectiveTime>
+                              <low value="20060605"/>
+                              <high value="20121031"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48326" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="RED" xsi:type="CE">
+                              <originalText>Red liquid</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="Gb141f80c-8bf3-4299-a3fc-73510eddd76d">
+               <id root="d69ec166-69b9-7d45-2e96-27e604dcb159"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <title>DRUG FACTS</title>
+               <effectiveTime value="20090619"/>
+            </section>
+         </component>
+         <component>
+            <section ID="G0aec83da-6097-451f-a3f3-6b622075353a">
+               <id root="77b2b893-b15a-7840-8763-7bc88b12efce"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>ACTIVE INGREDIENTS (IN EACH 5 ML TSP)</title>
+               <text>
+                  <paragraph ID="Ge409753f-e303-4b7b-9b94-2bd98f9249a7">Acetaminophen, USP 160 mg</paragraph>
+                  <paragraph ID="G19758b02-80a0-4209-b480-20383265cc2d">Chlorpheniramine maleate, USP 1 mg</paragraph>
+                  <paragraph ID="Gec544fce-9fe3-4681-a015-8e247a247374">Dextromethorphan HBr, USP 5 mg</paragraph>
+                  <paragraph ID="G4f186152-86a0-4213-986c-d4d8c3edaafc">Phenylephrine HCl, USP 2.5 mg</paragraph>
+               </text>
+               <effectiveTime value="20100630"/>
+            </section>
+         </component>
+         <component>
+            <section ID="G2f7dc826-e2b8-468c-b0e6-7ec2195b43ed">
+               <id root="53bd1b62-ca6b-737d-5913-6592256efa98"/>
+               <code code="55105-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PURPOSE SECTION"/>
+               <title>PURPOSES</title>
+               <text>
+                  <paragraph ID="G26edbf5f-938c-415e-9fc2-4d1f9ce4daa3">Pain reliever/Fever reducer</paragraph>
+                  <paragraph ID="G7a466764-11c7-4fef-afbd-6acff55ec1ad">Antihistamine</paragraph>
+                  <paragraph ID="G90053b07-4451-4ff1-b46a-369f1c8343a5">Cough suppressant</paragraph>
+                  <paragraph ID="G679cad27-984d-4a80-92e1-f785fe56d859">Nasal decongestant</paragraph>
+               </text>
+               <effectiveTime value="20100630"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Gbc0281da-9609-41f2-b78a-8121cc4a9562">
+               <id root="d9792079-1e91-ef35-d7cf-602e1bab38c3"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>USES</title>
+               <text>
+                  <list listType="unordered" ID="G5575090e-cbd8-449d-b06b-2da2ddb17fda" styleCode="Square">
+                     <item>temporarily relieves these symptoms occurring with a cold or flu, hay fever, or other upper respiratory allergies:<list listType="unordered" ID="Gc9edc657-4733-4c2a-8579-d4c7cca8d37d" styleCode="Square">
+                           <item>headache</item>
+                           <item>nasal congestion</item>
+                           <item>sore throat</item>
+                           <item>fever</item>
+                           <item>cough</item>
+                           <item>minor aches and pains</item>
+                           <item>runny nose</item>
+                           <item>sneezing</item>
+                           <item>itchy, watery eyes</item>
+                           <item>itching of the nose or throat</item>
+                        </list>
+                     </item>
+                  </list>
+               </text>
+               <effectiveTime value="20090619"/>
+            </section>
+         </component>
+         <component>
+            <section ID="G8d9d48a7-2995-46c8-8496-3144df09f7ac">
+               <id root="be218e6e-987d-9e8d-4bc9-c05b2bf5d4fb"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>WARNINGS</title>
+               <effectiveTime value="20100630"/>
+               <component>
+                  <section ID="G26e76cf2-de40-4a66-afce-98ce3e4ae57f">
+                     <id root="9d2218f6-b4bf-ea77-6cd7-c8c78fec5993"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Liver warning:</title>
+                     <text>
+                        <paragraph ID="G18e9efa2-3899-483a-aba6-4d0557283b6a">This product contains acetaminophen.  Severe liver damage may occur if user takes</paragraph>
+                        <list listType="unordered" ID="Ge923019e-51d6-4164-9c84-f613e2ad318d" styleCode="Square">
+                           <item>more than 5 doses in 24 hours</item>
+                           <item>with other drugs containing acetaminophen</item>
+                           <item>3 or more alcoholic drinks every day while using this product</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20100630"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="G6468016f-a05d-4beb-a29f-17d9b4c361fa">
+                     <id root="6fa2765b-2494-e53a-b30a-e0b8bf5971bf"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>Sore throat warning:</title>
+                     <text>
+                        <paragraph ID="G7509e004-5e78-4bc8-9241-d6bcf42907ff">If sore throat is severe, persists for more than 2 days, is accompanied or followed by fever, headache, rash, nausea, or vomiting, consult a doctor promptly.</paragraph>
+                     </text>
+                     <effectiveTime value="20100630"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="G7dea83dc-c59d-46d3-a890-aca2da42429c">
+                     <id root="d4076334-4de9-f0b6-9f6c-48dc30b89bbe"/>
+                     <code code="50570-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - DO NOT USE SECTION"/>
+                     <title>Do not use</title>
+                     <text>
+                        <list listType="unordered" ID="G9965d3eb-6f10-41d0-8006-020af69bb5b4" styleCode="Square">
+                           <item>to sedate a child or to make a child sleepy</item>
+                           <item>if user is now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.</item>
+                           <item>with any other drug containing acetaminophen (prescription or nonprescription). Ask a doctor or pharmacist before using with other drugs if you are not sure.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="G52c261ad-3f47-458a-8095-d23cdbe49a1a">
+                     <id root="06b62e5a-3304-427e-b1e3-a48a9d553e98"/>
+                     <code code="50569-3" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR SECTION"/>
+                     <title>Ask a doctor before use if user has</title>
+                     <text>
+                        <list listType="unordered" ID="G1ba44296-34d5-47ab-b72e-b1de1ba49e26" styleCode="Square">
+                           <item>liver disease</item>
+                           <item>heart disease</item>
+                           <item>high blood pressure</item>
+                           <item>thyroid disease</item>
+                           <item>diabetes</item>
+                           <item>trouble urinating due to an enlarged prostate gland</item>
+                           <item>glaucoma</item>
+                           <item>cough that occurs with too much phlegm (mucus)</item>
+                           <item>a breathing problem or chronic cough that lasts or as occurs with smoking, asthma, chronic bronchitis, or emphysema</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Gcff30652-4e21-43ac-b090-09929ac8d833">
+                     <id root="7f7541d3-3fed-96c4-5ef3-4748184e0ccc"/>
+                     <code code="50568-5" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ASK DOCTOR/PHARMACIST SECTION"/>
+                     <title>Ask a doctor or pharmacist before use if user is</title>
+                     <text>
+                        <list listType="unordered" ID="G1cc01971-72a1-46fc-b966-c6815c33559b" styleCode="Square">
+                           <item>taking any other pain reliever/fever reducer</item>
+                           <item>taking sedatives or tranquilizers</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Gea0cb2ea-f097-43ea-8bf3-62e36a02d5ae">
+                     <id root="497709c0-89bc-5a88-3218-003b3a4f0297"/>
+                     <code code="50567-7" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - WHEN USING SECTION"/>
+                     <title>When using this product</title>
+                     <text>
+                        <list listType="unordered" ID="G87570c8c-1e1c-4b93-8458-82351d5f3349" styleCode="Square">
+                           <item>
+                              <content styleCode="bold">do not use more than directed</content>
+                           </item>
+                           <item>marked drowsiness may occur</item>
+                           <item>avoid alcoholic drinks</item>
+                           <item>alcohol, sedatives, and tranquilizers may increase drowsiness</item>
+                           <item>be careful when driving a motor vehicle or operating machinery</item>
+                           <item>excitability may occur, especially in children</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="G93a6dac9-6081-406a-9302-9eb933371996">
+                     <id root="f926e534-3ea3-8f01-22ce-cdae0db1badf"/>
+                     <code code="50566-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - STOP USE SECTION"/>
+                     <title>Stop use and ask a doctor if</title>
+                     <text>
+                        <list listType="unordered" ID="G165e7976-d3a8-46da-8282-abe00ebd7fc9" styleCode="Square">
+                           <item>user gets nervous, dizzy, or sleepless</item>
+                           <item>pain, cough, or nasal congestion gets worse or lasts more than 5 days (children) or 7 days (adults)</item>
+                           <item>fever gets worse or lasts more than 3 days</item>
+                           <item>redness or swelling is present</item>
+                           <item>cough comes back or occurs with rash or headache that lasts.  These could be signs of a serious condition.</item>
+                           <item>new symptoms occur</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Gaa84a3ee-49c2-4f2c-8fd2-3635c1917a79">
+                     <id root="f2983936-d2ba-8f9e-9a00-579626f97c28"/>
+                     <code code="53414-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - PREGNANCY OR BREAST FEEDING SECTION"/>
+                     <title>
+                        <content styleCode="bold">If pregnant or breast-feeding,</content>
+                     </title>
+                     <text>
+                        <paragraph ID="Gc4e57e01-c443-445d-99f9-e3d868c59e3b">ask a health professional before use.</paragraph>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="G81e48442-3c75-4441-8d7c-0a0326b6b696">
+                     <id root="042d24b2-3adf-0001-1099-7967eb568015"/>
+                     <code code="50565-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - KEEP OUT OF REACH OF CHILDREN SECTION"/>
+                     <title>
+                        <content styleCode="bold">Keep out of reach of children.</content>
+                     </title>
+                     <text>
+                        <paragraph ID="Gde7a153c-f6bf-4652-8fd8-79347796fc08">In case of overdose, get medical help or contact a Poison Control Center right away. Prompt medical attention is critical for adults as well as for children, even if you do not notice any signs or symptoms.</paragraph>
+                     </text>
+                     <effectiveTime value="20090619"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="G770a3473-1aea-48b3-b934-aec685c76bd3">
+               <id root="e793368a-575d-4451-8279-98f7039c749b"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>DIRECTIONS</title>
+               <text>
+                  <list listType="unordered" ID="Gbd4a2b53-9c89-42fd-8b30-05aa49d2826c" styleCode="Square">
+                     <item>do not take more than 5 doses in any 24-hour period</item>
+                     <item>do not exceed recommended dosage. Taking more than the recommended dose (overdose) may cause serious liver damage.</item>
+                     <item>this adult product is not intended for use in children under 12 years of age</item>
+                  </list>
+                  <table ID="G5f3c958b-fedb-400f-af6d-93be8fca2b73" border="1" frame="border">
+                     <colgroup>
+                        <col width="216px"/>
+                        <col width="152px"/>
+                     </colgroup>
+                     <thead valign="bottom">
+                        <tr valign="bottom">
+                           <th align="center" valign="bottom">age</th>
+                           <th align="center" valign="bottom">dose</th>
+                        </tr>
+                     </thead>
+                     <tbody>
+                        <tr>
+                           <td align="center" valign="middle">adults and children 12 years and over</td>
+                           <td align="center" valign="middle">4 teaspoons every 4 hours</td>
+                        </tr>
+                        <tr>
+                           <td align="center" valign="middle">children under 12 years </td>
+                           <td align="center" valign="middle">do not use</td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </text>
+               <effectiveTime value="20121109"/>
+            </section>
+         </component>
+         <component>
+            <section ID="G0f6a3ea9-d168-4be8-a645-4ce9e6c3b940">
+               <id root="18e75ca4-6972-4702-a7fb-bfa359d1328d"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <title>OTHER INFORMATION</title>
+               <text>
+                  <list listType="unordered" ID="Gc51dd6c7-be78-4aa2-bc24-7a70a8804d4c" styleCode="Square">
+                     <item>
+                        <content styleCode="bold">each teaspoon contains:</content> sodium 2 mg</item>
+                     <item>store at  20 -25°C (68 -77°F)</item>
+                     <item>dosage cup provided</item>
+                  </list>
+               </text>
+               <effectiveTime value="20121109"/>
+            </section>
+         </component>
+         <component>
+            <section ID="G825e4ebb-6d09-41b2-8589-a8d1bd0f5a28">
+               <id root="2fad3409-8a30-61ee-921c-2773b05fcfc9"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>INACTIVE INGREDIENTS</title>
+               <text>
+                  <paragraph ID="G8410fc91-0741-4018-93a0-d25f6e34c5e0">anhydrous citric acid, artificial &amp; natural flavors, FD&amp;C red no. 40, glycerin, lactic acid, menthol, polyethylene glycol, propyl gallate, propylene glycol, purified water, sodium benzoate, sodium citrate, sorbitol solution, sucralose</paragraph>
+               </text>
+               <effectiveTime value="20100630"/>
+            </section>
+         </component>
+         <component>
+            <section ID="G73b44294-0ed6-40bd-83d2-250d51973814">
+               <id root="543ac18a-8be9-a512-9b90-d69583e2773e"/>
+               <code code="53413-1" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - QUESTIONS SECTION"/>
+               <title>QUESTIONS OR COMMENTS?</title>
+               <text>
+                  <paragraph ID="Ge467ff10-18cf-4d6a-a9f8-aaa59c4c14be">Call weekdays from 9 AM to 5 PM EST at <content styleCode="bold">1-800-762-4675</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20090619"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Gbb9acd5a-f963-4c92-8531-3a41f600ab6c">
+               <id root="354c57c6-d5b0-3e9b-b415-5e7320afe52a"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PRODUCT PACKAGING</title>
+               <text>
+                  <paragraph ID="G06c53986-f616-4814-9c53-61ea224ca96a">The product packaging shown below represents a sample of that currently in use. Additional packaging may also be available.</paragraph>
+                  <paragraph ID="Gf428cb35-d0ee-479e-86e5-745920832d48">See New Dosing Information</paragraph>
+                  <paragraph ID="G31740ca8-229f-4845-a1fc-5268bd2c4b13">Adult</paragraph>
+                  <paragraph ID="Gde8b9a15-c01f-44a2-9d98-b8064e4a66fb">Robitussin Night Time Cough, Cold, and Flu</paragraph>
+                  <paragraph ID="G9c71b29d-25c5-4958-8f18-2f0e5a61ecfb">Acetaminophen &gt;&gt; Pain reliever/Fever reducer</paragraph>
+                  <paragraph ID="Gedfef07e-9a17-4327-aaa4-ed8152a256d4">Chlorpheniramine maleate &gt;&gt; Antihistamine</paragraph>
+                  <paragraph ID="Ga0d3ae5b-0395-494b-b229-fe7f53efbf15">Dextromethorphan HBr &gt;&gt; Cough suppressant</paragraph>
+                  <paragraph ID="G98d778db-26cc-4e03-8363-b312d6688d93">Phenylephrine HCl &gt;&gt; Nasal decongestant</paragraph>
+                  <paragraph ID="Gff734b87-6b95-4284-8fde-ab16107cd92a">RELIEVES:</paragraph>
+                  <list listType="unordered" ID="G6c125309-52e5-43a0-aa72-377ad2ed51de" styleCode="Square">
+                     <item>Cough</item>
+                     <item>Body Aches/Fever</item>
+                     <item>Headache</item>
+                     <item>Sore Throat</item>
+                     <item>Stuffy Nose</item>
+                     <item>Runny Nose</item>
+                     <item>Sneezing</item>
+                  </list>
+                  <paragraph ID="G5366f82c-1d99-434d-89fa-818d304f4b5a">For Ages 12 &amp; Over</paragraph>
+                  <paragraph ID="G36ed5e02-f7db-4bb4-8740-30f03f0d2f98">Alcohol-Free</paragraph>
+                  <paragraph ID="G2c3aa9ef-9c27-4589-90da-4069372a955d">4 FL OZ (118 mL)</paragraph>
+                  <paragraph ID="G92f5a8a6-3c2b-474a-b603-8fa6800375b3">Robitussin Knows</paragraph>
+                  <paragraph ID="G07be4caa-739f-4c1c-9e87-845e05d9a57c">Choosing the right product is important. Robitussin has different products for adults and children.</paragraph>
+                  <paragraph ID="Ge8a1f17b-cef8-45d2-84a9-b66367b20443">GREEN Boxes – Ages 12 &amp; Over</paragraph>
+                  <paragraph ID="G1bc69ed4-d37a-4c60-a5d8-91ee69975fb2">RED Boxes – Ages Under 12</paragraph>
+                  <paragraph ID="G897d3345-5ab7-4832-a696-552bf2ddc91b">Use as directed.</paragraph>
+                  <paragraph ID="Gb873ac4c-39b4-4619-8cc4-9f05be3aa72b">DOSAGE CUP INCLUDED</paragraph>
+                  <paragraph ID="G39225b82-680c-4f1d-b63b-c919fd22162b">Wyeth Consumer Healthcare</paragraph>
+                  <paragraph ID="Gfff58ca7-a489-43a1-938a-a3b28aab8dcb">Madison, NJ 07940 U.S.A.</paragraph>
+                  <paragraph ID="G5dd29b33-f42e-4185-a235-389df6c366e3">©2009 Wyeth</paragraph>
+                  <paragraph ID="G9404fa87-920c-450c-99bb-837fdf0e1481">For most recent product information, visit www.robitussin.com</paragraph>
+                  <paragraph ID="G3d734744-3937-476c-920e-8331f68cb322">PARENTS: Learn about teen medicine abuse – www.StopMedicineAbuse.org</paragraph>
+                  <paragraph ID="Gb5e7ee8a-5bc2-42ab-963e-05b0b922b942">Packaged with Tamper-Evident bottle cap. Do Not Use if breakable ring is separated or missing.</paragraph>
+                  <renderMultiMedia referencedObject="mm959"/>
+               </text>
+               <effectiveTime value="20090619"/>
+               <component>
+                  <observationMedia ID="mm959">
+                     <text>Robitussin Night Time Cough, Cold &amp; Flu Packaging</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="PAA009237.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>
